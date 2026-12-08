@@ -1,0 +1,219 @@
+<!-- gk.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Monthly GK with audio · WBPSC Clerkship</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f7f6f2,#111216);--ink:light-dark(#16171c,#ebebef);--mute:light-dark(#62656f,#a2a5b2);--line:light-dark(#e2e0d8,#2a2c34);--card:light-dark(#ffffff,#18191f);--band:#15171e;--rose:light-dark(#c8235f,#ff6f9f);--rosebg:light-dark(#fdeef3,#2b1720);--wb:light-dark(#0f6e5a,#5fd3b5);--in:light-dark(#b45309,#f8b26a);--wd:light-dark(#3651b8,#8fa6ff)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "IBM Plex Sans",system-ui,sans-serif;padding-bottom:132px}
+button{font:inherit;color:inherit;cursor:pointer;border-radius:10px;min-height:44px;background:none;border:1.5px solid var(--line)}
+button:focus-visible,a:focus-visible{outline:3px solid var(--rose);outline-offset:2px}
+h1,h2{font-family:"IBM Plex Serif",Georgia,serif;line-height:1.12;margin:0;text-wrap:balance}
+.hide{display:none!important}
+.top{position:sticky;top:0;z-index:5;background:var(--band);color:#f3f3f6;padding:10px max(4vw,14px);display:flex;align-items:center;gap:14px}
+.top .sp{flex:1}.top small{display:block;color:#b9bbc6;font-size:13px}
+.top a{color:#f3f3f6;border:1.5px solid #454857;border-radius:10px;padding:9px 14px;text-decoration:none;font-weight:600;white-space:nowrap}
+.wrap{max-width:980px;margin:0 auto;padding:clamp(18px,3vw,40px) max(4vw,14px)}
+.intro h1{font-size:clamp(28px,4.4vw,44px);margin-bottom:8px}
+.intro p{color:var(--mute);margin:0 0 22px;max-width:62ch}
+.yr{display:grid;grid-template-columns:52px 1fr;gap:10px;align-items:center;margin-bottom:8px}
+.yr b{font-family:"IBM Plex Serif",serif;font-size:20px}
+.months{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:6px}
+.m{padding:6px 0;font-weight:600;font-size:14px;position:relative;background:var(--card)}
+.m:hover{border-color:var(--rose)}
+.m.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.m.noa::after{content:"";position:absolute;top:5px;right:5px;width:6px;height:6px;border-radius:50%;background:var(--mute);opacity:.6}
+.m:disabled{opacity:.35;cursor:default}
+@media (max-width:700px){.months{grid-template-columns:repeat(6,minmax(0,1fr))}}
+.legend{font-size:13px;color:var(--mute);margin:4px 0 26px}
+.head{display:flex;align-items:end;gap:14px;flex-wrap:wrap;border-top:2px solid var(--ink);padding-top:16px;margin-bottom:14px}
+.head h2{font-size:clamp(24px,3.4vw,34px)}.head .sp{flex:1}
+.head .meta{color:var(--mute);font-size:14px;width:100%}
+.filters{display:flex;gap:6px;flex-wrap:wrap}
+.f{padding:6px 12px;font-size:14px;font-weight:600;background:var(--card)}
+.f.on{border-color:var(--rose);color:var(--rose);background:var(--rosebg)}
+.list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.card{background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:14px 16px 14px 60px;position:relative;cursor:pointer;transition:border-color .15s,box-shadow .15s}
+.card:hover{border-color:color-mix(in srgb,var(--rose) 45%,var(--line))}
+.card.now{border-color:var(--rose);box-shadow:0 0 0 2px var(--rose) inset}
+.card .no{position:absolute;left:14px;top:14px;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:14px;border:2px solid var(--line);font-variant-numeric:tabular-nums}
+.card.now .no{background:var(--rose);border-color:var(--rose);color:#fff}
+.tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-bottom:3px}
+.tag.WB{color:var(--wb)}.tag.IN{color:var(--in)}.tag.WD{color:var(--wd)}
+.q{margin:0 0 6px;font-weight:500}
+.a{margin:0;font-weight:700;color:var(--rose)}
+.n{margin:4px 0 0;color:var(--mute);font-size:14.5px}
+.empty{color:var(--mute);padding:30px 0}
+.player{position:fixed;left:0;right:0;bottom:0;z-index:6;background:var(--band);color:#f3f3f6;padding:10px max(4vw,14px) calc(10px + env(safe-area-inset-bottom))}
+.pin{max-width:980px;margin:0 auto}
+.bar{position:relative;height:22px;cursor:pointer;touch-action:none}
+.bar .tr{position:absolute;left:0;right:0;top:9px;height:4px;border-radius:2px;background:#3a3d4a}
+.bar .fill{position:absolute;left:0;top:9px;height:4px;border-radius:2px;background:#ff6f9f;width:0}
+.bar .tick{position:absolute;top:7px;width:2px;height:8px;background:#5a5e70}
+.ctr{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.ctr button{border-color:#454857;color:#f3f3f6;min-width:44px;padding:0 10px}
+.ctr .play{background:#ff6f9f;border-color:#ff6f9f;color:#15171e;font-weight:700;min-width:96px}
+.ctr .sp{flex:1}
+.now-t{font-size:14px;color:#c9cbd6;font-variant-numeric:tabular-nums;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.now-t b{color:#fff}
+.ctr .on{border-color:#ff6f9f;color:#ff6f9f}
+.ctr button:disabled{opacity:.4;cursor:default}
+.nofile{font-size:14px;color:#c9cbd6}
+@media (max-width:560px){.ctr .opt{display:none}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div><b>Monthly GK · listen and read</b><small>Jan 2025 to Dec 2026 · 40 questions a month with answers</small></div>
+  <div class="sp"></div>
+  <a href="index.html">Mock tests</a>
+</header>
+
+<main class="wrap">
+  <section class="intro">
+    <h1>Current affairs you can listen to</h1>
+    <p>Pick a month, press play and put your headphones on. Each question is read out, then the answer and a one-line note. Tap any card to jump to it. Headphone buttons skip between questions.</p>
+  </section>
+
+  <div id="picker"></div>
+  <div class="legend">Grey dot = audio still being added for that month; you can still read it.</div>
+
+  <section>
+    <div class="head">
+      <h2 id="mTitle">…</h2><div class="sp"></div>
+      <div class="filters" id="filters"></div>
+      <div class="meta" id="mMeta"></div>
+    </div>
+    <ol class="list" id="list"></ol>
+  </section>
+</main>
+
+<div class="player" aria-label="Audio player">
+  <div class="pin">
+    <div class="bar" id="bar" role="slider" aria-label="Seek" tabindex="0"><div class="tr"></div><div id="ticks"></div><div class="fill" id="fill"></div></div>
+    <div class="ctr">
+      <button id="prev" aria-label="Previous question">⏮</button>
+      <button class="play" id="play">▶ Play</button>
+      <button id="next" aria-label="Next question">⏭</button>
+      <div class="now-t" id="nowT"></div>
+      <div class="sp"></div>
+      <button id="speed" aria-label="Playback speed">1×</button>
+      <button class="opt" id="auto" aria-pressed="true" title="Go on to the next month when this one ends">Auto next ✓</button>
+    </div>
+  </div>
+</div>
+<audio id="au" preload="metadata"></audio>
+
+<script>
+const $=id=>document.getElementById(id);
+const MONTHS=[];for(const y of [2025,2026])for(let m=1;m<=12;m++)MONTHS.push(`${y}-${String(m).padStart(2,"0")}`);
+const MN=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+const TAGS={all:"All",WB:"West Bengal",IN:"India",WD:"World"};
+const SPEEDS=[1,1.25,1.5,1.75];
+const store={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const au=$("au");
+let cur=null,data=null,cues=null,hasAudio={},filter="all",active=-1,speedI=store.get("gk-speed",0),auto=store.get("gk-auto",true),lastUserScroll=0;
+
+async function probe(){
+  await Promise.all(MONTHS.map(async m=>{try{const r=await fetch(`gk/${m}.cues.json`,{cache:"no-cache"});hasAudio[m]=r.ok}catch(e){hasAudio[m]=false}}));
+}
+function picker(){
+  $("picker").innerHTML=[2025,2026].map(y=>`<div class="yr"><b>${y}</b><div class="months">${MN.map((n,i)=>{const m=`${y}-${String(i+1).padStart(2,"0")}`;return `<button class="m${m===cur?" on":""}${hasAudio[m]===false?" noa":""}" data-m="${m}" aria-pressed="${m===cur}">${n}</button>`}).join("")}</div></div>`).join("");
+  $("picker").querySelectorAll(".m").forEach(b=>b.onclick=()=>load(b.dataset.m,0,false));
+}
+async function load(m,t=0,play=false){
+  cur=m;store.set("gk-last",{m,t});picker();
+  $("mTitle").textContent="Loading…";$("list").innerHTML="";
+  try{data=await (await fetch(`gk/${m}.json`)).json()}catch(e){$("mTitle").textContent="Couldn't load this month";return}
+  cues=null;
+  if(hasAudio[m]){try{cues=(await (await fetch(`gk/${m}.cues.json`)).json()).cues}catch(e){cues=null}}
+  $("mTitle").textContent=data.label;
+  const c={WB:0,IN:0,WD:0};data.items.forEach(i=>c[i.s]++);
+  $("filters").innerHTML=Object.keys(TAGS).map(k=>`<button class="f${k===filter?" on":""}" data-f="${k}" aria-pressed="${k===filter}">${TAGS[k]} ${k==="all"?data.items.length:c[k]}</button>`).join("");
+  $("filters").querySelectorAll(".f").forEach(b=>b.onclick=()=>{filter=b.dataset.f;load2()});
+  render();
+  active=-1;
+  if(cues){au.src=`audio/${m}.mp3`;au.playbackRate=SPEEDS[speedI];au.addEventListener("loadedmetadata",()=>{if(t)au.currentTime=t;ticks();meta();if(play)au.play().catch(()=>{})},{once:true})}
+  else{au.removeAttribute("src");au.load();$("ticks").innerHTML="";$("fill").style.width="0"}
+  syncUI();
+}
+function load2(){ // refilter without reloading audio
+  $("filters").querySelectorAll(".f").forEach(b=>{const on=b.dataset.f===filter;b.classList.toggle("on",on);b.setAttribute("aria-pressed",on)});
+  render();highlight(true);
+}
+function render(){
+  const items=data.items.map((it,i)=>({...it,i})).filter(it=>filter==="all"||it.s===filter);
+  $("list").innerHTML=items.length?items.map(it=>`<li class="card" data-i="${it.i}"><span class="no">${it.i+1}</span><span class="tag ${it.s}">${TAGS[it.s]}</span><p class="q">${esc(it.q)}</p><p class="a">${esc(it.a)}</p>${it.n?`<p class="n">${esc(it.n)}</p>`:""}</li>`).join(""):`<li class="empty">Nothing here for this filter.</li>`;
+  $("list").querySelectorAll(".card").forEach(el=>el.onclick=()=>{if(!cues)return;jump(+el.dataset.i,true)});
+  $("mMeta").textContent=`${items.length} of ${data.items.length} shown`+(cues?` · tap a card to hear it`:` · audio for this month is still being added`);
+}
+const esc=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function idxAt(t){if(!cues)return -1;let i=0;while(i+1<cues.length&&cues[i+1]<=t+0.05)i++;return t<cues[0]-0.05?-1:i}
+function ok(i){return filter==="all"||data.items[i].s===filter}
+function jump(i,play){au.currentTime=cues[i];if(play)au.play().catch(()=>{});highlight(true)}
+function step(d){
+  if(!cues)return;let i=idxAt(au.currentTime);
+  if(d<0&&i>=0&&au.currentTime-cues[i]>2.5){jump(i,!au.paused);return}
+  let j=i+d;while(j>=0&&j<cues.length&&!ok(j))j+=d;
+  if(j<0)j=cues.findIndex((_,k)=>ok(k));
+  if(j>=0&&j<cues.length)jump(j,!au.paused);
+}
+function highlight(force){
+  const i=idxAt(au.currentTime);if(i===active&&!force)return;active=i;
+  document.querySelectorAll(".card.now").forEach(e=>e.classList.remove("now"));
+  const el=document.querySelector(`.card[data-i="${i}"]`);
+  if(el){el.classList.add("now");const r=el.getBoundingClientRect();const off=r.top<70||r.bottom>innerHeight-140;
+    if(off&&(force||Date.now()-lastUserScroll>4000))el.scrollIntoView({block:"center",behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"})}
+  const n=data&&i>=0?`<b>Q${i+1}</b> of ${data.items.length} · ${data.label}`:data?data.label:"";
+  $("nowT").innerHTML=cues?n:`<span class="nofile">Audio for ${data?data.label:"this month"} is coming soon</span>`;
+  if("mediaSession" in navigator&&data)navigator.mediaSession.metadata=new MediaMetadata({title:i>=0?`Q${i+1}: ${data.items[i].q}`:data.label,artist:"Monthly GK",album:data.label});
+}
+function ticks(){if(!cues||!au.duration)return;$("ticks").innerHTML=cues.map(c=>`<i class="tick" style="left:${c/au.duration*100}%"></i>`).join("")}
+function meta(){highlight(true)}
+function syncUI(){
+  $("play").textContent=au.paused?"▶ Play":"❚❚ Pause";
+  $("play").disabled=!cues;["prev","next"].forEach(i=>$(i).disabled=!cues);
+  $("speed").textContent=SPEEDS[speedI]+"×";
+  $("auto").textContent=auto?"Auto next ✓":"Auto next";$("auto").classList.toggle("on",auto);$("auto").setAttribute("aria-pressed",auto);
+  highlight(true);
+}
+au.addEventListener("timeupdate",()=>{
+  if(au.duration)$("fill").style.width=(au.currentTime/au.duration*100)+"%";
+  // skip questions hidden by the filter
+  const i=idxAt(au.currentTime);
+  if(i>=0&&!ok(i)&&!au.paused){let j=i+1;while(j<cues.length&&!ok(j))j++;if(j<cues.length)au.currentTime=cues[j];else au.currentTime=au.duration}
+  highlight(false);
+  if(cur&&Math.floor(au.currentTime)%5===0)store.set("gk-last",{m:cur,t:au.currentTime});
+});
+au.addEventListener("play",syncUI);au.addEventListener("pause",syncUI);
+au.addEventListener("ended",()=>{store.set("gk-last",{m:cur,t:0});
+  if(!auto){syncUI();return}
+  const k=MONTHS.indexOf(cur);const nx=MONTHS.slice(k+1).find(m=>hasAudio[m]);
+  if(nx)load(nx,0,true);else syncUI();
+});
+$("play").onclick=()=>{if(!cues)return;au.paused?au.play().catch(()=>{}):au.pause()};
+$("prev").onclick=()=>step(-1);$("next").onclick=()=>step(1);
+$("speed").onclick=()=>{speedI=(speedI+1)%SPEEDS.length;au.playbackRate=SPEEDS[speedI];store.set("gk-speed",speedI);syncUI()};
+$("auto").onclick=()=>{auto=!auto;store.set("gk-auto",auto);syncUI()};
+function seekFromX(x){if(!au.duration)return;const r=$("bar").getBoundingClientRect();au.currentTime=Math.max(0,Math.min(1,(x-r.left)/r.width))*au.duration;highlight(true)}
+$("bar").addEventListener("pointerdown",e=>{seekFromX(e.clientX);const mv=ev=>seekFromX(ev.clientX);const up=()=>{removeEventListener("pointermove",mv);removeEventListener("pointerup",up)};addEventListener("pointermove",mv);addEventListener("pointerup",up)});
+$("bar").addEventListener("keydown",e=>{if(e.key==="ArrowRight"){au.currentTime+=10;e.preventDefault()}if(e.key==="ArrowLeft"){au.currentTime-=10;e.preventDefault()}});
+addEventListener("keydown",e=>{if(e.target.closest("button,input,[role=slider]"))return;
+  if(e.code==="Space"){e.preventDefault();$("play").click()}else if(e.key==="ArrowRight")step(1);else if(e.key==="ArrowLeft")step(-1)});
+addEventListener("wheel",()=>lastUserScroll=Date.now(),{passive:true});addEventListener("touchmove",()=>lastUserScroll=Date.now(),{passive:true});
+if("mediaSession" in navigator){const ms=navigator.mediaSession;
+  ms.setActionHandler("play",()=>au.play());ms.setActionHandler("pause",()=>au.pause());
+  ms.setActionHandler("nexttrack",()=>step(1));ms.setActionHandler("previoustrack",()=>step(-1));
+  try{ms.setActionHandler("seekforward",()=>au.currentTime+=10);ms.setActionHandler("seekbackward",()=>au.currentTime-=10)}catch(e){}}
+(async()=>{await probe();const last=store.get("gk-last",null);
+  const first=MONTHS.find(m=>hasAudio[m])||MONTHS[0];
+  if(last&&MONTHS.includes(last.m))load(last.m,last.t||0,false);else load(first,0,false)})();
+</script>
+</body>
+</html>

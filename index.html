@@ -39,6 +39,7 @@ h1,h2{font-family:"IBM Plex Serif",Georgia,serif;line-height:1.1;text-wrap:balan
 <header class="top" id="top">
   <div><b>WBPSC Clerkship · Part I mock tests</b><div class="tsub" id="tmode">5 sets · tier-2 level · harder than the 2019 and 2023 papers</div></div>
   <div class="sp"></div>
+  <a class="btn ghost" id="gkLink" href="gk.html" style="text-decoration:none;display:inline-flex;align-items:center;min-height:44px;box-sizing:border-box;border-radius:10px">Monthly GK · audio</a>
   <button class="btn ghost hide" id="homeBtn">All sets</button>
   <div class="hide" id="tbox" style="text-align:right"><div class="timer" id="timer">90:00</div><div class="tsub" id="tcount">0 of 100 answered</div></div>
   <button class="btn hide" id="submitBtn">Submit</button>
@@ -228,7 +229,7 @@ async function loadQ(n){$("loadMsg").classList.remove("hide");$("loadMsg").textC
   try{Q=await getSet(n);$("loadMsg").classList.add("hide");return true}catch(e){$("loadMsg").textContent="Couldn't load Set "+n+" ("+e.message+"). If you opened the file directly from your computer, serve the folder over http (for example GitHub Pages) instead.";return false}}
 async function begin(n,mid){if(!await loadQ(n))return;const m=MODES.find(x=>x.id===mid);const idx=Q.map((q,i)=>m.f(q)?i:-1).filter(i=>i>=0);
   st={set:n,mode:mid,idx,ans:Array(idx.length).fill(-1),mk:Array(idx.length).fill(false),cur:0,start:Date.now(),end:Date.now()+m.min*60000,done:false};save();openTest()}
-function showView(v){["start","test","result"].forEach(x=>$(x).classList.toggle("hide",x!==v));const t=v==="test";["tbox","submitBtn"].forEach(i=>$(i).classList.toggle("hide",!t));$("homeBtn").classList.toggle("hide",v==="start");window.scrollTo(0,0)}
+function showView(v){["start","test","result"].forEach(x=>$(x).classList.toggle("hide",x!==v));const t=v==="test";["tbox","submitBtn"].forEach(i=>$(i).classList.toggle("hide",!t));$("gkLink").classList.toggle("hide",t);$("homeBtn").classList.toggle("hide",v==="start");window.scrollTo(0,0)}
 function openTest(){showView("test");const m=MODES.find(x=>x.id===st.mode);$("tmode").textContent="Set "+st.set+" · "+m.n+" · "+st.idx.length+" questions · "+m.min+" min";
   const secs=[...new Set(list().map(q=>q.s))];$("tabs").innerHTML=secs.length>1?secs.map(s=>`<button class="tab" data-s="${s}">${SEC[s]}</button>`).join(""):"";
   show();clearInterval(tick);tick=setInterval(upd,1000);upd()}

@@ -48,6 +48,18 @@ sets/set5.json
 
 To add a set, copy a file to `sets/set6.json`, add `6` to the `SETS` array in `index.html`, and pick a `seed`.
 
+## Monthly GK with audio (`gk.html`)
+
+A read-and-listen page for current affairs, January 2025 to December 2026 (December 2026 covers 1–8 Dec). Each month has 40 questions with answers and a one-line note, tagged West Bengal, India or World. Open it from the "Monthly GK · audio" button on the mock-test page.
+
+- `gk/YYYY-MM.json`: the questions, as `{"month","label","items":[{"s":"WB|IN|WD","q","a","n"}]}`
+- `audio/YYYY-MM.mp3`: the month read aloud (Kokoro TTS, voice `af_heart`), about 10 minutes each
+- `gk/YYYY-MM.cues.json`: the start time of each question in the MP3, so the page can highlight the question being read and jump between questions
+
+The player supports tap-a-card-to-jump, previous/next question (also from headphone or lock-screen buttons), 1×–1.75× speed, a West Bengal / India / World filter that skips the other questions while playing, and auto-advance to the next month. It remembers where you stopped. Seeking needs a server that supports byte ranges; GitHub Pages does, `python -m http.server` doesn't (use `npx http-server` locally).
+
+Some items in each month are month-linked static GK (important days, anniversaries, Bengal personalities) rather than news from that month.
+
 ## Content notes
 
 - The topics and difficulty follow the official syllabus (Advt. No. 12/2024) and the question patterns in the 2019 and 2023 Part I papers from psc.wb.gov.in.
