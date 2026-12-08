@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Clerkship Mock Tests</title>
+<meta name="claude:search" content="Five timed mock tests for the WBPSC Clerkship Part I exam, each with 100 multiple-choice questions in English, General Studies and Arithmetic, set above the level of past papers. Pick a set and a section, answer against a countdown using an OMR-style bubble palette, mark questions for review, then get a score with quarter-mark negative marking and a full answer review with explanations. Also called a practice paper, mock exam or test series.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:wght@500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: exam-hall calm, firm, no decoration beyond what a test booklet has
+   IDEA: a WBPSC test booklet + its pink OMR answer sheet; five booklets on the desk
+   PICTURE: the set picker as a row of booklets, then the live question card with the bubble palette beside it
+   COLOUR and TYPE: white paper, ink band, OMR rose accent; Plex Serif for questions, Plex Sans for controls
+   LAYOUT: sticky ink header with timer; question left, OMR palette right; stacks on phones */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121318);--ink:light-dark(#15171e,#e9e9ee);--mute:light-dark(#5d6170,#a3a6b4);--line:light-dark(#e3e4ea,#2a2c35);--card:light-dark(#ffffff,#181a21);--band:#15171e;--rose:light-dark(#c8235f,#ff6f9f);--rosebg:light-dark(#fdeef3,#2b1720);--ok:light-dark(#1f7a4a,#5fd39a);--bad:light-dark(#b42318,#ff8a80)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer;border-radius:10px;min-height:44px}
+button:focus-visible{outline:3px solid var(--rose);outline-offset:2px}
+h1,h2{font-family:"IBM Plex Serif",Georgia,serif;line-height:1.1;text-wrap:balance;margin:0}
+.hide{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:5;background:var(--band);color:#f3f3f6;padding:10px max(4vw,14px);display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.top b{font-weight:600}.top .sp{flex:1}
+.timer{font-variant-numeric:tabular-nums;font-size:clamp(24px,4vw,34px);font-weight:700;letter-spacing:.5px}
+.timer.warn{color:#ff7aa6;animation:pulse 1s steps(2) infinite}@keyframes pulse{50%{opacity:.55}}
+.tsub{font-size:13px;color:#b9bbc6}
+.btn{background:var(--rose);color:#fff;border:0;padding:10px 18px;font-weight:600}
+.btn.ghost{background:transparent;color:inherit;border:1.5px solid var(--line)}
+.top .btn.ghost{border-color:#454857;color:#f3f3f6}
+</style>
+<header class="top" id="top">
+  <div><b>WBPSC Clerkship · Part I mock tests</b><div class="tsub" id="tmode">5 sets · tier-2 level · harder than the 2019 and 2023 papers</div></div>
+  <div class="sp"></div>
+  <button class="btn ghost hide" id="homeBtn">All sets</button>
+  <div class="hide" id="tbox" style="text-align:right"><div class="timer" id="timer">90:00</div><div class="tsub" id="tcount">0 of 100 answered</div></div>
+  <button class="btn hide" id="submitBtn">Submit</button>
+</header>
+
+<style>
+.wrap{max-width:1240px;margin:0 auto;padding:clamp(20px,3.5vw,48px) max(4vw,14px)}
+.intro h1{font-size:clamp(32px,5vw,50px);margin-bottom:12px;max-width:22ch}
+.lead{color:var(--mute);max-width:66ch;margin:0 0 22px}
+.sets{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin:0 0 26px}
+.set{position:relative;text-align:left;background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:16px 14px 14px;min-height:150px;display:flex;flex-direction:column;gap:6px;overflow:hidden}
+.set::before{content:"";position:absolute;inset:0 0 auto 0;height:6px;background:var(--line)}
+.set:hover{border-color:var(--rose)}
+.set.on{border-color:var(--rose);box-shadow:0 0 0 2px var(--rose) inset}.set.on::before{background:var(--rose)}
+.set .n{font-family:"IBM Plex Serif",Georgia,serif;font-size:30px;font-weight:600;line-height:1}
+.set .k{font-size:13px;color:var(--mute)}
+.set .stat{margin-top:auto;font-size:14px;font-weight:600;font-variant-numeric:tabular-nums}
+.set .stat.prog{color:var(--rose)}
+.dots{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:3px;margin-top:4px}
+.dots i{aspect-ratio:1;border-radius:50%;border:1.5px solid var(--rose);opacity:.3}.dots i.f{background:var(--rose);opacity:.85}
+.panel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(18px,4vw,40px);align-items:start}
+.panel h2{font-size:24px;margin-bottom:10px}
+.rules{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.rules li{padding-left:22px;position:relative}.rules li::before{content:"";position:absolute;left:0;top:.55em;width:10px;height:10px;border-radius:50%;border:2px solid var(--rose)}
+.modes{display:grid;gap:10px}
+.mode{display:flex;justify-content:space-between;align-items:center;gap:12px;text-align:left;background:var(--card);border:1.5px solid var(--line);padding:14px 16px}
+.mode:hover{border-color:var(--rose)}.mode b{display:block}.mode span{color:var(--mute);font-size:14px}
+.mode .go{font-variant-numeric:tabular-nums;font-weight:700;color:var(--rose);white-space:nowrap}
+.resume{padding:14px 16px;border-radius:12px;background:var(--rosebg);display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:10px}
+.msg{padding:14px 16px;border-radius:12px;border:1.5px dashed var(--line);color:var(--mute)}
+@media(max-width:900px){.sets{grid-template-columns:repeat(3,minmax(0,1fr))}.panel{grid-template-columns:1fr}}
+@media(max-width:520px){.sets{grid-template-columns:repeat(2,minmax(0,1fr))}.set{min-height:128px}}
+</style>
+<main class="wrap" id="start">
+  <div class="intro">
+    <h1>Five harder Part I papers, timed like the real one</h1>
+    <p class="lead">Each set is 100 new questions built from the syllabus and the patterns in the official 2019 and 2023 Clerkship papers, pushed a level up: multi-step Arithmetic, tighter English traps, deeper GS with 2026 current affairs. Score 70+ here and the real paper will feel easy.</p>
+  </div>
+  <div class="sets" id="sets"></div>
+  <div class="panel">
+    <div>
+      <h2 id="pickTitle">Set 1</h2>
+      <div class="resume hide" id="resume"><span id="resumeTxt"></span><button class="btn" id="resumeBtn">Resume</button><button class="btn ghost" id="discardBtn">Discard</button></div>
+      <div class="modes" id="modes"></div>
+      <div class="msg hide" id="loadMsg"></div>
+    </div>
+    <ul class="rules">
+      <li>Each question is worth 1 mark. A wrong answer loses ¼ mark. Unanswered questions score 0.</li>
+      <li>The test submits itself when the timer reaches zero.</li>
+      <li>Keys: 1–4 or A–D to choose an option, ← → to move, M to mark for review.</li>
+      <li>Progress and your last score for each set are saved in this browser.</li>
+    </ul>
+  </div>
+</main>
+
+<style>
+.test{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:clamp(16px,3vw,36px);align-items:start}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.tab{background:transparent;border:1.5px solid var(--line);padding:6px 14px;font-size:14px}
+.tab.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.qcard{background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:clamp(18px,3vw,32px)}
+.qhead{display:flex;justify-content:space-between;gap:10px;color:var(--mute);font-size:14px;margin-bottom:10px}
+.qtext{font-family:"IBM Plex Serif",Georgia,serif;font-size:clamp(19px,2.2vw,23px);line-height:1.4;margin:0 0 20px;white-space:pre-line}
+.opts{display:grid;gap:10px}
+.opt{display:flex;gap:14px;align-items:center;text-align:left;background:transparent;border:1.5px solid var(--line);padding:12px 14px;font-size:17px}
+.opt:hover{border-color:var(--rose)}
+.opt .bub{flex:none;width:30px;height:30px;border-radius:50%;border:2px solid var(--rose);display:grid;place-items:center;font-weight:700;font-size:14px;color:var(--rose)}
+.opt.sel{border-color:var(--rose);background:var(--rosebg)}.opt.sel .bub{background:var(--rose);color:#fff}
+.nav{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}.nav .sp{flex:1}
+.mk.on{background:var(--rosebg);border-color:var(--rose);color:var(--rose)}
+.pal{position:sticky;top:96px;background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:16px}
+.pal h2{font-size:18px;margin-bottom:10px}
+.grid{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:6px;max-height:52vh;overflow:auto;padding:2px}
+.pb{min-height:30px;aspect-ratio:1;border-radius:50%;border:1.5px solid var(--line);background:transparent;font-size:11px;font-variant-numeric:tabular-nums;padding:0}
+.pb.a{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.pb.m{box-shadow:0 0 0 3px var(--rose) inset}.pb.a.m{box-shadow:0 0 0 3px var(--rose)}
+.pb.cur{outline:2px solid var(--rose);outline-offset:2px}
+.leg{display:grid;grid-template-columns:1fr 1fr;gap:6px 10px;font-size:13px;color:var(--mute);margin-top:12px}
+.leg span{display:flex;align-items:center;gap:6px}.leg i{width:14px;height:14px;border-radius:50%;border:1.5px solid var(--line);flex:none}
+@media(max-width:860px){.test{grid-template-columns:1fr}.pal{position:static;order:2}.grid{grid-template-columns:repeat(10,minmax(0,1fr));max-height:none}}
+</style>
+<main class="wrap hide" id="test">
+  <div class="test">
+    <section>
+      <div class="tabs" id="tabs"></div>
+      <div class="qcard">
+        <div class="qhead"><span id="qnum">Question 1</span><span id="qsec">English</span></div>
+        <p class="qtext" id="qtext"></p>
+        <div class="opts" id="opts"></div>
+        <div class="nav">
+          <button class="btn ghost" id="prev">← Previous</button>
+          <button class="btn ghost mk" id="mark">Mark for review</button>
+          <button class="btn ghost" id="clear">Clear</button>
+          <div class="sp"></div>
+          <button class="btn" id="next">Save &amp; next →</button>
+        </div>
+      </div>
+    </section>
+    <aside class="pal">
+      <h2>Answer sheet</h2>
+      <div class="grid" id="grid"></div>
+      <div class="leg"><span><i style="background:var(--ink);border-color:var(--ink)"></i>Answered</span><span><i style="box-shadow:0 0 0 3px var(--rose) inset"></i>Marked</span><span><i></i>Not answered</span><span><i style="outline:2px solid var(--rose);outline-offset:1px"></i>Current</span></div>
+    </aside>
+  </div>
+</main>
+
+<style>
+.dlg{position:fixed;inset:0;background:rgb(10 11 15/.55);display:grid;place-items:center;z-index:20;padding:16px}
+.dbox{background:var(--card);color:var(--ink);border-radius:16px;padding:24px;max-width:440px;width:100%}
+.dbox h2{font-size:24px;margin-bottom:8px}.dbox p{color:var(--mute);margin:0 0 18px}.dbox .row{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap}
+</style>
+<div class="dlg hide" id="dlg" role="dialog" aria-modal="true" aria-labelledby="dlgT"><div class="dbox"><h2 id="dlgT">Submit the test?</h2><p id="dlgP"></p><div class="row"><button class="btn ghost" id="dlgNo">Keep going</button><button class="btn" id="dlgYes">Submit</button></div></div></div>
+
+<style>
+.res h1{font-size:clamp(32px,5vw,50px);margin-bottom:6px}
+.big{display:flex;gap:clamp(16px,4vw,48px);flex-wrap:wrap;align-items:flex-end;margin:18px 0 26px}
+.score{font-family:"IBM Plex Serif",Georgia,serif;font-size:clamp(56px,10vw,96px);font-weight:600;line-height:1;color:var(--rose);font-variant-numeric:tabular-nums}
+.score small{font-size:.35em;color:var(--mute)}
+.kv{display:grid;gap:2px}.kv b{font-size:22px;font-variant-numeric:tabular-nums}.kv span{color:var(--mute);font-size:14px}
+.verdict{max-width:65ch;margin:0 0 24px}
+table{border-collapse:collapse;width:100%;margin-bottom:30px}
+th,td{padding:10px 8px;border-bottom:1px solid var(--line);text-align:right;font-variant-numeric:tabular-nums}
+th:first-child,td:first-child{text-align:left}th{font-size:13px;color:var(--mute);font-weight:500}
+.scroll{overflow-x:auto}
+.bar{height:8px;border-radius:4px;background:var(--line);overflow:hidden;min-width:60px}.bar i{display:block;height:100%;background:var(--rose)}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px;align-items:center}
+.rv{border:1.5px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:12px;background:var(--card)}
+.rv .h{display:flex;justify-content:space-between;gap:10px;font-size:14px;color:var(--mute);margin-bottom:6px}
+.rv .q{font-family:"IBM Plex Serif",Georgia,serif;font-size:18px;margin:0 0 10px;white-space:pre-line}
+.rv ol{margin:0 0 10px;padding-left:0;list-style:none;display:grid;gap:4px}
+.rv li{padding:4px 10px;border-radius:8px}
+.rv li.c{background:color-mix(in srgb,var(--ok) 14%,transparent);color:var(--ok);font-weight:600}
+.rv li.w{background:color-mix(in srgb,var(--bad) 14%,transparent);color:var(--bad);text-decoration:line-through}
+.rv .x{font-size:15px;margin:0}.tag{font-weight:600}.tag.ok{color:var(--ok)}.tag.bad{color:var(--bad)}
+</style>
+<main class="wrap hide res" id="result">
+  <h1 id="rTitle">Your result</h1>
+  <div class="big">
+    <div class="score" id="rScore">0<small> / 100</small></div>
+    <div class="kv"><b id="rC">0</b><span>correct</span></div>
+    <div class="kv"><b id="rW">0</b><span>wrong (−¼ each)</span></div>
+    <div class="kv"><b id="rS">0</b><span>skipped</span></div>
+    <div class="kv"><b id="rT">0:00</b><span>time used</span></div>
+  </div>
+  <p class="verdict" id="rVerdict"></p>
+  <div class="scroll"><table><thead><tr><th>Section</th><th>Correct</th><th>Wrong</th><th>Skipped</th><th>Score</th><th>Accuracy</th></tr></thead><tbody id="rTable"></tbody></table></div>
+  <h2 style="font-size:26px;margin-bottom:12px">Answer review</h2>
+  <div class="filters" id="filters"></div>
+  <div id="review"></div>
+  <div class="nav"><button class="btn" id="again">Retake this set</button><button class="btn ghost" id="toSets">Choose another set</button></div>
+</main>
+
+<script>
+{
+const SEC={E:"English",G:"General Studies",M:"Arithmetic"};
+const SETS=[1,2,3,4,5];
+const MODES=[{id:"full",n:"Full Part I paper",d:"30 English · 40 GS · 30 Arithmetic",min:90,f:()=>true},{id:"E",n:"English only",d:"30 questions",min:22,f:q=>q.s==="E"},{id:"G",n:"General Studies only",d:"40 questions",min:25,f:q=>q.s==="G"},{id:"M",n:"Arithmetic only",d:"30 questions, tier-2 level",min:35,f:q=>q.s==="M"}];
+const $=id=>document.getElementById(id);
+const KEY=n=>"wbpsc-mock-v2-s"+n, HIST="wbpsc-mock-v2-hist";
+const rd=k=>{try{return JSON.parse(localStorage.getItem(k)||"null")}catch(e){return null}};
+const wr=(k,v)=>{try{v==null?localStorage.removeItem(k):localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+// carry over an attempt from the single-set version (same Set 1 order and shuffle)
+{const old=rd("wbpsc-clerk-mock-v1");if(old&&!rd(KEY(1))){old.set=1;wr(KEY(1),old)}if(old)wr("wbpsc-clerk-mock-v1",null)}
+const cache={};let Q=[],st=null,tick=null,rvFilter="all",pick=1;
+const mul=a=>()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
+function prep(data){return data.questions.map((q0,i)=>{const q={...q0,o:[...q0.o]};if(q.o[0]==="A")return q;const r=mul(i*7919+data.seed),ord=[0,1,2,3];for(let k=3;k>0;k--){const j=Math.floor(r()*(k+1));[ord[k],ord[j]]=[ord[j],ord[k]]}q.o=ord.map(k=>q0.o[k]);q.a=ord.indexOf(q0.a);return q})}
+async function getSet(n){if(cache[n])return cache[n];const r=await fetch("sets/set"+n+".json");if(!r.ok)throw new Error("HTTP "+r.status);const d=await r.json();cache[n]=prep(d);return cache[n]}
+const fmt=s=>{s=Math.max(0,Math.round(s));const h=Math.floor(s/3600),m=Math.floor(s%3600/60),c=s%60;return (h?h+":"+String(m).padStart(2,"0"):m)+":"+String(c).padStart(2,"0")};
+const list=()=>st.idx.map(i=>Q[i]);
+const save=()=>wr(KEY(st.set),st);
+
+function renderSets(){const hist=rd(HIST)||{};
+  $("sets").innerHTML=SETS.map(n=>{const s=rd(KEY(n)),h=hist[n];let stat="Not attempted",cls="";
+    if(s&&!s.done&&s.end>Date.now()){stat="In progress · "+s.ans.filter(a=>a>=0).length+" answered";cls="prog"}else if(h){stat="Last: "+h.score+" / "+h.total}
+    const f=h?Math.round(h.score/h.total*10):0;
+    return `<button class="set${n===pick?" on":""}" data-n="${n}"><span class="k">Set</span><span class="n">${n}</span><span class="k">100 questions · 90 min</span><div class="dots">${Array.from({length:10},(_,i)=>`<i class="${i<f?"f":""}"></i>`).join("")}</div><span class="stat ${cls}">${stat}</span></button>`}).join("");
+  $("pickTitle").textContent="Set "+pick;
+  const s=rd(KEY(pick));
+  if(s&&!s.done&&s.end>Date.now()){$("resume").classList.remove("hide");$("resumeTxt").textContent=`${MODES.find(m=>m.id===s.mode).n} in progress: ${s.ans.filter(a=>a>=0).length} answered, ${fmt((s.end-Date.now())/1000)} left.`}else $("resume").classList.add("hide");
+  $("modes").innerHTML=MODES.map(m=>`<button class="mode" data-m="${m.id}"><div><b>${m.n}</b><span>${m.d}</span></div><span class="go">${m.min} min →</span></button>`).join("")}
+$("sets").onclick=e=>{const b=e.target.closest(".set");if(b){pick=+b.dataset.n;$("loadMsg").classList.add("hide");renderSets()}};
+$("modes").onclick=e=>{const b=e.target.closest(".mode");if(b)begin(pick,b.dataset.m)};
+$("resumeBtn").onclick=async()=>{const s=rd(KEY(pick));if(await loadQ(pick)){st=s;openTest()}};
+$("discardBtn").onclick=()=>{wr(KEY(pick),null);renderSets()};
+
+async function loadQ(n){$("loadMsg").classList.remove("hide");$("loadMsg").textContent="Loading Set "+n+"…";
+  try{Q=await getSet(n);$("loadMsg").classList.add("hide");return true}catch(e){$("loadMsg").textContent="Couldn't load Set "+n+" ("+e.message+"). If you opened the file directly from your computer, serve the folder over http (for example GitHub Pages) instead.";return false}}
+async function begin(n,mid){if(!await loadQ(n))return;const m=MODES.find(x=>x.id===mid);const idx=Q.map((q,i)=>m.f(q)?i:-1).filter(i=>i>=0);
+  st={set:n,mode:mid,idx,ans:Array(idx.length).fill(-1),mk:Array(idx.length).fill(false),cur:0,start:Date.now(),end:Date.now()+m.min*60000,done:false};save();openTest()}
+function showView(v){["start","test","result"].forEach(x=>$(x).classList.toggle("hide",x!==v));const t=v==="test";["tbox","submitBtn"].forEach(i=>$(i).classList.toggle("hide",!t));$("homeBtn").classList.toggle("hide",v==="start");window.scrollTo(0,0)}
+function openTest(){showView("test");const m=MODES.find(x=>x.id===st.mode);$("tmode").textContent="Set "+st.set+" · "+m.n+" · "+st.idx.length+" questions · "+m.min+" min";
+  const secs=[...new Set(list().map(q=>q.s))];$("tabs").innerHTML=secs.length>1?secs.map(s=>`<button class="tab" data-s="${s}">${SEC[s]}</button>`).join(""):"";
+  show();clearInterval(tick);tick=setInterval(upd,1000);upd()}
+function upd(){if(!st||st.done)return;const left=(st.end-Date.now())/1000;$("timer").textContent=fmt(left);$("timer").classList.toggle("warn",left<300);
+  $("tcount").textContent=st.ans.filter(a=>a>=0).length+" of "+st.idx.length+" answered";if(left<=0)finish()}
+function renderGrid(){$("grid").innerHTML=st.idx.map((_,i)=>`<button class="pb${st.ans[i]>=0?" a":""}${st.mk[i]?" m":""}${i===st.cur?" cur":""}" data-i="${i}" aria-label="Question ${i+1}">${i+1}</button>`).join("")}
+function show(){const q=list()[st.cur];$("qnum").textContent="Question "+(st.cur+1)+" of "+st.idx.length;$("qsec").textContent=SEC[q.s];$("qtext").textContent=q.q;
+  $("opts").innerHTML=q.o.map((o,j)=>`<button class="opt${st.ans[st.cur]===j?" sel":""}" data-j="${j}"><span class="bub">${"ABCD"[j]}</span><span class="ot"></span></button>`).join("");
+  [...$("opts").querySelectorAll(".ot")].forEach((el,j)=>el.textContent=q.o[j]);
+  $("mark").classList.toggle("on",st.mk[st.cur]);$("mark").textContent=st.mk[st.cur]?"Marked ✓":"Mark for review";
+  $("prev").disabled=st.cur===0;$("next").textContent=st.cur===st.idx.length-1?"Save":"Save & next →";
+  [...$("tabs").children].forEach(t=>t.classList.toggle("on",t.dataset.s===q.s));renderGrid()}
+const go=i=>{st.cur=Math.max(0,Math.min(st.idx.length-1,i));save();show()};
+const choose=j=>{st.ans[st.cur]=j;save();show();upd()};
+$("opts").onclick=e=>{const b=e.target.closest(".opt");if(b)choose(+b.dataset.j)};
+$("grid").onclick=e=>{const b=e.target.closest(".pb");if(b)go(+b.dataset.i)};
+$("tabs").onclick=e=>{const b=e.target.closest(".tab");if(b)go(list().findIndex(q=>q.s===b.dataset.s))};
+$("prev").onclick=()=>go(st.cur-1);$("next").onclick=()=>go(st.cur+1);
+$("mark").onclick=()=>{st.mk[st.cur]=!st.mk[st.cur];save();show()};
+$("clear").onclick=()=>{st.ans[st.cur]=-1;save();show();upd()};
+document.addEventListener("keydown",e=>{if(!st||st.done||$("test").classList.contains("hide")||!$("dlg").classList.contains("hide"))return;
+  const k=e.key.toLowerCase();const map={"1":0,"2":1,"3":2,"4":3,a:0,b:1,c:2,d:3};
+  if(k in map&&!e.ctrlKey&&!e.metaKey&&!e.altKey)choose(map[k]);else if(k==="arrowright")go(st.cur+1);else if(k==="arrowleft")go(st.cur-1);else if(k==="m")$("mark").click()});
+$("submitBtn").onclick=()=>{const un=st.ans.filter(a=>a<0).length,mk=st.mk.filter(Boolean).length;
+  $("dlgP").textContent=`${st.idx.length-un} answered, ${un} unanswered${mk?", "+mk+" marked for review":""}. Time left: ${fmt((st.end-Date.now())/1000)}.`;$("dlg").classList.remove("hide");$("dlgYes").focus()};
+$("dlgNo").onclick=()=>$("dlg").classList.add("hide");
+$("dlgYes").onclick=()=>{$("dlg").classList.add("hide");finish()};
+$("homeBtn").onclick=()=>{clearInterval(tick);if(st&&!st.done)save();st=null;$("tmode").textContent="5 sets · tier-2 level · harder than the 2019 and 2023 papers";renderSets();showView("start")};
+
+function tally(){const qs=list();let c=0,w=0,s=0;const by={};
+  qs.forEach((q,i)=>{const r=by[q.s]||(by[q.s]={c:0,w:0,s:0,n:0});r.n++;const a=st.ans[i];if(a<0){s++;r.s++}else if(a===q.a){c++;r.c++}else{w++;r.w++}});return {qs,c,w,s,by,sc:c-w*.25}}
+function finish(){clearInterval(tick);if(!st.done){st.done=true;st.used=Math.min(Date.now(),st.end)-st.start;save();
+  const t=tally(),hist=rd(HIST)||{};hist[st.set]={score:+t.sc.toFixed(2),total:t.qs.length,mode:st.mode,at:Date.now()};wr(HIST,hist)}renderResult()}
+function renderResult(){showView("result");$("tmode").textContent="Set "+st.set+" · result";
+  const {qs,c,w,s,by,sc}=tally(),tot=qs.length,pct=sc/tot*100;
+  $("rScore").innerHTML=`${(+sc.toFixed(2))}<small> / ${tot}</small>`;$("rC").textContent=c;$("rW").textContent=w;$("rS").textContent=s;$("rT").textContent=fmt(st.used/1000);
+  $("rTitle").textContent="Set "+st.set+": "+(pct>=70?"exam-ready at this level":pct>=50?"close, sharpen the weak section":"keep building speed and accuracy");
+  const acc=c+w?Math.round(c/(c+w)*100):0;
+  $("rVerdict").textContent=`You scored ${pct.toFixed(1)}% at a level above the real paper. Your accuracy on attempted questions was ${acc}%. `+(acc<75&&w>4?"With ¼ negative marking, cut blind guesses: only guess once you can rule out at least one option. ":"")+(s>tot*.15?"You left many questions unanswered, so work on speed with the Arithmetic shortcuts. ":"")+"Go through every wrong answer below before your next set.";
+  $("rTable").innerHTML=Object.keys(SEC).filter(k=>by[k]).map(k=>{const r=by[k],v=r.c-r.w*.25,a=r.c+r.w?Math.round(r.c/(r.c+r.w)*100):0;return `<tr><td>${SEC[k]}</td><td>${r.c}</td><td>${r.w}</td><td>${r.s}</td><td>${+v.toFixed(2)} / ${r.n}</td><td><div style="display:flex;gap:8px;align-items:center;justify-content:flex-end">${a}%<div class="bar" style="width:70px"><i style="width:${a}%"></i></div></div></td></tr>`}).join("");
+  const counts={all:tot,wrong:w,skipped:s,correct:c};
+  $("filters").innerHTML=[["all","All"],["wrong","Wrong"],["skipped","Skipped"],["correct","Correct"]].map(([k,l])=>`<button class="tab${rvFilter===k?" on":""}" data-f="${k}">${l} (${counts[k]})</button>`).join("");
+  renderReview()}
+function renderReview(){const qs=list();const esc=t=>String(t).replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
+  $("review").innerHTML=qs.map((q,i)=>{const a=st.ans[i],stt=a<0?"skipped":a===q.a?"correct":"wrong";if(rvFilter!=="all"&&rvFilter!==stt)return "";
+    return `<div class="rv"><div class="h"><span>Q${i+1} · ${SEC[q.s]}</span><span class="tag ${stt==="correct"?"ok":stt==="wrong"?"bad":""}">${stt==="correct"?"Correct +1":stt==="wrong"?"Wrong −¼":"Skipped 0"}</span></div><p class="q">${esc(q.q)}</p><ol>${q.o.map((o,j)=>`<li class="${j===q.a?"c":j===a?"w":""}">${"ABCD"[j]}. ${esc(o)}</li>`).join("")}</ol><p class="x"><b>Why:</b> ${esc(q.x)}</p></div>`}).join("")||`<p style="color:var(--mute)">Nothing here.</p>`}
+$("filters").onclick=e=>{const b=e.target.closest(".tab");if(b){rvFilter=b.dataset.f;[...$("filters").children].forEach(t=>t.classList.toggle("on",t===b));renderReview()}};
+$("again").onclick=()=>{const n=st.set,m=st.mode;wr(KEY(n),null);begin(n,m)};
+$("toSets").onclick=()=>{wr(KEY(st.set),null);pick=st.set<5?st.set+1:1;st=null;rvFilter="all";$("tmode").textContent="5 sets · tier-2 level · harder than the 2019 and 2023 papers";renderSets();showView("start")};
+
+renderSets();
+}
+</script>
+</body>
+</html>
