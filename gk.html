@@ -64,13 +64,13 @@ h1,h2{font-family:"IBM Plex Serif",Georgia,serif;line-height:1.12;margin:0;text-
 .ctr .on{border-color:#ff6f9f;color:#ff6f9f}
 .ctr button:disabled{opacity:.4;cursor:default}
 .nofile{font-size:14px;color:#c9cbd6}
-@media (max-width:560px){.ctr .opt{display:none}}
+@media (max-width:560px){.top{padding-block:8px}.top small{display:none}.top b{font-size:15px}.top a{padding:8px 12px}.ctr{gap:6px}.ctr .now-t{order:-1;flex-basis:100%;margin-bottom:2px}.ctr .play{min-width:0;width:94px;padding:0 6px}.ctr .lg,.top .lg{display:none}.ctr .sp{display:none}.ctr #speed{margin-left:auto}body{padding-bottom:150px}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
 <header class="top">
-  <div><b>Monthly GK · listen and read</b><small>Jan 2025 to Dec 2026 · 40 questions a month with answers</small></div>
+  <div><b>Monthly GK<span class="lg"> · listen and read</span></b><small>Jan 2025 to Dec 2026 · 40 questions a month with answers</small></div>
   <div class="sp"></div>
   <a href="index.html">Mock tests</a>
 </header>
@@ -180,7 +180,7 @@ function syncUI(){
   $("play").textContent=au.paused?"▶ Play":"❚❚ Pause";
   $("play").disabled=!cues;["prev","next"].forEach(i=>$(i).disabled=!cues);
   $("speed").textContent=SPEEDS[speedI]+"×";
-  $("auto").textContent=auto?"Auto next ✓":"Auto next";$("auto").classList.toggle("on",auto);$("auto").setAttribute("aria-pressed",auto);
+  $("auto").innerHTML=`Auto<span class="lg"> next</span>${auto?" ✓":""}`;$("auto").classList.toggle("on",auto);$("auto").setAttribute("aria-pressed",auto);
   highlight(true);
 }
 au.addEventListener("timeupdate",()=>{
