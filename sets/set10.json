@@ -1,0 +1,1207 @@
+{
+ "id": 10,
+ "title": "Set 10",
+ "seed": 167,
+ "questions": [
+  {
+   "s": "E",
+   "q": "Choose the word nearest in meaning to DEXTEROUS.",
+   "o": [
+    "Clumsy",
+    "Skilful",
+    "Doubtful",
+    "Dangerous"
+   ],
+   "a": 1,
+   "x": "Dexterous = skilful, especially with the hands."
+  },
+  {
+   "s": "E",
+   "q": "Choose the word nearest in meaning to FEASIBLE.",
+   "o": [
+    "Impossible",
+    "Practicable",
+    "Expensive",
+    "Pleasant"
+   ],
+   "a": 1,
+   "x": "Feasible = possible and practical to do."
+  },
+  {
+   "s": "E",
+   "q": "Choose the word nearest in meaning to INQUISITIVE.",
+   "o": [
+    "Curious",
+    "Indifferent",
+    "Angry",
+    "Generous"
+   ],
+   "a": 0,
+   "x": "Inquisitive = eager to know, curious."
+  },
+  {
+   "s": "E",
+   "q": "Choose the word nearest in meaning to RESILIENT.",
+   "o": [
+    "Fragile",
+    "Quick to recover",
+    "Rigid",
+    "Timid"
+   ],
+   "a": 1,
+   "x": "Resilient = able to recover quickly from difficulty."
+  },
+  {
+   "s": "E",
+   "q": "Choose the word opposite in meaning to ASCEND.",
+   "o": [
+    "Climb",
+    "Descend",
+    "Rise",
+    "Mount"
+   ],
+   "a": 1,
+   "x": "Ascend ↔ descend."
+  },
+  {
+   "s": "E",
+   "q": "Choose the word opposite in meaning to GENUINE.",
+   "o": [
+    "Real",
+    "Authentic",
+    "Counterfeit",
+    "True"
+   ],
+   "a": 2,
+   "x": "Genuine ↔ counterfeit (fake)."
+  },
+  {
+   "s": "E",
+   "q": "Choose the word opposite in meaning to NOVICE.",
+   "o": [
+    "Beginner",
+    "Expert",
+    "Learner",
+    "Amateur"
+   ],
+   "a": 1,
+   "x": "Novice = beginner; opposite: expert."
+  },
+  {
+   "s": "E",
+   "q": "Choose the word opposite in meaning to IMMINENT.",
+   "o": [
+    "Impending",
+    "Distant",
+    "Approaching",
+    "Near"
+   ],
+   "a": 1,
+   "x": "Imminent = about to happen; opposite: distant/remote."
+  },
+  {
+   "s": "E",
+   "q": "Spot the part with an error:\n(A) The number of students / (B) in the class / (C) are increasing / (D) No error",
+   "o": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "a": 2,
+   "x": "'The number of' takes a singular verb: 'is increasing'. ('A number of' takes plural.)"
+  },
+  {
+   "s": "E",
+   "q": "Spot the part with an error:\n(A) He is / (B) an university / (C) professor / (D) No error",
+   "o": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "a": 1,
+   "x": "'University' begins with a 'yoo' sound, so use 'a university'."
+  },
+  {
+   "s": "E",
+   "q": "Spot the part with an error:\n(A) Ram as well as / (B) his friends / (C) is coming today / (D) No error",
+   "o": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "a": 3,
+   "x": "With 'as well as' the verb agrees with the first subject, 'Ram': 'is coming' is correct."
+  },
+  {
+   "s": "E",
+   "q": "Spot the part with an error:\n(A) I am / (B) looking forward / (C) to see you soon / (D) No error",
+   "o": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "a": 2,
+   "x": "'Looking forward to' + gerund: 'to seeing you'."
+  },
+  {
+   "s": "E",
+   "q": "Spot the part with an error:\n(A) Scarcely had he / (B) reached the station / (C) than the train left / (D) No error",
+   "o": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "a": 2,
+   "x": "'Scarcely … when', not 'than'."
+  },
+  {
+   "s": "E",
+   "q": "Meaning of the idiom: to take to one's heels",
+   "o": [
+    "To walk slowly",
+    "To run away",
+    "To kick",
+    "To dance"
+   ],
+   "a": 1,
+   "x": "To take to one's heels = to run away."
+  },
+  {
+   "s": "E",
+   "q": "Meaning of the idiom: a red-letter day",
+   "o": [
+    "A day of danger",
+    "A memorable, happy day",
+    "A holiday for workers",
+    "A day of mourning"
+   ],
+   "a": 1,
+   "x": "A red-letter day = a special, memorable day."
+  },
+  {
+   "s": "E",
+   "q": "Meaning of the idiom: to be all ears",
+   "o": [
+    "To be very attentive",
+    "To be deaf",
+    "To gossip",
+    "To be confused"
+   ],
+   "a": 0,
+   "x": "To be all ears = to listen eagerly."
+  },
+  {
+   "s": "E",
+   "q": "One word for: a doctor who treats children",
+   "o": [
+    "Paediatrician",
+    "Gynaecologist",
+    "Dermatologist",
+    "Orthopaedist"
+   ],
+   "a": 0,
+   "x": "Paediatrician treats children."
+  },
+  {
+   "s": "E",
+   "q": "One word for: something that cannot be avoided",
+   "o": [
+    "Inevitable",
+    "Invisible",
+    "Incredible",
+    "Invaluable"
+   ],
+   "a": 0,
+   "x": "Inevitable = certain to happen, unavoidable."
+  },
+  {
+   "s": "E",
+   "q": "Choose the correctly spelt word.",
+   "o": [
+    "Committee",
+    "Comittee",
+    "Commitee",
+    "Comitee"
+   ],
+   "a": 0,
+   "x": "Committee: double m, double t, double e."
+  },
+  {
+   "s": "E",
+   "q": "Improve the sentence if needed: The boy who was lost has been found.",
+   "o": [
+    "who had lost",
+    "which was lost",
+    "whom was lost",
+    "No improvement"
+   ],
+   "a": 3,
+   "x": "The sentence is correct as written."
+  },
+  {
+   "s": "E",
+   "q": "Choose the correct question tag: Please shut the door, ___?",
+   "o": [
+    "will you",
+    "do you",
+    "shall you",
+    "don't you"
+   ],
+   "a": 0,
+   "x": "A request in the imperative takes 'will you?' (or 'would you?')."
+  },
+  {
+   "s": "E",
+   "q": "Fill in the blank: He insisted ___ paying the bill.",
+   "o": [
+    "to",
+    "on",
+    "for",
+    "at"
+   ],
+   "a": 1,
+   "x": "'Insist on' + gerund."
+  },
+  {
+   "s": "E",
+   "q": "Fill in the blank: I have known her ___ childhood.",
+   "o": [
+    "for",
+    "since",
+    "from",
+    "by"
+   ],
+   "a": 1,
+   "x": "'Since childhood' (a point in time)."
+  },
+  {
+   "s": "E",
+   "q": "Fill in the blank: If he had worked harder, he ___ passed.",
+   "o": [
+    "will have",
+    "would have",
+    "would",
+    "had"
+   ],
+   "a": 1,
+   "x": "Third conditional: 'If + had + pp, would have + pp'."
+  },
+  {
+   "s": "E",
+   "q": "Change the narration: She said, \"I can swim.\"",
+   "o": [
+    "She said that she could swim.",
+    "She said that she can swim.",
+    "She said that I could swim.",
+    "She told that she could swim."
+   ],
+   "a": 0,
+   "x": "can → could."
+  },
+  {
+   "s": "E",
+   "q": "Change the narration: He said to her, \"Do you like music?\"",
+   "o": [
+    "He asked her if she liked music.",
+    "He asked her did she like music.",
+    "He said to her if she likes music.",
+    "He asked her if she likes music."
+   ],
+   "a": 0,
+   "x": "Yes/no questions use 'if/whether' with statement order and back-shift."
+  },
+  {
+   "s": "E",
+   "q": "Change the voice: They will finish the work by evening.",
+   "o": [
+    "The work will be finished by them by evening.",
+    "The work would be finished by evening.",
+    "The work will finish by them.",
+    "The work is finished by them by evening."
+   ],
+   "a": 0,
+   "x": "Future simple passive: 'will be + past participle'."
+  },
+  {
+   "s": "E",
+   "q": "Choose the word nearest in meaning to MAGNANIMOUS.",
+   "o": [
+    "Mean",
+    "Generous",
+    "Huge",
+    "Selfish"
+   ],
+   "a": 1,
+   "x": "Magnanimous = generous and forgiving."
+  },
+  {
+   "s": "E",
+   "q": "Choose the word opposite in meaning to CAPTIVITY.",
+   "o": [
+    "Prison",
+    "Freedom",
+    "Bondage",
+    "Slavery"
+   ],
+   "a": 1,
+   "x": "Captivity ↔ freedom."
+  },
+  {
+   "s": "E",
+   "q": "Fill in the blank: The sun ___ in the east.",
+   "o": [
+    "rise",
+    "rises",
+    "rose",
+    "is rising"
+   ],
+   "a": 1,
+   "x": "Simple present for universal truths: 'rises'."
+  },
+  {
+   "s": "G",
+   "q": "The Great Bath was found at which Harappan site?",
+   "o": [
+    "Harappa",
+    "Mohenjo-daro",
+    "Lothal",
+    "Kalibangan"
+   ],
+   "a": 1,
+   "x": "The Great Bath is at Mohenjo-daro."
+  },
+  {
+   "s": "G",
+   "q": "Gautama Buddha delivered his first sermon at:",
+   "o": [
+    "Bodh Gaya",
+    "Sarnath",
+    "Kushinagar",
+    "Lumbini"
+   ],
+   "a": 1,
+   "x": "At the Deer Park, Sarnath, near Varanasi."
+  },
+  {
+   "s": "G",
+   "q": "Who was the last ruler of the Mughal Empire?",
+   "o": [
+    "Aurangzeb",
+    "Bahadur Shah Zafar",
+    "Shah Alam II",
+    "Akbar II"
+   ],
+   "a": 1,
+   "x": "Bahadur Shah II (Zafar) was exiled to Rangoon after 1857."
+  },
+  {
+   "s": "G",
+   "q": "The Indigo Revolt (1859–60) took place in:",
+   "o": [
+    "Bihar",
+    "Bengal",
+    "Punjab",
+    "Gujarat"
+   ],
+   "a": 1,
+   "x": "The Nil Bidroho broke out in Nadia and nearby districts of Bengal."
+  },
+  {
+   "s": "G",
+   "q": "Visva-Bharati University was founded by Rabindranath Tagore in:",
+   "o": [
+    "1901",
+    "1913",
+    "1921",
+    "1951"
+   ],
+   "a": 2,
+   "x": "Founded in 1921; it became a central university in 1951."
+  },
+  {
+   "s": "G",
+   "q": "Who was the first Indian to qualify for the Indian Civil Service (1863)?",
+   "o": [
+    "Surendranath Banerjee",
+    "Satyendranath Tagore",
+    "R. C. Dutt",
+    "Aurobindo Ghosh"
+   ],
+   "a": 1,
+   "x": "Satyendranath Tagore, Rabindranath's elder brother."
+  },
+  {
+   "s": "G",
+   "q": "The Hunter Commission (1882) dealt with:",
+   "o": [
+    "Police",
+    "Education",
+    "Famine",
+    "Railways"
+   ],
+   "a": 1,
+   "x": "It reviewed primary and secondary education."
+  },
+  {
+   "s": "G",
+   "q": "Gandhi's first major satyagraha in India was at:",
+   "o": [
+    "Kheda",
+    "Ahmedabad",
+    "Champaran",
+    "Bardoli"
+   ],
+   "a": 2,
+   "x": "Champaran, Bihar (1917), for indigo farmers."
+  },
+  {
+   "s": "G",
+   "q": "The Indian National Army (Azad Hind Fauj) was first formed by Mohan Singh and later led by:",
+   "o": [
+    "Rash Behari Bose then Subhas Chandra Bose",
+    "Bhagat Singh",
+    "Chandrashekhar Azad",
+    "Lala Har Dayal"
+   ],
+   "a": 0,
+   "x": "Rash Behari Bose handed it to Subhas Chandra Bose in 1943."
+  },
+  {
+   "s": "G",
+   "q": "The Mountbatten Plan of June 1947 provided for:",
+   "o": [
+    "A united India",
+    "Partition of India",
+    "Dominion status in 1950",
+    "A new constitution"
+   ],
+   "a": 1,
+   "x": "It laid out the partition of India into two dominions."
+  },
+  {
+   "s": "G",
+   "q": "The Ganga enters West Bengal first in which district?",
+   "o": [
+    "Malda",
+    "Murshidabad",
+    "Nadia",
+    "Darjeeling"
+   ],
+   "a": 0,
+   "x": "The Ganga enters West Bengal at Rajmahal hills and flows past Malda before Farakka."
+  },
+  {
+   "s": "G",
+   "q": "The Haldia port is located at the confluence of the Hooghly and the:",
+   "o": [
+    "Haldi river",
+    "Damodar",
+    "Rupnarayan",
+    "Subarnarekha"
+   ],
+   "a": 0,
+   "x": "Haldia lies where the Haldi meets the Hooghly in Purba Medinipur."
+  },
+  {
+   "s": "G",
+   "q": "Which hill station of West Bengal is called the 'Queen of the Hills'?",
+   "o": [
+    "Kalimpong",
+    "Darjeeling",
+    "Kurseong",
+    "Mirik"
+   ],
+   "a": 1,
+   "x": "Darjeeling."
+  },
+  {
+   "s": "G",
+   "q": "The Nilgiri Hills meet the Eastern and Western Ghats in:",
+   "o": [
+    "Kerala",
+    "Tamil Nadu",
+    "Karnataka",
+    "Andhra Pradesh"
+   ],
+   "a": 1,
+   "x": "The two Ghats meet in the Nilgiris of Tamil Nadu."
+  },
+  {
+   "s": "G",
+   "q": "Which planet is known as the 'Morning Star' or 'Evening Star'?",
+   "o": [
+    "Mars",
+    "Venus",
+    "Jupiter",
+    "Mercury"
+   ],
+   "a": 1,
+   "x": "Venus shines brightly at dawn and dusk."
+  },
+  {
+   "s": "G",
+   "q": "The Andaman and Nicobar Islands are separated by the:",
+   "o": [
+    "Ten Degree Channel",
+    "Eight Degree Channel",
+    "Nine Degree Channel",
+    "Palk Strait"
+   ],
+   "a": 0,
+   "x": "The Ten Degree Channel separates the Andamans from the Nicobars."
+  },
+  {
+   "s": "G",
+   "q": "Which Article guarantees equality before the law?",
+   "o": [
+    "Article 14",
+    "Article 15",
+    "Article 16",
+    "Article 19"
+   ],
+   "a": 0,
+   "x": "Article 14."
+  },
+  {
+   "s": "G",
+   "q": "The Preamble describes India as a 'Sovereign, Socialist, Secular, Democratic':",
+   "o": [
+    "Union",
+    "Republic",
+    "Federation",
+    "State"
+   ],
+   "a": 1,
+   "x": "Sovereign Socialist Secular Democratic Republic."
+  },
+  {
+   "s": "G",
+   "q": "Who presides over the Lok Sabha in the absence of the Speaker?",
+   "o": [
+    "Prime Minister",
+    "Deputy Speaker",
+    "Vice-President",
+    "Leader of the Opposition"
+   ],
+   "a": 1,
+   "x": "The Deputy Speaker."
+  },
+  {
+   "s": "G",
+   "q": "The National Commission for Women was set up in:",
+   "o": [
+    "1990",
+    "1992",
+    "1995",
+    "2000"
+   ],
+   "a": 1,
+   "x": "Set up in January 1992 under the NCW Act, 1990."
+  },
+  {
+   "s": "G",
+   "q": "The members of the Rajya Sabha are elected for a term of:",
+   "o": [
+    "4 years",
+    "5 years",
+    "6 years",
+    "Life"
+   ],
+   "a": 2,
+   "x": "Six years, with one-third retiring every two years."
+  },
+  {
+   "s": "G",
+   "q": "Which writ is issued to release a person detained unlawfully?",
+   "o": [
+    "Mandamus",
+    "Habeas corpus",
+    "Certiorari",
+    "Quo warranto"
+   ],
+   "a": 1,
+   "x": "Habeas corpus means 'you may have the body'."
+  },
+  {
+   "s": "G",
+   "q": "The headquarters of the International Monetary Fund is in:",
+   "o": [
+    "New York",
+    "Geneva",
+    "Washington, D.C.",
+    "Paris"
+   ],
+   "a": 2,
+   "x": "The IMF and World Bank are both in Washington, D.C."
+  },
+  {
+   "s": "G",
+   "q": "The 'Stand-Up India' scheme supports loans to:",
+   "o": [
+    "Large companies",
+    "SC/ST and women entrepreneurs",
+    "Foreign investors",
+    "Farmers only"
+   ],
+   "a": 1,
+   "x": "Bank loans of ₹10 lakh to ₹1 crore for SC/ST and women entrepreneurs."
+  },
+  {
+   "s": "G",
+   "q": "'Repo rate' and 'reverse repo rate' are tools of:",
+   "o": [
+    "Fiscal policy",
+    "Monetary policy",
+    "Trade policy",
+    "Labour policy"
+   ],
+   "a": 1,
+   "x": "They are monetary policy tools of the RBI."
+  },
+  {
+   "s": "G",
+   "q": "The SI unit of pressure is the:",
+   "o": [
+    "Pascal",
+    "Newton",
+    "Bar",
+    "Joule"
+   ],
+   "a": 0,
+   "x": "The pascal (N/m²)."
+  },
+  {
+   "s": "G",
+   "q": "Which organ produces bile?",
+   "o": [
+    "Gall bladder",
+    "Liver",
+    "Pancreas",
+    "Stomach"
+   ],
+   "a": 1,
+   "x": "The liver makes bile; the gall bladder stores it."
+  },
+  {
+   "s": "G",
+   "q": "Which gas do plants give out during photosynthesis?",
+   "o": [
+    "Carbon dioxide",
+    "Oxygen",
+    "Nitrogen",
+    "Methane"
+   ],
+   "a": 1,
+   "x": "Oxygen is released."
+  },
+  {
+   "s": "G",
+   "q": "Which vitamin is also called ascorbic acid?",
+   "o": [
+    "Vitamin A",
+    "Vitamin B1",
+    "Vitamin C",
+    "Vitamin D"
+   ],
+   "a": 2,
+   "x": "Vitamin C."
+  },
+  {
+   "s": "G",
+   "q": "An object appears red because it:",
+   "o": [
+    "Absorbs red light",
+    "Reflects red light",
+    "Emits red light",
+    "Refracts red light"
+   ],
+   "a": 1,
+   "x": "It reflects red and absorbs the other colours."
+  },
+  {
+   "s": "G",
+   "q": "Which disease is caused by a deficiency of vitamin B1 (thiamine)?",
+   "o": [
+    "Beriberi",
+    "Pellagra",
+    "Night blindness",
+    "Anaemia"
+   ],
+   "a": 0,
+   "x": "Beriberi."
+  },
+  {
+   "s": "G",
+   "q": "The main constituent of natural gas is:",
+   "o": [
+    "Ethane",
+    "Methane",
+    "Propane",
+    "Butane"
+   ],
+   "a": 1,
+   "x": "Methane (CH₄)."
+  },
+  {
+   "s": "G",
+   "q": "Which team did Spain beat in the FIFA World Cup 2026 final?",
+   "o": [
+    "France",
+    "Argentina",
+    "Brazil",
+    "England"
+   ],
+   "a": 1,
+   "x": "Spain beat Argentina 1–0 after extra time at MetLife Stadium."
+  },
+  {
+   "s": "G",
+   "q": "How many medals did India win at the 2026 Asian Games?",
+   "o": [
+    "70",
+    "85",
+    "107",
+    "61"
+   ],
+   "a": 1,
+   "x": "85 (21 gold, 27 silver, 37 bronze), finishing 4th."
+  },
+  {
+   "s": "G",
+   "q": "How many gold medals did India win at the 2026 Commonwealth Games in Glasgow?",
+   "o": [
+    "9",
+    "13",
+    "17",
+    "22"
+   ],
+   "a": 1,
+   "x": "13 gold, 17 silver and 9 bronze: 39 medals in all."
+  },
+  {
+   "s": "G",
+   "q": "Who was declared the Player of the Tournament at the ICC Women's T20 World Cup 2026?",
+   "o": [
+    "Ellyse Perry",
+    "Beth Mooney",
+    "Smriti Mandhana",
+    "Nat Sciver-Brunt"
+   ],
+   "a": 1,
+   "x": "Australia's Beth Mooney."
+  },
+  {
+   "s": "G",
+   "q": "In the 2026 West Bengal Assembly election, the BJP won how many of the 294 seats?",
+   "o": [
+    "147",
+    "180",
+    "207",
+    "215"
+   ],
+   "a": 2,
+   "x": "The BJP won 207 seats; results came on 4 May 2026."
+  },
+  {
+   "s": "G",
+   "q": "Which road project from Barasat to Petrapole got about ₹8,000 crore in December 2026?",
+   "o": [
+    "NH-12",
+    "NH-112 (Jessore Road)",
+    "NH-16",
+    "NH-19"
+   ],
+   "a": 1,
+   "x": "Four-laning of NH-112, Jessore Road."
+  },
+  {
+   "s": "G",
+   "q": "The Bengali New Year 'Poila Baishakh' usually falls on:",
+   "o": [
+    "14 or 15 April",
+    "1 January",
+    "15 August",
+    "21 February"
+   ],
+   "a": 0,
+   "x": "It falls on 14 or 15 April."
+  },
+  {
+   "s": "G",
+   "q": "Which tribal festival of the Santhals is celebrated in spring with flowers of the sal tree?",
+   "o": [
+    "Baha",
+    "Bihu",
+    "Hornbill",
+    "Onam"
+   ],
+   "a": 0,
+   "x": "Baha is the Santhal flower festival."
+  },
+  {
+   "s": "M",
+   "q": "What percent of 2 hours is 18 minutes?",
+   "o": [
+    "12%",
+    "15%",
+    "18%",
+    "20%"
+   ],
+   "a": 1,
+   "x": "18/120 × 100 = 15%."
+  },
+  {
+   "s": "M",
+   "q": "A's income is 40% less than B's. B's income is what percent more than A's?",
+   "o": [
+    "40%",
+    "60%",
+    "66 2/3%",
+    "50%"
+   ],
+   "a": 2,
+   "x": "If B = 100, A = 60; 40/60 × 100 = 66 2/3%."
+  },
+  {
+   "s": "M",
+   "q": "A student scored 60% in an exam of 500 marks and 70% in another of 300 marks. His overall percentage is:",
+   "o": [
+    "63.75%",
+    "65%",
+    "64%",
+    "62.5%"
+   ],
+   "a": 0,
+   "x": "(300 + 210)/800 × 100 = 63.75%."
+  },
+  {
+   "s": "M",
+   "q": "An article bought for ₹1,200 is sold at a profit of 15%. The selling price is:",
+   "o": [
+    "₹1,350",
+    "₹1,380",
+    "₹1,400",
+    "₹1,320"
+   ],
+   "a": 1,
+   "x": "1200 × 1.15 = ₹1,380."
+  },
+  {
+   "s": "M",
+   "q": "A man buys oranges at 5 for ₹10 and sells them at 4 for ₹10. His gain percent is:",
+   "o": [
+    "20%",
+    "25%",
+    "30%",
+    "15%"
+   ],
+   "a": 1,
+   "x": "CP ₹2 each, SP ₹2.50 each: gain 25%."
+  },
+  {
+   "s": "M",
+   "q": "After a discount of 12.5%, a watch sells for ₹1,400. Its marked price is:",
+   "o": [
+    "₹1,550",
+    "₹1,600",
+    "₹1,575",
+    "₹1,650"
+   ],
+   "a": 1,
+   "x": "1400/0.875 = ₹1,600."
+  },
+  {
+   "s": "M",
+   "q": "The simple interest on ₹7,500 at 4% a year for 146 days is:",
+   "o": [
+    "₹110",
+    "₹120",
+    "₹125",
+    "₹130"
+   ],
+   "a": 1,
+   "x": "146 days = 0.4 year; 7500 × 4 × 0.4/100 = ₹120."
+  },
+  {
+   "s": "M",
+   "q": "The compound interest on ₹12,000 for 1 year at 10% a year, compounded half-yearly, is:",
+   "o": [
+    "₹1,200",
+    "₹1,230",
+    "₹1,260",
+    "₹1,215"
+   ],
+   "a": 1,
+   "x": "12000 × (1.05² − 1) = 12000 × 0.1025 = ₹1,230."
+  },
+  {
+   "s": "M",
+   "q": "If the simple interest on a sum for 3 years at 5% is ₹1,200, the compound interest on it for 2 years at the same rate is:",
+   "o": [
+    "₹800",
+    "₹820",
+    "₹840",
+    "₹860"
+   ],
+   "a": 1,
+   "x": "P = 1200 × 100/15 = 8000; CI = 8000 × (1.1025 − 1) = ₹820."
+  },
+  {
+   "s": "M",
+   "q": "The mean proportional between 9 and 16 is:",
+   "o": [
+    "12",
+    "12.5",
+    "13",
+    "14"
+   ],
+   "a": 0,
+   "x": "√(9 × 16) = 12."
+  },
+  {
+   "s": "M",
+   "q": "A purse has ₹2 and ₹5 coins in the ratio 3 : 2, worth ₹240 in all. The number of ₹5 coins is:",
+   "o": [
+    "20",
+    "24",
+    "30",
+    "45"
+   ],
+   "a": 2,
+   "x": "Value = 3x × 2 + 2x × 5 = 16x = 240, so x = 15 and there are 30 coins of ₹5."
+  },
+  {
+   "s": "M",
+   "q": "A starts a business with ₹25,000. After 4 months B joins with ₹30,000. At the end of the year, the profit ratio A : B is:",
+   "o": [
+    "5 : 4",
+    "4 : 5",
+    "5 : 6",
+    "1 : 1"
+   ],
+   "a": 0,
+   "x": "25000 × 12 : 30000 × 8 = 300 : 240 = 5 : 4."
+  },
+  {
+   "s": "M",
+   "q": "The average of 10 numbers is 15. If each number is multiplied by 3, the new average is:",
+   "o": [
+    "15",
+    "30",
+    "45",
+    "18"
+   ],
+   "a": 2,
+   "x": "Multiplying every value by 3 multiplies the average by 3: 45."
+  },
+  {
+   "s": "M",
+   "q": "The average monthly income of a family of 4 earning members was ₹15,000. One member died and the average became ₹13,000. The deceased member's income was:",
+   "o": [
+    "₹19,000",
+    "₹21,000",
+    "₹18,000",
+    "₹20,000"
+   ],
+   "a": 1,
+   "x": "60000 − 39000 = ₹21,000."
+  },
+  {
+   "s": "M",
+   "q": "A father's age is 4 times his son's. After 16 years it will be twice. The father's present age is:",
+   "o": [
+    "28",
+    "32",
+    "36",
+    "40"
+   ],
+   "a": 1,
+   "x": "4x + 16 = 2(x + 16) → x = 8; father = 32."
+  },
+  {
+   "s": "M",
+   "q": "A, B and C can do a job in 10, 12 and 15 days. Working together they finish it in:",
+   "o": [
+    "4 days",
+    "5 days",
+    "6 days",
+    "3 days"
+   ],
+   "a": 0,
+   "x": "1/10 + 1/12 + 1/15 = (6 + 5 + 4)/60 = 1/4, so 4 days."
+  },
+  {
+   "s": "M",
+   "q": "If 6 men and 8 boys can do a work in 10 days, and 26 men and 48 boys can do it in 2 days, then 15 men and 20 boys can do it in:",
+   "o": [
+    "4 days",
+    "5 days",
+    "6 days",
+    "3 days"
+   ],
+   "a": 0,
+   "x": "60m + 80b = 52m + 96b → 8m = 16b → m = 2b. Work = 20b × 10 = 200 boy-days; 15m + 20b = 50b → 4 days."
+  },
+  {
+   "s": "M",
+   "q": "Two taps fill a tank in 12 and 15 minutes. A third tap empties it in 6 minutes. All three are opened when the tank is full. It becomes empty in:",
+   "o": [
+    "30 min",
+    "45 min",
+    "60 min",
+    "20 min"
+   ],
+   "a": 2,
+   "x": "Net emptying rate = 1/6 − 1/12 − 1/15 = (10 − 5 − 4)/60 = 1/60, so 60 minutes."
+  },
+  {
+   "s": "M",
+   "q": "A train covers a distance in 50 minutes at 48 km/h. To cover it in 40 minutes, its speed must be:",
+   "o": [
+    "55 km/h",
+    "60 km/h",
+    "64 km/h",
+    "58 km/h"
+   ],
+   "a": 1,
+   "x": "Distance = 40 km; 40 km in 2/3 h = 60 km/h."
+  },
+  {
+   "s": "M",
+   "q": "A 100 m long train crosses a 150 m long train coming from the opposite side in 10 seconds. If the first runs at 45 km/h, the second runs at:",
+   "o": [
+    "36 km/h",
+    "45 km/h",
+    "54 km/h",
+    "60 km/h"
+   ],
+   "a": 1,
+   "x": "Relative speed = 250/10 = 25 m/s = 90 km/h; 90 − 45 = 45 km/h."
+  },
+  {
+   "s": "M",
+   "q": "Two places A and B are 100 km apart. Two cars start from A and B towards each other at 30 km/h and 20 km/h. They meet after:",
+   "o": [
+    "1.5 h",
+    "2 h",
+    "2.5 h",
+    "3 h"
+   ],
+   "a": 1,
+   "x": "100/(30 + 20) = 2 hours."
+  },
+  {
+   "s": "M",
+   "q": "A boat takes twice as long to go upstream as downstream for the same distance. If the stream flows at 3 km/h, the boat's speed in still water is:",
+   "o": [
+    "6 km/h",
+    "9 km/h",
+    "12 km/h",
+    "15 km/h"
+   ],
+   "a": 1,
+   "x": "(b + 3) = 2(b − 3) → b = 9 km/h."
+  },
+  {
+   "s": "M",
+   "q": "How many litres of water must be added to 30 litres of a 20% acid solution to make it a 12% solution?",
+   "o": [
+    "15 L",
+    "20 L",
+    "25 L",
+    "10 L"
+   ],
+   "a": 1,
+   "x": "Acid = 6 L; 6 is 12% of 50 L; add 20 L."
+  },
+  {
+   "s": "M",
+   "q": "Three bells ring at intervals of 18, 24 and 32 minutes. They ring together at 8:00 a.m. When do they next ring together?",
+   "o": [
+    "10:24 a.m.",
+    "12:48 p.m.",
+    "1:36 p.m.",
+    "11:12 a.m."
+   ],
+   "a": 1,
+   "x": "LCM(18, 24, 32) = 288 min = 4 h 48 min, so 12:48 p.m."
+  },
+  {
+   "s": "M",
+   "q": "What is the remainder when 2²⁰ is divided by 7?",
+   "o": [
+    "1",
+    "2",
+    "4",
+    "6"
+   ],
+   "a": 2,
+   "x": "2³ = 8 ≡ 1 (mod 7). 2²⁰ = (2³)⁶ × 2² ≡ 4."
+  },
+  {
+   "s": "M",
+   "q": "Simplify: (3/4 + 5/6) ÷ 19/12",
+   "o": [
+    "1",
+    "19/24",
+    "12/19",
+    "3/2"
+   ],
+   "a": 0,
+   "x": "3/4 + 5/6 = 19/12; divided by 19/12 = 1."
+  },
+  {
+   "s": "M",
+   "q": "A wire bent into a square of side 11 cm is rebent into a circle. The radius of the circle is (π = 22/7):",
+   "o": [
+    "6 cm",
+    "7 cm",
+    "8 cm",
+    "14 cm"
+   ],
+   "a": 1,
+   "x": "Perimeter 44 = 2πr → r = 7 cm."
+  },
+  {
+   "s": "M",
+   "q": "The area of a triangle with sides 13 cm, 14 cm and 15 cm is:",
+   "o": [
+    "84 cm²",
+    "90 cm²",
+    "96 cm²",
+    "80 cm²"
+   ],
+   "a": 0,
+   "x": "s = 21; √(21 × 8 × 7 × 6) = √7056 = 84 cm²."
+  },
+  {
+   "s": "M",
+   "q": "A sphere has radius 3 cm. Its volume is (π = 22/7):",
+   "o": [
+    "113 1/7 cm³",
+    "100 cm³",
+    "120 cm³",
+    "88 cm³"
+   ],
+   "a": 0,
+   "x": "(4/3) × 22/7 × 27 = 792/7 = 113 1/7 cm³."
+  },
+  {
+   "s": "M",
+   "q": "A room is 8 m long, 6 m wide and 4 m high. The length of the longest rod that fits in it is:",
+   "o": [
+    "10 m",
+    "√116 m",
+    "12 m",
+    "14 m"
+   ],
+   "a": 1,
+   "x": "Diagonal = √(64 + 36 + 16) = √116 m (about 10.8 m)."
+  }
+ ]
+}

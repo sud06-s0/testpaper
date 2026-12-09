@@ -1,0 +1,1207 @@
+{
+ "id": 9,
+ "title": "Set 9",
+ "seed": 2739,
+ "questions": [
+  {
+   "s": "E",
+   "q": "Choose the word nearest in meaning to BELLIGERENT.",
+   "o": [
+    "Peaceful",
+    "Aggressive",
+    "Beautiful",
+    "Cautious"
+   ],
+   "a": 1,
+   "x": "Belligerent = hostile and aggressive."
+  },
+  {
+   "s": "E",
+   "q": "Choose the word nearest in meaning to CONCUR.",
+   "o": [
+    "Disagree",
+    "Agree",
+    "Compete",
+    "Conclude"
+   ],
+   "a": 1,
+   "x": "Concur = agree."
+  },
+  {
+   "s": "E",
+   "q": "Choose the word nearest in meaning to DILAPIDATED.",
+   "o": [
+    "Ruined",
+    "Decorated",
+    "Modern",
+    "Spacious"
+   ],
+   "a": 0,
+   "x": "Dilapidated = in a state of disrepair."
+  },
+  {
+   "s": "E",
+   "q": "Choose the word nearest in meaning to EXPEDITE.",
+   "o": [
+    "Delay",
+    "Hasten",
+    "Explain",
+    "Examine"
+   ],
+   "a": 1,
+   "x": "Expedite = speed up."
+  },
+  {
+   "s": "E",
+   "q": "Choose the word opposite in meaning to COMPULSORY.",
+   "o": [
+    "Necessary",
+    "Optional",
+    "Forced",
+    "Required"
+   ],
+   "a": 1,
+   "x": "Compulsory = required; opposite: optional."
+  },
+  {
+   "s": "E",
+   "q": "Choose the word opposite in meaning to HUMANE.",
+   "o": [
+    "Kind",
+    "Cruel",
+    "Gentle",
+    "Civil"
+   ],
+   "a": 1,
+   "x": "Humane = compassionate; opposite: cruel."
+  },
+  {
+   "s": "E",
+   "q": "Choose the word opposite in meaning to PROHIBIT.",
+   "o": [
+    "Ban",
+    "Permit",
+    "Prevent",
+    "Forbid"
+   ],
+   "a": 1,
+   "x": "Prohibit = forbid; opposite: permit."
+  },
+  {
+   "s": "E",
+   "q": "Choose the word opposite in meaning to INFERIOR.",
+   "o": [
+    "Lower",
+    "Superior",
+    "Junior",
+    "Minor"
+   ],
+   "a": 1,
+   "x": "Inferior ↔ superior."
+  },
+  {
+   "s": "E",
+   "q": "Spot the part with an error:\n(A) The jury / (B) were divided / (C) in their opinions / (D) No error",
+   "o": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "a": 3,
+   "x": "When members of a collective noun act separately, it takes a plural verb: 'were divided in their opinions' is correct."
+  },
+  {
+   "s": "E",
+   "q": "Spot the part with an error:\n(A) He is the / (B) most cleverest boy / (C) in the class / (D) No error",
+   "o": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "a": 1,
+   "x": "Double superlative: say 'the cleverest' or 'the most clever'."
+  },
+  {
+   "s": "E",
+   "q": "Spot the part with an error:\n(A) Mathematics are / (B) my favourite / (C) subject / (D) No error",
+   "o": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "a": 0,
+   "x": "'Mathematics' as a subject is singular: 'Mathematics is'."
+  },
+  {
+   "s": "E",
+   "q": "Spot the part with an error:\n(A) She asked me / (B) that where / (C) I lived / (D) No error",
+   "o": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "a": 1,
+   "x": "Drop 'that' before a wh-word in reported questions: 'She asked me where I lived'."
+  },
+  {
+   "s": "E",
+   "q": "Spot the part with an error:\n(A) I prefer / (B) walking than / (C) cycling / (D) No error",
+   "o": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "a": 1,
+   "x": "'Prefer … to': 'I prefer walking to cycling'."
+  },
+  {
+   "s": "E",
+   "q": "Meaning of the idiom: to see eye to eye",
+   "o": [
+    "To stare",
+    "To agree fully",
+    "To compete",
+    "To look after"
+   ],
+   "a": 1,
+   "x": "To see eye to eye = to agree completely."
+  },
+  {
+   "s": "E",
+   "q": "Meaning of the idiom: to turn over a new leaf",
+   "o": [
+    "To read a book",
+    "To change one's behaviour for the better",
+    "To plant trees",
+    "To start a new job"
+   ],
+   "a": 1,
+   "x": "To turn over a new leaf = to start behaving better."
+  },
+  {
+   "s": "E",
+   "q": "Meaning of the idiom: to add fuel to the fire",
+   "o": [
+    "To make a situation worse",
+    "To cook food",
+    "To help someone",
+    "To calm things down"
+   ],
+   "a": 0,
+   "x": "To add fuel to the fire = to make a bad situation worse."
+  },
+  {
+   "s": "E",
+   "q": "One word for: a place where birds are kept",
+   "o": [
+    "Aquarium",
+    "Aviary",
+    "Apiary",
+    "Arboretum"
+   ],
+   "a": 1,
+   "x": "Aviary = for birds; apiary = bees; aquarium = fish; arboretum = trees."
+  },
+  {
+   "s": "E",
+   "q": "One word for: a person who walks on foot",
+   "o": [
+    "Pedestrian",
+    "Pedlar",
+    "Pilgrim",
+    "Passenger"
+   ],
+   "a": 0,
+   "x": "A pedestrian is a person walking, especially in a street."
+  },
+  {
+   "s": "E",
+   "q": "Choose the correctly spelt word.",
+   "o": [
+    "Millennium",
+    "Milennium",
+    "Millenium",
+    "Milenium"
+   ],
+   "a": 0,
+   "x": "Millennium: double l, double n."
+  },
+  {
+   "s": "E",
+   "q": "Improve the sentence if needed: He has been absent since three days.",
+   "o": [
+    "for three days",
+    "from three days",
+    "since three day",
+    "No improvement"
+   ],
+   "a": 0,
+   "x": "'For' with a period of time."
+  },
+  {
+   "s": "E",
+   "q": "Choose the correct question tag: I am right, ___?",
+   "o": [
+    "amn't I",
+    "aren't I",
+    "am I not I",
+    "isn't it"
+   ],
+   "a": 1,
+   "x": "The standard tag for 'I am' is 'aren't I?'."
+  },
+  {
+   "s": "E",
+   "q": "Fill in the blank: She is junior ___ me.",
+   "o": [
+    "than",
+    "to",
+    "from",
+    "with"
+   ],
+   "a": 1,
+   "x": "Junior/senior/superior take 'to'."
+  },
+  {
+   "s": "E",
+   "q": "Fill in the blank: The patient died ___ cholera.",
+   "o": [
+    "from",
+    "of",
+    "by",
+    "with"
+   ],
+   "a": 1,
+   "x": "'Die of' a disease; 'die from' an injury or cause."
+  },
+  {
+   "s": "E",
+   "q": "Fill in the blank: Let us wait ___ the rain stops.",
+   "o": [
+    "unless",
+    "until",
+    "since",
+    "as"
+   ],
+   "a": 1,
+   "x": "'Until' = up to the time that."
+  },
+  {
+   "s": "E",
+   "q": "Change the narration: He said, \"Alas! I have lost my purse.\"",
+   "o": [
+    "He exclaimed sadly that he had lost his purse.",
+    "He said alas that he had lost his purse.",
+    "He exclaimed that he has lost his purse.",
+    "He said sadly he lost my purse."
+   ],
+   "a": 0,
+   "x": "Exclamations are reported with 'exclaimed with sorrow/sadly that …' and back-shifted."
+  },
+  {
+   "s": "E",
+   "q": "Change the narration: He said, \"Let's go home.\"",
+   "o": [
+    "He suggested that they should go home.",
+    "He said let's go home.",
+    "He told to go home.",
+    "He ordered them to go home."
+   ],
+   "a": 0,
+   "x": "'Let's' is reported as 'suggested that they should …'."
+  },
+  {
+   "s": "E",
+   "q": "Change the voice: Who has broken the window?",
+   "o": [
+    "By whom has the window been broken?",
+    "Who has the window broken?",
+    "By whom the window has been broken?",
+    "Whom has broken the window?"
+   ],
+   "a": 0,
+   "x": "'Who' becomes 'By whom', with the passive in question order."
+  },
+  {
+   "s": "E",
+   "q": "Choose the word nearest in meaning to SOLICIT.",
+   "o": [
+    "Request",
+    "Refuse",
+    "Solve",
+    "Comfort"
+   ],
+   "a": 0,
+   "x": "Solicit = ask for or try to obtain."
+  },
+  {
+   "s": "E",
+   "q": "Choose the word opposite in meaning to SPURIOUS.",
+   "o": [
+    "Fake",
+    "Genuine",
+    "False",
+    "Doubtful"
+   ],
+   "a": 1,
+   "x": "Spurious = false or fake; opposite: genuine."
+  },
+  {
+   "s": "E",
+   "q": "Fill in the blank: He walked ___ the room without a word.",
+   "o": [
+    "in",
+    "into",
+    "inside of",
+    "at"
+   ],
+   "a": 1,
+   "x": "'Into' for movement from outside to inside."
+  },
+  {
+   "s": "G",
+   "q": "Who founded the Pala dynasty's great university at Vikramashila?",
+   "o": [
+    "Gopala",
+    "Dharmapala",
+    "Devapala",
+    "Mahipala"
+   ],
+   "a": 1,
+   "x": "Dharmapala founded Vikramashila in the late 8th century."
+  },
+  {
+   "s": "G",
+   "q": "The first Governor-General of India (under the Charter Act of 1833) was:",
+   "o": [
+    "Warren Hastings",
+    "Lord William Bentinck",
+    "Lord Dalhousie",
+    "Lord Canning"
+   ],
+   "a": 1,
+   "x": "Bentinck became the first Governor-General of India in 1833."
+  },
+  {
+   "s": "G",
+   "q": "Sati was declared illegal in 1829 by:",
+   "o": [
+    "Lord Cornwallis",
+    "Lord William Bentinck",
+    "Lord Dalhousie",
+    "Lord Wellesley"
+   ],
+   "a": 1,
+   "x": "Bentinck's Regulation XVII of 1829, supported by Rammohan Roy."
+  },
+  {
+   "s": "G",
+   "q": "The Widow Remarriage Act was passed in:",
+   "o": [
+    "1829",
+    "1856",
+    "1872",
+    "1891"
+   ],
+   "a": 1,
+   "x": "The Hindu Widows' Remarriage Act, 1856, championed by Vidyasagar."
+  },
+  {
+   "s": "G",
+   "q": "Who was known as the 'Grand Old Man of India'?",
+   "o": [
+    "Dadabhai Naoroji",
+    "Gopal Krishna Gokhale",
+    "Bal Gangadhar Tilak",
+    "Surendranath Banerjee"
+   ],
+   "a": 0,
+   "x": "Dadabhai Naoroji, who also wrote on the 'drain of wealth'."
+  },
+  {
+   "s": "G",
+   "q": "The Lucknow Pact (1916) was between the Congress and the:",
+   "o": [
+    "Muslim League",
+    "Hindu Mahasabha",
+    "British government",
+    "Swaraj Party"
+   ],
+   "a": 0,
+   "x": "The Congress and the Muslim League agreed on joint demands in 1916."
+  },
+  {
+   "s": "G",
+   "q": "Khudiram Bose was hanged in 1908 for a bomb attack at:",
+   "o": [
+    "Muzaffarpur",
+    "Midnapore",
+    "Alipore",
+    "Chittagong"
+   ],
+   "a": 0,
+   "x": "He and Prafulla Chaki targeted magistrate Kingsford at Muzaffarpur."
+  },
+  {
+   "s": "G",
+   "q": "The Chittagong Armoury Raid (1930) was led by:",
+   "o": [
+    "Surya Sen",
+    "Bagha Jatin",
+    "Rash Behari Bose",
+    "Binoy Basu"
+   ],
+   "a": 0,
+   "x": "Masterda Surya Sen led the raid on 18 April 1930."
+  },
+  {
+   "s": "G",
+   "q": "Who founded the Vijayanagara Empire?",
+   "o": [
+    "Krishnadeva Raya",
+    "Harihara and Bukka",
+    "Devaraya II",
+    "Rama Raya"
+   ],
+   "a": 1,
+   "x": "Harihara I and Bukka Raya founded it in 1336."
+  },
+  {
+   "s": "G",
+   "q": "Who built the Fatehpur Sikri's Buland Darwaza?",
+   "o": [
+    "Babur",
+    "Akbar",
+    "Jahangir",
+    "Shah Jahan"
+   ],
+   "a": 1,
+   "x": "Akbar built it to mark his Gujarat victory (1575–76)."
+  },
+  {
+   "s": "G",
+   "q": "The Sundarbans National Park was declared a UNESCO World Heritage Site in:",
+   "o": [
+    "1977",
+    "1987",
+    "1997",
+    "2007"
+   ],
+   "a": 1,
+   "x": "It was inscribed in 1987."
+  },
+  {
+   "s": "G",
+   "q": "The Ajodhya Hills are in which district of West Bengal?",
+   "o": [
+    "Bankura",
+    "Purulia",
+    "Jhargram",
+    "Birbhum"
+   ],
+   "a": 1,
+   "x": "The Ajodhya Hills, part of the Chota Nagpur plateau, are in Purulia."
+  },
+  {
+   "s": "G",
+   "q": "Which river is known as the 'Dakshin Ganga'?",
+   "o": [
+    "Krishna",
+    "Godavari",
+    "Kaveri",
+    "Mahanadi"
+   ],
+   "a": 1,
+   "x": "The Godavari is called the Dakshin Ganga."
+  },
+  {
+   "s": "G",
+   "q": "The Loktak Lake, with floating 'phumdis', is in:",
+   "o": [
+    "Assam",
+    "Manipur",
+    "Meghalaya",
+    "Tripura"
+   ],
+   "a": 1,
+   "x": "Loktak in Manipur has Keibul Lamjao, the only floating national park."
+  },
+  {
+   "s": "G",
+   "q": "Which Indian state has the highest literacy rate (Census 2011)?",
+   "o": [
+    "Kerala",
+    "Mizoram",
+    "Goa",
+    "Tripura"
+   ],
+   "a": 0,
+   "x": "Kerala, at about 94%."
+  },
+  {
+   "s": "G",
+   "q": "The Shompen and Great Andamanese are tribes of:",
+   "o": [
+    "Lakshadweep",
+    "Andaman and Nicobar Islands",
+    "Nagaland",
+    "Sikkim"
+   ],
+   "a": 1,
+   "x": "Both live in the Andaman and Nicobar Islands (the Shompen in Great Nicobar)."
+  },
+  {
+   "s": "G",
+   "q": "Which river does NOT flow into the Bay of Bengal?",
+   "o": [
+    "Mahanadi",
+    "Godavari",
+    "Narmada",
+    "Krishna"
+   ],
+   "a": 2,
+   "x": "The Narmada flows west into the Arabian Sea."
+  },
+  {
+   "s": "G",
+   "q": "Under which Article can the President declare President's Rule in a state?",
+   "o": [
+    "Article 352",
+    "Article 356",
+    "Article 360",
+    "Article 365"
+   ],
+   "a": 1,
+   "x": "Article 356, on failure of constitutional machinery in a state."
+  },
+  {
+   "s": "G",
+   "q": "The Right to Property was removed from Fundamental Rights by the:",
+   "o": [
+    "42nd Amendment",
+    "44th Amendment",
+    "52nd Amendment",
+    "86th Amendment"
+   ],
+   "a": 1,
+   "x": "The 44th Amendment (1978) made it a legal right under Article 300A."
+  },
+  {
+   "s": "G",
+   "q": "The Comptroller and Auditor General of India reports to:",
+   "o": [
+    "The Prime Minister",
+    "The President, who places reports before Parliament",
+    "The Finance Minister",
+    "The Supreme Court"
+   ],
+   "a": 1,
+   "x": "CAG reports go to the President (or Governor) and are laid before the legislature."
+  },
+  {
+   "s": "G",
+   "q": "The quorum to hold a meeting of the Lok Sabha is:",
+   "o": [
+    "One-fourth of members",
+    "One-tenth of members",
+    "One-third of members",
+    "Half of members"
+   ],
+   "a": 1,
+   "x": "One-tenth of the total membership."
+  },
+  {
+   "s": "G",
+   "q": "Who was the first woman Chief Minister in India?",
+   "o": [
+    "Sucheta Kripalani",
+    "Indira Gandhi",
+    "Nandini Satpathy",
+    "Mamata Banerjee"
+   ],
+   "a": 0,
+   "x": "Sucheta Kripalani became CM of Uttar Pradesh in 1963."
+  },
+  {
+   "s": "G",
+   "q": "A bill becomes a law after it receives the assent of the:",
+   "o": [
+    "Speaker",
+    "Prime Minister",
+    "President",
+    "Chief Justice"
+   ],
+   "a": 2,
+   "x": "Central bills need the President's assent."
+  },
+  {
+   "s": "G",
+   "q": "Which committee recommended the three-tier Panchayati Raj system?",
+   "o": [
+    "Ashok Mehta Committee",
+    "Balwant Rai Mehta Committee",
+    "Sarkaria Commission",
+    "Kothari Commission"
+   ],
+   "a": 1,
+   "x": "Balwant Rai Mehta Committee (1957)."
+  },
+  {
+   "s": "G",
+   "q": "The 'GDP' of a country is the total value of:",
+   "o": [
+    "Exports only",
+    "All final goods and services produced within the country in a year",
+    "Government spending",
+    "Money supply"
+   ],
+   "a": 1,
+   "x": "GDP measures final goods and services produced within a country's borders."
+  },
+  {
+   "s": "G",
+   "q": "Which tax was replaced by GST?",
+   "o": [
+    "Income tax",
+    "VAT and many indirect taxes",
+    "Corporate tax",
+    "Wealth tax"
+   ],
+   "a": 1,
+   "x": "GST subsumed VAT, excise, service tax and other indirect taxes."
+  },
+  {
+   "s": "G",
+   "q": "The 'Kisan Credit Card' scheme was launched in:",
+   "o": [
+    "1991",
+    "1998",
+    "2004",
+    "2014"
+   ],
+   "a": 1,
+   "x": "It was launched in August 1998 through NABARD."
+  },
+  {
+   "s": "G",
+   "q": "Which instrument measures relative humidity?",
+   "o": [
+    "Hygrometer",
+    "Hydrometer",
+    "Pyrometer",
+    "Lactometer"
+   ],
+   "a": 0,
+   "x": "Hygrometer measures humidity; hydrometer measures liquid density."
+  },
+  {
+   "s": "G",
+   "q": "Which of these is a non-renewable source of energy?",
+   "o": [
+    "Solar",
+    "Wind",
+    "Coal",
+    "Tidal"
+   ],
+   "a": 2,
+   "x": "Coal is a fossil fuel and cannot be replaced quickly."
+  },
+  {
+   "s": "G",
+   "q": "Malaria is spread by the:",
+   "o": [
+    "Female Anopheles mosquito",
+    "Male Anopheles mosquito",
+    "Aedes mosquito",
+    "Housefly"
+   ],
+   "a": 0,
+   "x": "The female Anopheles transmits the Plasmodium parasite."
+  },
+  {
+   "s": "G",
+   "q": "The process by which plants lose water through leaves is called:",
+   "o": [
+    "Respiration",
+    "Transpiration",
+    "Photosynthesis",
+    "Osmosis"
+   ],
+   "a": 1,
+   "x": "Transpiration, mainly through the stomata."
+  },
+  {
+   "s": "G",
+   "q": "Which gas is released when baking soda reacts with vinegar?",
+   "o": [
+    "Oxygen",
+    "Hydrogen",
+    "Carbon dioxide",
+    "Nitrogen"
+   ],
+   "a": 2,
+   "x": "Sodium bicarbonate + acetic acid gives CO₂."
+  },
+  {
+   "s": "G",
+   "q": "Who won the ICC Women's T20 World Cup 2026, and whom did they beat in the final?",
+   "o": [
+    "England, beating Australia",
+    "Australia, beating England",
+    "India, beating Australia",
+    "Australia, beating India"
+   ],
+   "a": 1,
+   "x": "Australia beat England by 7 wickets at Lord's for their 7th title."
+  },
+  {
+   "s": "G",
+   "q": "The 2026 FIFA World Cup final was won by Spain with a goal by:",
+   "o": [
+    "Lamine Yamal",
+    "Ferran Torres",
+    "Pedri",
+    "Dani Olmo"
+   ],
+   "a": 1,
+   "x": "Ferran Torres scored in the 106th minute; Spain won 1–0 after extra time."
+  },
+  {
+   "s": "G",
+   "q": "Kumkum Anil Mohod made history at the 2026 Asian Games in which sport?",
+   "o": [
+    "Shooting",
+    "Archery",
+    "Wrestling",
+    "Boxing"
+   ],
+   "a": 1,
+   "x": "She won India's first women's individual recurve archery gold."
+  },
+  {
+   "s": "G",
+   "q": "Which state's ruling party TVK is led by Chief Minister Vijay?",
+   "o": [
+    "Kerala",
+    "Tamil Nadu",
+    "Karnataka",
+    "Andhra Pradesh"
+   ],
+   "a": 1,
+   "x": "TVK (Tamilaga Vettri Kazhagam) won the 2026 Tamil Nadu election."
+  },
+  {
+   "s": "G",
+   "q": "The West Bengal Assembly passed the Land Reforms (Amendment) Bill on:",
+   "o": [
+    "1 December 2026",
+    "7 December 2026",
+    "23 November 2026",
+    "15 August 2026"
+   ],
+   "a": 1,
+   "x": "It was passed on 7 December 2026."
+  },
+  {
+   "s": "G",
+   "q": "The 'Bhawaiya' folk songs belong mainly to which region of West Bengal?",
+   "o": [
+    "Sundarbans",
+    "North Bengal (Cooch Behar–Jalpaiguri)",
+    "Purulia",
+    "Nadia"
+   ],
+   "a": 1,
+   "x": "Bhawaiya is the folk music of the Rajbanshi people of North Bengal."
+  },
+  {
+   "s": "G",
+   "q": "Which personality from Bengal founded the 'Ramakrishna Math' at Belur?",
+   "o": [
+    "Sri Ramakrishna",
+    "Swami Vivekananda",
+    "Sister Nivedita",
+    "Swami Brahmananda"
+   ],
+   "a": 1,
+   "x": "Vivekananda set up the Math at Belur in 1898."
+  },
+  {
+   "s": "G",
+   "q": "Which Bengali scientist founded the Indian Association for the Cultivation of Science (1876)?",
+   "o": [
+    "Mahendralal Sircar",
+    "J. C. Bose",
+    "P. C. Ray",
+    "C. V. Raman"
+   ],
+   "a": 0,
+   "x": "Dr Mahendralal Sircar founded IACS, where Raman later did his Nobel work."
+  },
+  {
+   "s": "M",
+   "q": "A number when increased by 15% becomes 920. The number is:",
+   "o": [
+    "780",
+    "800",
+    "820",
+    "840"
+   ],
+   "a": 1,
+   "x": "920/1.15 = 800."
+  },
+  {
+   "s": "M",
+   "q": "In a test, 40% failed in Maths, 30% failed in Science and 15% failed in both. The percentage who passed in both is:",
+   "o": [
+    "35%",
+    "45%",
+    "50%",
+    "55%"
+   ],
+   "a": 1,
+   "x": "Failed in at least one = 40 + 30 − 15 = 55%, so 45% passed both."
+  },
+  {
+   "s": "M",
+   "q": "The price of a TV is first increased by 20% and then reduced by 20%. Compared with the original price, it is now:",
+   "o": [
+    "Same",
+    "4% less",
+    "4% more",
+    "2% less"
+   ],
+   "a": 1,
+   "x": "1.2 × 0.8 = 0.96, 4% less."
+  },
+  {
+   "s": "M",
+   "q": "A man sells a cycle for ₹1,710 at a loss of 5%. To gain 5%, he should sell it for:",
+   "o": [
+    "₹1,800",
+    "₹1,890",
+    "₹1,900",
+    "₹1,850"
+   ],
+   "a": 1,
+   "x": "CP = 1710/0.95 = 1800; at 5% gain = ₹1,890."
+  },
+  {
+   "s": "M",
+   "q": "If the selling price is doubled, the profit triples. The profit percent is:",
+   "o": [
+    "50%",
+    "100%",
+    "66 2/3%",
+    "120%"
+   ],
+   "a": 1,
+   "x": "2S − C = 3(S − C) → S = 2C, so profit = 100%."
+  },
+  {
+   "s": "M",
+   "q": "A retailer buys 40 kg of rice at ₹30/kg and 20 kg at ₹36/kg, mixes them and sells the mix at ₹35.20/kg. His gain percent is:",
+   "o": [
+    "10%",
+    "12%",
+    "15%",
+    "8%"
+   ],
+   "a": 0,
+   "x": "Cost = 1200 + 720 = 1920 for 60 kg = ₹32/kg; gain = 3.2/32 = 10%."
+  },
+  {
+   "s": "M",
+   "q": "What sum will give ₹1,500 as simple interest in 5 years at 6% a year?",
+   "o": [
+    "₹4,500",
+    "₹5,000",
+    "₹5,500",
+    "₹6,000"
+   ],
+   "a": 1,
+   "x": "P = 1500 × 100/(6 × 5) = ₹5,000."
+  },
+  {
+   "s": "M",
+   "q": "The compound interest on ₹5,000 at 8% a year for 2 years, compounded annually, is:",
+   "o": [
+    "₹800",
+    "₹832",
+    "₹840",
+    "₹820"
+   ],
+   "a": 1,
+   "x": "5000 × 1.1664 − 5000 = ₹832."
+  },
+  {
+   "s": "M",
+   "q": "A sum triples itself in 20 years at simple interest. The rate is:",
+   "o": [
+    "10%",
+    "15%",
+    "12%",
+    "20%"
+   ],
+   "a": 0,
+   "x": "Interest = 2P in 20 years: r = 200/20 = 10%."
+  },
+  {
+   "s": "M",
+   "q": "Two numbers are in the ratio 5 : 7. If 6 is subtracted from each, the ratio becomes 3 : 5. The smaller number is:",
+   "o": [
+    "12",
+    "15",
+    "18",
+    "20"
+   ],
+   "a": 1,
+   "x": "(5x − 6)/(7x − 6) = 3/5 → 25x − 30 = 21x − 18 → x = 3; smaller = 15."
+  },
+  {
+   "s": "M",
+   "q": "₹780 is divided among A, B and C in the ratio 1/2 : 1/3 : 1/4. B gets:",
+   "o": [
+    "₹240",
+    "₹260",
+    "₹280",
+    "₹360"
+   ],
+   "a": 0,
+   "x": "Ratio = 6 : 4 : 3 (×12). B = 780 × 4/13 = ₹240."
+  },
+  {
+   "s": "M",
+   "q": "A and B are partners. A invests ₹12,000 for 8 months and B ₹16,000 for some months. Profits are shared equally. B's money was in for:",
+   "o": [
+    "4 months",
+    "6 months",
+    "8 months",
+    "5 months"
+   ],
+   "a": 1,
+   "x": "12000 × 8 = 16000 × t → t = 6 months."
+  },
+  {
+   "s": "M",
+   "q": "The average of 9 numbers is 30. The average of the first 5 is 25 and of the last 5 is 35. The 5th number is:",
+   "o": [
+    "25",
+    "28",
+    "30",
+    "35"
+   ],
+   "a": 2,
+   "x": "5 × 25 + 5 × 35 − 9 × 30 = 125 + 175 − 270 = 30."
+  },
+  {
+   "s": "M",
+   "q": "The average of three numbers is 28. The first is twice the second and the second is twice the third. The first number is:",
+   "o": [
+    "36",
+    "48",
+    "42",
+    "24"
+   ],
+   "a": 1,
+   "x": "4x + 2x + x = 84 → x = 12; first = 48."
+  },
+  {
+   "s": "M",
+   "q": "Ten years ago A was half B's age. If the ratio of their present ages is 3 : 4, the sum of their present ages is:",
+   "o": [
+    "30",
+    "35",
+    "40",
+    "45"
+   ],
+   "a": 1,
+   "x": "(3x − 10) = (4x − 10)/2 → 6x − 20 = 4x − 10 → x = 5; sum = 35."
+  },
+  {
+   "s": "M",
+   "q": "A can finish a work in 18 days and B in 15 days. B worked for 10 days and left. A alone can finish the rest in:",
+   "o": [
+    "5 days",
+    "6 days",
+    "8 days",
+    "9 days"
+   ],
+   "a": 1,
+   "x": "B does 10/15 = 2/3; rest 1/3 takes A 18/3 = 6 days."
+  },
+  {
+   "s": "M",
+   "q": "20 women can do a job in 16 days. 16 men can do it in 15 days. The ratio of the work rate of a man to that of a woman is:",
+   "o": [
+    "4 : 3",
+    "3 : 4",
+    "5 : 3",
+    "5 : 4"
+   ],
+   "a": 0,
+   "x": "20 × 16 = 320 woman-days = 16 × 15 = 240 man-days; man : woman = 320 : 240 = 4 : 3."
+  },
+  {
+   "s": "M",
+   "q": "A tap fills a tank in 4 hours. Because of a leak it takes 5 hours. The leak alone would empty the full tank in:",
+   "o": [
+    "16 hours",
+    "20 hours",
+    "18 hours",
+    "9 hours"
+   ],
+   "a": 1,
+   "x": "1/4 − 1/5 = 1/20, so 20 hours."
+  },
+  {
+   "s": "M",
+   "q": "A train at 60 km/h crosses a bridge in 30 seconds. If the train is 150 m long, the bridge is:",
+   "o": [
+    "300 m",
+    "350 m",
+    "400 m",
+    "450 m"
+   ],
+   "a": 1,
+   "x": "60 km/h = 50/3 m/s; distance = 500 m; bridge = 500 − 150 = 350 m."
+  },
+  {
+   "s": "M",
+   "q": "A train 300 m long crosses a man walking at 6 km/h in the opposite direction in 15 seconds. The speed of the train is:",
+   "o": [
+    "60 km/h",
+    "66 km/h",
+    "72 km/h",
+    "78 km/h"
+   ],
+   "a": 1,
+   "x": "Relative speed = 300/15 = 20 m/s = 72 km/h; train = 72 − 6 = 66 km/h."
+  },
+  {
+   "s": "M",
+   "q": "Walking at 4/5 of his usual speed, a man reaches 10 minutes late. His usual time is:",
+   "o": [
+    "30 min",
+    "40 min",
+    "45 min",
+    "50 min"
+   ],
+   "a": 1,
+   "x": "Time becomes 5/4 of usual; the extra 1/4 = 10 min, so usual = 40 min."
+  },
+  {
+   "s": "M",
+   "q": "A swimmer swims 12 km downstream and 8 km upstream, taking 2 hours each time. The speed of the current is:",
+   "o": [
+    "1 km/h",
+    "1.5 km/h",
+    "2 km/h",
+    "2.5 km/h"
+   ],
+   "a": 0,
+   "x": "Down 6, up 4; current = (6 − 4)/2 = 1 km/h."
+  },
+  {
+   "s": "M",
+   "q": "Tea worth ₹126/kg and ₹135/kg is mixed with a third variety in the ratio 1 : 1 : 2. The mixture is worth ₹153/kg. The third variety costs:",
+   "o": [
+    "₹169.50",
+    "₹170",
+    "₹175.50",
+    "₹180"
+   ],
+   "a": 2,
+   "x": "126 + 135 + 2x = 4 × 153 = 612 → x = 175.50."
+  },
+  {
+   "s": "M",
+   "q": "The least number of square tiles needed to pave a floor 15 m 17 cm long and 9 m 2 cm wide is:",
+   "o": [
+    "814",
+    "841",
+    "804",
+    "850"
+   ],
+   "a": 0,
+   "x": "HCF(1517, 902) = 41 cm; tiles = (1517/41) × (902/41) = 37 × 22 = 814."
+  },
+  {
+   "s": "M",
+   "q": "Which is the largest fraction: 3/5, 5/8, 7/11, 2/3?",
+   "o": [
+    "3/5",
+    "5/8",
+    "7/11",
+    "2/3"
+   ],
+   "a": 3,
+   "x": "In decimals: 0.600, 0.625, 0.636, 0.667. So 2/3."
+  },
+  {
+   "s": "M",
+   "q": "If 1/x + 1/y = 1/12 and x = 20, then y is:",
+   "o": [
+    "25",
+    "30",
+    "35",
+    "40"
+   ],
+   "a": 1,
+   "x": "1/y = 1/12 − 1/20 = 1/30, so y = 30."
+  },
+  {
+   "s": "M",
+   "q": "√(0.0169) = ?",
+   "o": [
+    "0.013",
+    "0.13",
+    "1.3",
+    "0.0013"
+   ],
+   "a": 1,
+   "x": "0.13 × 0.13 = 0.0169."
+  },
+  {
+   "s": "M",
+   "q": "The radius of a circle is increased by 10%. Its area increases by:",
+   "o": [
+    "10%",
+    "20%",
+    "21%",
+    "11%"
+   ],
+   "a": 2,
+   "x": "1.1² = 1.21, a 21% increase."
+  },
+  {
+   "s": "M",
+   "q": "A rectangular park 60 m × 40 m has a path 2 m wide running all round it inside. The area of the path is:",
+   "o": [
+    "384 m²",
+    "400 m²",
+    "368 m²",
+    "420 m²"
+   ],
+   "a": 0,
+   "x": "Inner park 56 × 36 = 2016; 2400 − 2016 = 384 m²."
+  },
+  {
+   "s": "M",
+   "q": "The sum of the interior angles of a hexagon is:",
+   "o": [
+    "540°",
+    "720°",
+    "900°",
+    "1080°"
+   ],
+   "a": 1,
+   "x": "(6 − 2) × 180 = 720°."
+  }
+ ]
+}

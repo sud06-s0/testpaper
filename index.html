@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Clerkship Mock Tests</title>
-<meta name="claude:search" content="Five timed mock tests for the WBPSC Clerkship Part I exam, each with 100 multiple-choice questions in English, General Studies and Arithmetic, set above the level of past papers. Pick a set and a section, answer against a countdown using an OMR-style bubble palette, mark questions for review, then get a score with quarter-mark negative marking and a full answer review with explanations. Also called a practice paper, mock exam or test series.">
+<meta name="claude:search" content="Ten timed mock tests for the WBPSC Clerkship Part I exam, each with 100 multiple-choice questions in English, General Studies and Arithmetic, set above the level of past papers. Pick a set and a section, answer against a countdown using an OMR-style bubble palette, mark questions for review, then get a score with quarter-mark negative marking and a full answer review with explanations. Also called a practice paper, mock exam or test series.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:wght@500;600&display=swap" rel="stylesheet">
 <style>
@@ -37,7 +37,7 @@ h1,h2{font-family:"IBM Plex Serif",Georgia,serif;line-height:1.1;text-wrap:balan
 .top .btn.ghost{border-color:#454857;color:#f3f3f6}
 </style>
 <header class="top" id="top">
-  <div><b>WBPSC Clerkship · Part I mock tests</b><div class="tsub" id="tmode">5 sets · tier-2 level · harder than the 2019 and 2023 papers</div></div>
+  <div><b>WBPSC Clerkship · Part I mock tests</b><div class="tsub" id="tmode">10 sets · tier-2 level · harder than the 2019 and 2023 papers</div></div>
   <div class="sp"></div>
   <a class="btn ghost" id="gkLink" href="gk.html" style="text-decoration:none;display:inline-flex;align-items:center;min-height:44px;box-sizing:border-box;border-radius:10px">Monthly GK · audio</a>
   <button class="btn ghost hide" id="homeBtn">All sets</button>
@@ -75,7 +75,7 @@ h1,h2{font-family:"IBM Plex Serif",Georgia,serif;line-height:1.1;text-wrap:balan
 </style>
 <main class="wrap" id="start">
   <div class="intro">
-    <h1>Five harder Part I papers, timed like the real one</h1>
+    <h1>Ten harder Part I papers, timed like the real one</h1>
     <p class="lead">Each set is 100 new questions built from the syllabus and the patterns in the official 2019 and 2023 Clerkship papers, pushed a level up: multi-step Arithmetic, tighter English traps, deeper GS with 2026 current affairs. Score 70+ here and the real paper will feel easy.</p>
   </div>
   <div class="sets" id="sets"></div>
@@ -195,7 +195,7 @@ th:first-child,td:first-child{text-align:left}th{font-size:13px;color:var(--mute
 <script>
 {
 const SEC={E:"English",G:"General Studies",M:"Arithmetic"};
-const SETS=[1,2,3,4,5];
+const SETS=[1,2,3,4,5,6,7,8,9,10];
 const MODES=[{id:"full",n:"Full Part I paper",d:"30 English · 40 GS · 30 Arithmetic",min:90,f:()=>true},{id:"E",n:"English only",d:"30 questions",min:22,f:q=>q.s==="E"},{id:"G",n:"General Studies only",d:"40 questions",min:25,f:q=>q.s==="G"},{id:"M",n:"Arithmetic only",d:"30 questions, tier-2 level",min:35,f:q=>q.s==="M"}];
 const $=id=>document.getElementById(id);
 const KEY=n=>"wbpsc-mock-v2-s"+n, HIST="wbpsc-mock-v2-hist";
@@ -257,7 +257,7 @@ $("submitBtn").onclick=()=>{const un=st.ans.filter(a=>a<0).length,mk=st.mk.filte
   $("dlgP").textContent=`${st.idx.length-un} answered, ${un} unanswered${mk?", "+mk+" marked for review":""}. Time left: ${fmt((st.end-Date.now())/1000)}.`;$("dlg").classList.remove("hide");$("dlgYes").focus()};
 $("dlgNo").onclick=()=>$("dlg").classList.add("hide");
 $("dlgYes").onclick=()=>{$("dlg").classList.add("hide");finish()};
-$("homeBtn").onclick=()=>{clearInterval(tick);if(st&&!st.done)save();st=null;$("tmode").textContent="5 sets · tier-2 level · harder than the 2019 and 2023 papers";renderSets();showView("start")};
+$("homeBtn").onclick=()=>{clearInterval(tick);if(st&&!st.done)save();st=null;$("tmode").textContent="10 sets · tier-2 level · harder than the 2019 and 2023 papers";renderSets();showView("start")};
 
 function tally(){const qs=list();let c=0,w=0,s=0;const by={};
   qs.forEach((q,i)=>{const r=by[q.s]||(by[q.s]={c:0,w:0,s:0,n:0});r.n++;const a=st.ans[i];if(a<0){s++;r.s++}else if(a===q.a){c++;r.c++}else{w++;r.w++}});return {qs,c,w,s,by,sc:c-w*.25}}
@@ -278,7 +278,7 @@ function renderReview(){const qs=list();const esc=t=>String(t).replace(/[&<>"']/
     return `<div class="rv"><div class="h"><span>Q${i+1} · ${SEC[q.s]}</span><span class="tag ${stt==="correct"?"ok":stt==="wrong"?"bad":""}">${stt==="correct"?"Correct +1":stt==="wrong"?"Wrong −¼":"Skipped 0"}</span></div><p class="q">${esc(q.q)}</p><ol>${q.o.map((o,j)=>`<li class="${j===q.a?"c":j===a?"w":""}">${"ABCD"[j]}. ${esc(o)}</li>`).join("")}</ol><p class="x"><b>Why:</b> ${esc(q.x)}</p></div>`}).join("")||`<p style="color:var(--mute)">Nothing here.</p>`}
 $("filters").onclick=e=>{const b=e.target.closest(".tab");if(b){rvFilter=b.dataset.f;[...$("filters").children].forEach(t=>t.classList.toggle("on",t===b));renderReview()}};
 $("again").onclick=()=>{const n=st.set,m=st.mode;wr(KEY(n),null);begin(n,m)};
-$("toSets").onclick=()=>{wr(KEY(st.set),null);pick=st.set<5?st.set+1:1;st=null;rvFilter="all";$("tmode").textContent="5 sets · tier-2 level · harder than the 2019 and 2023 papers";renderSets();showView("start")};
+$("toSets").onclick=()=>{wr(KEY(st.set),null);pick=st.set<SETS.length?st.set+1:1;st=null;rvFilter="all";$("tmode").textContent="10 sets · tier-2 level · harder than the 2019 and 2023 papers";renderSets();showView("start")};
 
 renderSets();
 }

@@ -1,0 +1,1207 @@
+{
+ "id": 8,
+ "title": "Set 8",
+ "seed": 2258,
+ "questions": [
+  {
+   "s": "E",
+   "q": "Choose the word nearest in meaning to AMIABLE.",
+   "o": [
+    "Hostile",
+    "Pleasant",
+    "Shy",
+    "Clever"
+   ],
+   "a": 1,
+   "x": "Amiable = friendly and pleasant."
+  },
+  {
+   "s": "E",
+   "q": "Choose the word nearest in meaning to FORTITUDE.",
+   "o": [
+    "Weakness",
+    "Courage",
+    "Luck",
+    "Wealth"
+   ],
+   "a": 1,
+   "x": "Fortitude = courage in pain or adversity."
+  },
+  {
+   "s": "E",
+   "q": "Choose the word nearest in meaning to ERUDITE.",
+   "o": [
+    "Learned",
+    "Ignorant",
+    "Rude",
+    "Wealthy"
+   ],
+   "a": 0,
+   "x": "Erudite = having great knowledge, scholarly."
+  },
+  {
+   "s": "E",
+   "q": "Choose the word nearest in meaning to INDOLENT.",
+   "o": [
+    "Active",
+    "Lazy",
+    "Honest",
+    "Angry"
+   ],
+   "a": 1,
+   "x": "Indolent = wanting to avoid activity, lazy."
+  },
+  {
+   "s": "E",
+   "q": "Choose the word opposite in meaning to AFFLUENT.",
+   "o": [
+    "Rich",
+    "Poor",
+    "Famous",
+    "Generous"
+   ],
+   "a": 1,
+   "x": "Affluent = wealthy; opposite: poor."
+  },
+  {
+   "s": "E",
+   "q": "Choose the word opposite in meaning to CONVERGE.",
+   "o": [
+    "Meet",
+    "Diverge",
+    "Gather",
+    "Unite"
+   ],
+   "a": 1,
+   "x": "Converge = come together; diverge = move apart."
+  },
+  {
+   "s": "E",
+   "q": "Choose the word opposite in meaning to DEFICIT.",
+   "o": [
+    "Loss",
+    "Surplus",
+    "Shortage",
+    "Debt"
+   ],
+   "a": 1,
+   "x": "Deficit = shortfall; opposite: surplus."
+  },
+  {
+   "s": "E",
+   "q": "Choose the word opposite in meaning to EXONERATE.",
+   "o": [
+    "Blame",
+    "Free",
+    "Excuse",
+    "Forgive"
+   ],
+   "a": 0,
+   "x": "Exonerate = declare free from blame; opposite: blame/accuse."
+  },
+  {
+   "s": "E",
+   "q": "Spot the part with an error:\n(A) The quality of / (B) these mangoes / (C) are not good / (D) No error",
+   "o": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "a": 2,
+   "x": "The subject is 'quality' (singular): 'is not good'."
+  },
+  {
+   "s": "E",
+   "q": "Spot the part with an error:\n(A) He did not / (B) went to school / (C) yesterday / (D) No error",
+   "o": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "a": 1,
+   "x": "After 'did', use the base form: 'did not go'."
+  },
+  {
+   "s": "E",
+   "q": "Spot the part with an error:\n(A) My brother and I / (B) am going / (C) to the market / (D) No error",
+   "o": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "a": 1,
+   "x": "Two subjects joined by 'and' are plural: 'are going'."
+  },
+  {
+   "s": "E",
+   "q": "Spot the part with an error:\n(A) She has / (B) a lot of work / (C) to finish today / (D) No error",
+   "o": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "a": 3,
+   "x": "The sentence is correct."
+  },
+  {
+   "s": "E",
+   "q": "Spot the part with an error:\n(A) I have seen him / (B) yesterday / (C) in the market / (D) No error",
+   "o": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "a": 0,
+   "x": "With a past time word ('yesterday') use simple past: 'I saw him yesterday'."
+  },
+  {
+   "s": "E",
+   "q": "Meaning of the idiom: to cry wolf",
+   "o": [
+    "To be very sad",
+    "To give a false alarm",
+    "To be afraid of animals",
+    "To shout loudly"
+   ],
+   "a": 1,
+   "x": "To cry wolf = to raise a false alarm, so people stop believing you."
+  },
+  {
+   "s": "E",
+   "q": "Meaning of the idiom: in hot water",
+   "o": [
+    "In trouble",
+    "Taking a bath",
+    "Very angry",
+    "Very busy"
+   ],
+   "a": 0,
+   "x": "In hot water = in trouble."
+  },
+  {
+   "s": "E",
+   "q": "Meaning of the idiom: to hit the nail on the head",
+   "o": [
+    "To hurt oneself",
+    "To say exactly the right thing",
+    "To work as a carpenter",
+    "To fail badly"
+   ],
+   "a": 1,
+   "x": "To hit the nail on the head = to describe something exactly."
+  },
+  {
+   "s": "E",
+   "q": "One word for: a person who knows many languages",
+   "o": [
+    "Linguist",
+    "Polyglot",
+    "Bilingual",
+    "Translator"
+   ],
+   "a": 1,
+   "x": "Polyglot = someone who speaks many languages. Bilingual = two languages."
+  },
+  {
+   "s": "E",
+   "q": "One word for: a list of books or articles on a subject",
+   "o": [
+    "Biography",
+    "Bibliography",
+    "Catalogue",
+    "Glossary"
+   ],
+   "a": 1,
+   "x": "Bibliography = a list of books and writings used or relevant."
+  },
+  {
+   "s": "E",
+   "q": "Choose the correctly spelt word.",
+   "o": [
+    "Necessary",
+    "Neccessary",
+    "Necesary",
+    "Neccesary"
+   ],
+   "a": 0,
+   "x": "Necessary: one c, double s."
+  },
+  {
+   "s": "E",
+   "q": "Improve the sentence if needed: The child is fond to play cricket.",
+   "o": [
+    "fond of playing",
+    "fond for playing",
+    "fond in playing",
+    "No improvement"
+   ],
+   "a": 0,
+   "x": "'Fond of' + gerund: 'fond of playing'."
+  },
+  {
+   "s": "E",
+   "q": "Choose the correct question tag: He hardly ever smiles, ___?",
+   "o": [
+    "doesn't he",
+    "does he",
+    "is he",
+    "isn't he"
+   ],
+   "a": 1,
+   "x": "'Hardly' is negative in meaning, so the tag is positive: 'does he?'."
+  },
+  {
+   "s": "E",
+   "q": "Fill in the blank: She was angry ___ me for being late.",
+   "o": [
+    "on",
+    "with",
+    "at",
+    "for"
+   ],
+   "a": 1,
+   "x": "Angry with a person; angry at/about a thing."
+  },
+  {
+   "s": "E",
+   "q": "Fill in the blank: He has lived in Kolkata ___ ten years.",
+   "o": [
+    "since",
+    "for",
+    "from",
+    "by"
+   ],
+   "a": 1,
+   "x": "'For' with a period of time."
+  },
+  {
+   "s": "E",
+   "q": "Fill in the blank: By the time we arrived, the film ___.",
+   "o": [
+    "started",
+    "has started",
+    "had started",
+    "starts"
+   ],
+   "a": 2,
+   "x": "Past perfect for the action completed before another past action."
+  },
+  {
+   "s": "E",
+   "q": "Change the narration: He said to me, \"Where are you going?\"",
+   "o": [
+    "He asked me where I was going.",
+    "He asked me where was I going.",
+    "He said to me where I am going.",
+    "He asked me where I am going."
+   ],
+   "a": 0,
+   "x": "In reported questions use statement word order and back-shift: 'where I was going'."
+  },
+  {
+   "s": "E",
+   "q": "Change the narration: She said, \"I have finished my work.\"",
+   "o": [
+    "She said that she has finished her work.",
+    "She said that she had finished her work.",
+    "She said that I had finished my work.",
+    "She told that she finished her work."
+   ],
+   "a": 1,
+   "x": "Present perfect → past perfect."
+  },
+  {
+   "s": "E",
+   "q": "Change the voice: She is writing a letter.",
+   "o": [
+    "A letter is written by her.",
+    "A letter is being written by her.",
+    "A letter was being written by her.",
+    "A letter has been written by her."
+   ],
+   "a": 1,
+   "x": "Present continuous → 'is/are being + past participle'."
+  },
+  {
+   "s": "E",
+   "q": "Choose the word nearest in meaning to RECALCITRANT.",
+   "o": [
+    "Obedient",
+    "Stubbornly disobedient",
+    "Thoughtful",
+    "Generous"
+   ],
+   "a": 1,
+   "x": "Recalcitrant = refusing to obey or co-operate."
+  },
+  {
+   "s": "E",
+   "q": "Choose the word opposite in meaning to PROFOUND.",
+   "o": [
+    "Deep",
+    "Shallow",
+    "Wise",
+    "Serious"
+   ],
+   "a": 1,
+   "x": "Profound = very deep; opposite: shallow."
+  },
+  {
+   "s": "E",
+   "q": "Fill in the blank: Neither of the two answers ___ correct.",
+   "o": [
+    "are",
+    "is",
+    "were",
+    "have been"
+   ],
+   "a": 1,
+   "x": "'Neither of' takes a singular verb: 'is'."
+  },
+  {
+   "s": "G",
+   "q": "Who was the founder of the Sena dynasty in Bengal?",
+   "o": [
+    "Lakshmana Sena",
+    "Vijaya Sena",
+    "Samanta Sena",
+    "Ballala Sena"
+   ],
+   "a": 2,
+   "x": "Samanta Sena founded the line; Vijaya Sena made it a major power."
+  },
+  {
+   "s": "G",
+   "q": "The Battle of Haldighati (1576) was fought between Akbar's army and:",
+   "o": [
+    "Rana Sanga",
+    "Maharana Pratap",
+    "Shivaji",
+    "Hemu"
+   ],
+   "a": 1,
+   "x": "Maharana Pratap of Mewar fought Akbar's forces under Man Singh."
+  },
+  {
+   "s": "G",
+   "q": "The Sannyasi and Fakir rebellion took place mainly in:",
+   "o": [
+    "Punjab",
+    "Bengal",
+    "Maharashtra",
+    "Madras"
+   ],
+   "a": 1,
+   "x": "It took place in Bengal in the late 18th century and inspired Anandamath."
+  },
+  {
+   "s": "G",
+   "q": "The All India Muslim League was founded in 1906 at:",
+   "o": [
+    "Lahore",
+    "Dhaka",
+    "Aligarh",
+    "Lucknow"
+   ],
+   "a": 1,
+   "x": "It was founded at Dhaka, with Nawab Salimullah as a key figure."
+  },
+  {
+   "s": "G",
+   "q": "The Swaraj Party (1923) was founded by C. R. Das and:",
+   "o": [
+    "Motilal Nehru",
+    "Jawaharlal Nehru",
+    "Subhas Chandra Bose",
+    "Lala Lajpat Rai"
+   ],
+   "a": 0,
+   "x": "Chittaranjan Das and Motilal Nehru founded it to contest council elections."
+  },
+  {
+   "s": "G",
+   "q": "The Poona Pact (1932) was signed between Gandhi and:",
+   "o": [
+    "Jinnah",
+    "B. R. Ambedkar",
+    "Lord Irwin",
+    "Nehru"
+   ],
+   "a": 1,
+   "x": "It settled the question of separate electorates for the depressed classes."
+  },
+  {
+   "s": "G",
+   "q": "The Ajanta caves are famous for:",
+   "o": [
+    "Rock-cut temples of Shiva",
+    "Buddhist paintings",
+    "Jain sculptures",
+    "Mughal miniatures"
+   ],
+   "a": 1,
+   "x": "Ajanta's Buddhist murals date from the 2nd century BCE to the 6th century CE."
+  },
+  {
+   "s": "G",
+   "q": "Which ruler built the Sher Shah Suri Marg (Grand Trunk Road) in its medieval form?",
+   "o": [
+    "Akbar",
+    "Sher Shah Suri",
+    "Ashoka",
+    "Shah Jahan"
+   ],
+   "a": 1,
+   "x": "Sher Shah rebuilt and extended the road from Sonargaon (Bengal) to Peshawar."
+  },
+  {
+   "s": "G",
+   "q": "Bengal's first printing press with Bengali type was set up at Serampore by:",
+   "o": [
+    "William Carey and the Baptist missionaries",
+    "James Hicky",
+    "Charles Wilkins alone",
+    "Warren Hastings"
+   ],
+   "a": 0,
+   "x": "The Serampore Mission Press (1800) of William Carey printed books in Bengali."
+  },
+  {
+   "s": "G",
+   "q": "The river Rupnarayan is formed by the union of the Dwarakeswar and the:",
+   "o": [
+    "Shilabati",
+    "Ajay",
+    "Mayurakshi",
+    "Kangsabati"
+   ],
+   "a": 0,
+   "x": "The Dwarakeswar and Shilabati meet near Ghatal to form the Rupnarayan."
+  },
+  {
+   "s": "G",
+   "q": "Which district of West Bengal has the highest population (Census 2011)?",
+   "o": [
+    "Kolkata",
+    "North 24 Parganas",
+    "Murshidabad",
+    "Paschim Medinipur"
+   ],
+   "a": 1,
+   "x": "North 24 Parganas had about 1.0 crore people in 2011."
+  },
+  {
+   "s": "G",
+   "q": "Lake Wular, one of India's largest freshwater lakes, is in:",
+   "o": [
+    "Himachal Pradesh",
+    "Jammu and Kashmir",
+    "Uttarakhand",
+    "Sikkim"
+   ],
+   "a": 1,
+   "x": "Wular Lake is in the Kashmir Valley, fed by the Jhelum."
+  },
+  {
+   "s": "G",
+   "q": "The Indira Gandhi Canal brings water mainly to:",
+   "o": [
+    "Punjab",
+    "Rajasthan",
+    "Gujarat",
+    "Haryana"
+   ],
+   "a": 1,
+   "x": "It carries water from the Harike barrage to the Thar desert in Rajasthan."
+  },
+  {
+   "s": "G",
+   "q": "Which is the largest coral reef system in the world?",
+   "o": [
+    "Andaman reefs",
+    "Great Barrier Reef",
+    "Red Sea reefs",
+    "Belize reef"
+   ],
+   "a": 1,
+   "x": "The Great Barrier Reef off Queensland, Australia."
+  },
+  {
+   "s": "G",
+   "q": "The line separating Pakistan and Afghanistan is the:",
+   "o": [
+    "McMahon Line",
+    "Durand Line",
+    "Radcliffe Line",
+    "Line of Control"
+   ],
+   "a": 1,
+   "x": "The Durand Line (1893)."
+  },
+  {
+   "s": "G",
+   "q": "Which Indian state has the highest forest cover by area?",
+   "o": [
+    "Arunachal Pradesh",
+    "Madhya Pradesh",
+    "Chhattisgarh",
+    "Odisha"
+   ],
+   "a": 1,
+   "x": "Madhya Pradesh has the largest forest cover by area (India State of Forest Report)."
+  },
+  {
+   "s": "G",
+   "q": "The Directive Principles of State Policy are in Part:",
+   "o": [
+    "III",
+    "IV",
+    "IV-A",
+    "V"
+   ],
+   "a": 1,
+   "x": "Part IV (Articles 36–51)."
+  },
+  {
+   "s": "G",
+   "q": "Who appoints the Governor of the Reserve Bank of India?",
+   "o": [
+    "The President",
+    "The Central Government",
+    "The Finance Minister alone",
+    "Parliament"
+   ],
+   "a": 1,
+   "x": "The Central Government appoints the RBI Governor under the RBI Act."
+  },
+  {
+   "s": "G",
+   "q": "The 'Rajya Sabha' can delay a Money Bill for a maximum of:",
+   "o": [
+    "7 days",
+    "14 days",
+    "30 days",
+    "6 months"
+   ],
+   "a": 1,
+   "x": "It must return a Money Bill within 14 days."
+  },
+  {
+   "s": "G",
+   "q": "Which Article abolishes titles (except military and academic)?",
+   "o": [
+    "Article 17",
+    "Article 18",
+    "Article 19",
+    "Article 21A"
+   ],
+   "a": 1,
+   "x": "Article 18 abolishes titles."
+  },
+  {
+   "s": "G",
+   "q": "Who was the first Chief Justice of India?",
+   "o": [
+    "H. J. Kania",
+    "M. Patanjali Sastri",
+    "B. K. Mukherjea",
+    "S. R. Das"
+   ],
+   "a": 0,
+   "x": "H. J. Kania became the first CJI in 1950."
+  },
+  {
+   "s": "G",
+   "q": "The Panchayati Raj system was first introduced in independent India in 1959 at:",
+   "o": [
+    "Nagaur, Rajasthan",
+    "Anand, Gujarat",
+    "Patna, Bihar",
+    "Shimla, Himachal"
+   ],
+   "a": 0,
+   "x": "Nehru inaugurated it at Nagaur, Rajasthan, on 2 October 1959."
+  },
+  {
+   "s": "G",
+   "q": "'Disinvestment' means:",
+   "o": [
+    "Investing in new companies",
+    "Selling government shares in public sector units",
+    "Foreign investment",
+    "Closing banks"
+   ],
+   "a": 1,
+   "x": "Disinvestment = government selling its stake in PSUs."
+  },
+  {
+   "s": "G",
+   "q": "Which of these is the 'banker's bank' in India?",
+   "o": [
+    "SBI",
+    "RBI",
+    "NABARD",
+    "SEBI"
+   ],
+   "a": 1,
+   "x": "The RBI acts as banker to other banks."
+  },
+  {
+   "s": "G",
+   "q": "The 'Ujjwala Yojana' provides:",
+   "o": [
+    "Free LPG connections to poor households",
+    "Solar lamps",
+    "Housing loans",
+    "Electricity meters"
+   ],
+   "a": 0,
+   "x": "Pradhan Mantri Ujjwala Yojana (2016) gives LPG connections to BPL households."
+  },
+  {
+   "s": "G",
+   "q": "The chemical formula of water is H₂O. What is the formula of ozone?",
+   "o": [
+    "O",
+    "O₂",
+    "O₃",
+    "O₄"
+   ],
+   "a": 2,
+   "x": "Ozone is O₃."
+  },
+  {
+   "s": "G",
+   "q": "Which instrument is used to measure earthquakes?",
+   "o": [
+    "Barometer",
+    "Seismograph",
+    "Hygrometer",
+    "Ammeter"
+   ],
+   "a": 1,
+   "x": "A seismograph records earthquake waves."
+  },
+  {
+   "s": "G",
+   "q": "Which blood vessel carries blood from the heart to the body?",
+   "o": [
+    "Vein",
+    "Artery",
+    "Capillary",
+    "Lymph vessel"
+   ],
+   "a": 1,
+   "x": "Arteries carry blood away from the heart."
+  },
+  {
+   "s": "G",
+   "q": "The pH of an acid is:",
+   "o": [
+    "Less than 7",
+    "Exactly 7",
+    "More than 7",
+    "14"
+   ],
+   "a": 0,
+   "x": "Acids have pH below 7; bases above 7."
+  },
+  {
+   "s": "G",
+   "q": "Which gas is used in electric bulbs to prolong filament life?",
+   "o": [
+    "Oxygen",
+    "Argon",
+    "Hydrogen",
+    "Chlorine"
+   ],
+   "a": 1,
+   "x": "Inert argon (often with nitrogen) is used."
+  },
+  {
+   "s": "G",
+   "q": "Which part of the brain controls balance and coordination?",
+   "o": [
+    "Cerebrum",
+    "Cerebellum",
+    "Medulla",
+    "Hypothalamus"
+   ],
+   "a": 1,
+   "x": "The cerebellum controls balance and coordination."
+  },
+  {
+   "s": "G",
+   "q": "Which country won the Davis Cup 2026?",
+   "o": [
+    "Spain",
+    "Italy",
+    "Australia",
+    "USA"
+   ],
+   "a": 1,
+   "x": "Italy beat Spain in the final in Bologna."
+  },
+  {
+   "s": "G",
+   "q": "The 2026 Nobel Peace Prize winner Navi Pillay earlier served as:",
+   "o": [
+    "UN Secretary-General",
+    "UN High Commissioner for Human Rights",
+    "President of South Africa",
+    "Head of WHO"
+   ],
+   "a": 1,
+   "x": "She was UN High Commissioner for Human Rights from 2008 to 2014."
+  },
+  {
+   "s": "G",
+   "q": "At the 2026 Asian Games, India's men's cricket team won gold by beating:",
+   "o": [
+    "Sri Lanka",
+    "Bangladesh",
+    "Pakistan",
+    "Afghanistan"
+   ],
+   "a": 2,
+   "x": "India beat Pakistan by 19 runs in the final."
+  },
+  {
+   "s": "G",
+   "q": "In November 2026 the West Bengal cabinet approved renaming the state as:",
+   "o": [
+    "Bangla",
+    "Paschim Banga",
+    "Banga",
+    "Gour Banga"
+   ],
+   "a": 1,
+   "x": "The cabinet approved 'Paschim Banga' on 23 November 2026. A change of name needs an Act of Parliament."
+  },
+  {
+   "s": "G",
+   "q": "The 50th International Kolkata Book Fair (Jan–Feb 2027) is held at:",
+   "o": [
+    "Maidan",
+    "Boi Mela Prangan, Salt Lake",
+    "Science City",
+    "Eco Park"
+   ],
+   "a": 1,
+   "x": "It is held at Boi Mela Prangan in Central Park, Salt Lake."
+  },
+  {
+   "s": "G",
+   "q": "The 'Chhau' mask-making village of Charida is in which district?",
+   "o": [
+    "Purulia",
+    "Bankura",
+    "Birbhum",
+    "Nadia"
+   ],
+   "a": 0,
+   "x": "Charida in Purulia is known for Chhau masks, which have a GI tag."
+  },
+  {
+   "s": "G",
+   "q": "Kharagpur railway station was long famous for having one of the world's:",
+   "o": [
+    "Oldest platforms",
+    "Longest railway platforms",
+    "Highest stations",
+    "Busiest yards"
+   ],
+   "a": 1,
+   "x": "Its platform (about 1,072 m) was among the world's longest."
+  },
+  {
+   "s": "G",
+   "q": "The 'Shantiniketan' Poush Mela is held in which month?",
+   "o": [
+    "January",
+    "December (Bengali Poush)",
+    "March",
+    "October"
+   ],
+   "a": 1,
+   "x": "It begins on 7 Poush, usually in late December."
+  },
+  {
+   "s": "G",
+   "q": "Who wrote 'Pather Panchali', the novel on which Satyajit Ray's film was based?",
+   "o": [
+    "Bibhutibhushan Bandyopadhyay",
+    "Tarashankar Bandyopadhyay",
+    "Manik Bandyopadhyay",
+    "Sarat Chandra Chattopadhyay"
+   ],
+   "a": 0,
+   "x": "Bibhutibhushan Bandyopadhyay wrote it in 1929."
+  },
+  {
+   "s": "M",
+   "q": "If A is 20% more than B, and B is 25% less than C, then A is what percent of C?",
+   "o": [
+    "85%",
+    "90%",
+    "95%",
+    "100%"
+   ],
+   "a": 1,
+   "x": "A = 1.2 × 0.75 C = 0.9 C = 90%."
+  },
+  {
+   "s": "M",
+   "q": "40% of the students in a school are girls. If there are 360 boys, the total number of students is:",
+   "o": [
+    "540",
+    "600",
+    "720",
+    "900"
+   ],
+   "a": 1,
+   "x": "Boys = 60% = 360, so total = 600."
+  },
+  {
+   "s": "M",
+   "q": "A number is first decreased by 10% and then increased by 10%. The net result is:",
+   "o": [
+    "No change",
+    "1% decrease",
+    "1% increase",
+    "2% decrease"
+   ],
+   "a": 1,
+   "x": "0.9 × 1.1 = 0.99, a 1% decrease."
+  },
+  {
+   "s": "M",
+   "q": "The cost price of 15 articles equals the selling price of 12 articles. The gain percent is:",
+   "o": [
+    "20%",
+    "25%",
+    "30%",
+    "15%"
+   ],
+   "a": 1,
+   "x": "Gain = (15 − 12)/12 × 100 = 25%."
+  },
+  {
+   "s": "M",
+   "q": "A man sold an article at a loss of 12%. Had he sold it for ₹90 more, he would have gained 6%. The cost price is:",
+   "o": [
+    "₹450",
+    "₹500",
+    "₹550",
+    "₹600"
+   ],
+   "a": 1,
+   "x": "18% of CP = 90, so CP = ₹500."
+  },
+  {
+   "s": "M",
+   "q": "A shopkeeper allows a 10% discount and still gains 20%. If the cost price is ₹600, the marked price is:",
+   "o": [
+    "₹720",
+    "₹780",
+    "₹800",
+    "₹840"
+   ],
+   "a": 2,
+   "x": "SP = 720 = 90% of MP, so MP = ₹800."
+  },
+  {
+   "s": "M",
+   "q": "The simple interest on a sum for 4 years at 6% a year is ₹960. The sum is:",
+   "o": [
+    "₹3,600",
+    "₹4,000",
+    "₹4,400",
+    "₹4,800"
+   ],
+   "a": 1,
+   "x": "960 = P × 6 × 4/100 → P = ₹4,000."
+  },
+  {
+   "s": "M",
+   "q": "In how many years will ₹2,000 become ₹2,420 at 10% a year compound interest?",
+   "o": [
+    "2",
+    "3",
+    "1.5",
+    "2.5"
+   ],
+   "a": 0,
+   "x": "2000 × 1.21 = 2420, so 2 years."
+  },
+  {
+   "s": "M",
+   "q": "A sum at simple interest becomes ₹720 in 2 years and ₹1,020 in 7 years. The sum is:",
+   "o": [
+    "₹580",
+    "₹600",
+    "₹620",
+    "₹640"
+   ],
+   "a": 1,
+   "x": "Interest for 5 years = 300, i.e. 60/yr; sum = 720 − 120 = ₹600."
+  },
+  {
+   "s": "M",
+   "q": "If 4A = 6B = 9C, then A : B : C is:",
+   "o": [
+    "9 : 6 : 4",
+    "4 : 6 : 9",
+    "3 : 2 : 1",
+    "6 : 4 : 9"
+   ],
+   "a": 0,
+   "x": "Let 4A = 6B = 9C = 36: A = 9, B = 6, C = 4."
+  },
+  {
+   "s": "M",
+   "q": "The salaries of A and B are in the ratio 3 : 4. If each gets a raise of ₹2,000, the ratio becomes 4 : 5. A's salary is:",
+   "o": [
+    "₹5,000",
+    "₹6,000",
+    "₹8,000",
+    "₹9,000"
+   ],
+   "a": 1,
+   "x": "(3x + 2000)/(4x + 2000) = 4/5 → 15x + 10000 = 16x + 8000 → x = 2000; A = 6,000."
+  },
+  {
+   "s": "M",
+   "q": "A, B and C invest ₹40,000, ₹50,000 and ₹60,000. Out of a profit of ₹30,000, C gets:",
+   "o": [
+    "₹10,000",
+    "₹12,000",
+    "₹8,000",
+    "₹15,000"
+   ],
+   "a": 1,
+   "x": "Ratio 4 : 5 : 6; C = 30000 × 6/15 = ₹12,000."
+  },
+  {
+   "s": "M",
+   "q": "The average of 7 consecutive numbers is 20. The largest of them is:",
+   "o": [
+    "21",
+    "22",
+    "23",
+    "24"
+   ],
+   "a": 2,
+   "x": "The middle (4th) number is 20, so the largest is 23."
+  },
+  {
+   "s": "M",
+   "q": "The average weight of 8 persons rises by 2.5 kg when a person weighing 65 kg is replaced by a new one. The new person weighs:",
+   "o": [
+    "80 kg",
+    "85 kg",
+    "90 kg",
+    "75 kg"
+   ],
+   "a": 1,
+   "x": "Increase = 8 × 2.5 = 20 kg; new = 65 + 20 = 85 kg."
+  },
+  {
+   "s": "M",
+   "q": "A mother is 3 times as old as her daughter. After 15 years she will be twice as old. The daughter's present age is:",
+   "o": [
+    "12",
+    "15",
+    "18",
+    "20"
+   ],
+   "a": 1,
+   "x": "3x + 15 = 2(x + 15) → x = 15."
+  },
+  {
+   "s": "M",
+   "q": "A can do a work in 20 days and B in 30 days. They work together for 6 days, then A leaves. B finishes the rest in:",
+   "o": [
+    "12 days",
+    "15 days",
+    "18 days",
+    "10 days"
+   ],
+   "a": 1,
+   "x": "In 6 days they do 6 × (1/20 + 1/30) = 1/2. B does 1/2 in 15 days."
+  },
+  {
+   "s": "M",
+   "q": "8 men can do a work in 12 days and 12 women can do it in 16 days. 4 men and 6 women together will finish it in:",
+   "o": [
+    "12 days",
+    "13 days",
+    "13 5/7 days",
+    "14 days"
+   ],
+   "a": 2,
+   "x": "1 man does 1/96 a day, 1 woman 1/192. 4/96 + 6/192 = 7/96, so 96/7 = 13 5/7 days."
+  },
+  {
+   "s": "M",
+   "q": "Pipe A fills a tank in 10 hours, pipe B in 15 hours, and pipe C empties it in 20 hours. With all three open, the tank fills in:",
+   "o": [
+    "8 4/7 hours",
+    "9 hours",
+    "10 hours",
+    "12 hours"
+   ],
+   "a": 0,
+   "x": "1/10 + 1/15 − 1/20 = (6 + 4 − 3)/60 = 7/60, so 60/7 = 8 4/7 hours."
+  },
+  {
+   "s": "M",
+   "q": "A train passes a 200 m platform in 25 seconds and a man on the platform in 15 seconds. The train's length is:",
+   "o": [
+    "250 m",
+    "300 m",
+    "350 m",
+    "400 m"
+   ],
+   "a": 1,
+   "x": "Speed = 200/10 = 20 m/s; length = 20 × 15 = 300 m."
+  },
+  {
+   "s": "M",
+   "q": "Two trains run in the same direction at 72 km/h and 54 km/h. The faster one, 150 m long, overtakes the slower one, 130 m long, in:",
+   "o": [
+    "50 s",
+    "56 s",
+    "60 s",
+    "45 s"
+   ],
+   "a": 1,
+   "x": "Relative speed 18 km/h = 5 m/s; 280/5 = 56 s."
+  },
+  {
+   "s": "M",
+   "q": "A thief runs at 8 km/h. A policeman starts chasing him 15 minutes later at 10 km/h. He catches the thief after:",
+   "o": [
+    "45 min",
+    "1 hour",
+    "1 h 15 min",
+    "1 h 30 min"
+   ],
+   "a": 1,
+   "x": "Head start = 2 km; relative speed 2 km/h; time = 1 hour."
+  },
+  {
+   "s": "M",
+   "q": "A man rows 18 km upstream in 3 hours and 24 km downstream in 2 hours. His speed in still water is:",
+   "o": [
+    "8 km/h",
+    "9 km/h",
+    "10 km/h",
+    "12 km/h"
+   ],
+   "a": 1,
+   "x": "Up 6, down 12; still water = (6 + 12)/2 = 9 km/h."
+  },
+  {
+   "s": "M",
+   "q": "Milk and water are in the ratio 5 : 3 in a 48-litre can. How much water must be added to make the ratio 1 : 1?",
+   "o": [
+    "10 litres",
+    "12 litres",
+    "14 litres",
+    "16 litres"
+   ],
+   "a": 1,
+   "x": "Milk 30 L, water 18 L; water must be 30 L, so add 12 L."
+  },
+  {
+   "s": "M",
+   "q": "The product of two numbers is 2,028 and their HCF is 13. The number of such pairs is:",
+   "o": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "a": 1,
+   "x": "Numbers 13a, 13b with ab = 12 and a, b co-prime: (1, 12), (3, 4). So 2 pairs."
+  },
+  {
+   "s": "M",
+   "q": "The greatest number that divides 70, 245 and 355 leaving the same remainder in each case is:",
+   "o": [
+    "5",
+    "7",
+    "15",
+    "35"
+   ],
+   "a": 0,
+   "x": "HCF of the differences 175, 110 and 285 = 5."
+  },
+  {
+   "s": "M",
+   "q": "The unit digit of 7⁹⁵ is:",
+   "o": [
+    "1",
+    "3",
+    "7",
+    "9"
+   ],
+   "a": 1,
+   "x": "Unit digits of powers of 7 cycle 7, 9, 3, 1. 95 = 4 × 23 + 3, so the third: 3."
+  },
+  {
+   "s": "M",
+   "q": "Simplify: 1 + 1/(1 + 1/2)",
+   "o": [
+    "5/3",
+    "3/2",
+    "4/3",
+    "2"
+   ],
+   "a": 0,
+   "x": "1 + 1/(3/2) = 1 + 2/3 = 5/3."
+  },
+  {
+   "s": "M",
+   "q": "The diagonal of a square is 10√2 cm. Its area is:",
+   "o": [
+    "50 cm²",
+    "100 cm²",
+    "200 cm²",
+    "150 cm²"
+   ],
+   "a": 1,
+   "x": "Side = 10, area = 100 cm²."
+  },
+  {
+   "s": "M",
+   "q": "A cylinder has radius 7 cm and height 10 cm. Its curved surface area is (π = 22/7):",
+   "o": [
+    "220 cm²",
+    "440 cm²",
+    "154 cm²",
+    "308 cm²"
+   ],
+   "a": 1,
+   "x": "2πrh = 2 × 22/7 × 7 × 10 = 440 cm²."
+  },
+  {
+   "s": "M",
+   "q": "The angles of a triangle are in the ratio 2 : 3 : 4. The largest angle is:",
+   "o": [
+    "60°",
+    "80°",
+    "90°",
+    "100°"
+   ],
+   "a": 1,
+   "x": "180 × 4/9 = 80°."
+  }
+ ]
+}

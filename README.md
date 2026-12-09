@@ -1,8 +1,8 @@
 # WBPSC Clerkship — Part I Mock Tests
 
-Five timed mock papers for the **WBPSC Clerkship Examination, Part I**, set one level above the official 2019 and 2023 papers.
+Ten timed mock papers for the **WBPSC Clerkship Examination, Part I**, set one level above the official 2019 and 2023 papers.
 
-- **5 sets × 100 questions**: 30 English, 40 General Studies, 30 Arithmetic per set (500 questions in all)
+- **10 sets × 100 questions**: 30 English, 40 General Studies, 30 Arithmetic per set (1,000 questions in all)
 - **Timer**: 90 min for the full paper; 22 / 25 / 35 min for the English / GS / Arithmetic section-only modes
 - **Marking**: +1 for a correct answer, −¼ for a wrong one, 0 for a skipped one; the test auto-submits at 0:00
 - **OMR-style palette**: jump to any question and mark questions for review
@@ -32,6 +32,8 @@ sets/set2.json
 sets/set3.json
 sets/set4.json
 sets/set5.json
+…
+sets/set10.json
 ```
 
 ### Question format
@@ -46,7 +48,7 @@ sets/set5.json
 - `a`: index of the correct option in `o` as written in the file (0–3)
 - `seed`: options are shuffled with a fixed seed when the page loads, so correct answers are spread evenly across A–D but stay the same on every visit. Error-spotting questions (options `A`–`D`) are never shuffled.
 
-To add a set, copy a file to `sets/set6.json`, add `6` to the `SETS` array in `index.html`, and pick a `seed`.
+To add a set, copy a file to `sets/set11.json`, add `11` to the `SETS` array in `index.html`, and pick a `seed`.
 
 ## Monthly GK with audio (`gk.html`)
 

@@ -1,0 +1,1207 @@
+{
+ "id": 7,
+ "title": "Set 7",
+ "seed": 886,
+ "questions": [
+  {
+   "s": "E",
+   "q": "Choose the word nearest in meaning to ALACRITY.",
+   "o": [
+    "Reluctance",
+    "Eagerness",
+    "Sadness",
+    "Confusion"
+   ],
+   "a": 1,
+   "x": "Alacrity = brisk and cheerful readiness."
+  },
+  {
+   "s": "E",
+   "q": "Choose the word nearest in meaning to CORDIAL.",
+   "o": [
+    "Hostile",
+    "Friendly",
+    "Formal",
+    "Bitter"
+   ],
+   "a": 1,
+   "x": "Cordial = warm and friendly."
+  },
+  {
+   "s": "E",
+   "q": "Choose the word nearest in meaning to DEBACLE.",
+   "o": [
+    "Triumph",
+    "Fiasco",
+    "Debate",
+    "Delay"
+   ],
+   "a": 1,
+   "x": "Debacle = a sudden, complete failure."
+  },
+  {
+   "s": "E",
+   "q": "Choose the word nearest in meaning to PERIL.",
+   "o": [
+    "Safety",
+    "Danger",
+    "Reward",
+    "Journey"
+   ],
+   "a": 1,
+   "x": "Peril = serious danger."
+  },
+  {
+   "s": "E",
+   "q": "Choose the word opposite in meaning to ARROGANT.",
+   "o": [
+    "Proud",
+    "Modest",
+    "Rude",
+    "Bold"
+   ],
+   "a": 1,
+   "x": "Arrogant = overly proud; opposite: modest."
+  },
+  {
+   "s": "E",
+   "q": "Choose the word opposite in meaning to SCANTY.",
+   "o": [
+    "Meagre",
+    "Plentiful",
+    "Sparse",
+    "Thin"
+   ],
+   "a": 1,
+   "x": "Scanty = too little; opposite: plentiful."
+  },
+  {
+   "s": "E",
+   "q": "Choose the word opposite in meaning to ACQUIT.",
+   "o": [
+    "Release",
+    "Convict",
+    "Pardon",
+    "Free"
+   ],
+   "a": 1,
+   "x": "Acquit = declare not guilty; opposite: convict."
+  },
+  {
+   "s": "E",
+   "q": "Choose the word opposite in meaning to RELUCTANT.",
+   "o": [
+    "Unwilling",
+    "Hesitant",
+    "Eager",
+    "Slow"
+   ],
+   "a": 2,
+   "x": "Reluctant = unwilling; opposite: eager."
+  },
+  {
+   "s": "E",
+   "q": "Spot the part with an error:\n(A) Each of the boys / (B) have brought / (C) his own lunch / (D) No error",
+   "o": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "a": 1,
+   "x": "'Each' is singular: 'has brought'."
+  },
+  {
+   "s": "E",
+   "q": "Spot the part with an error:\n(A) She is taller / (B) than any girl / (C) in her class / (D) No error",
+   "o": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "a": 1,
+   "x": "She is in the class, so exclude her: 'than any other girl'."
+  },
+  {
+   "s": "E",
+   "q": "Spot the part with an error:\n(A) Unless you do not work hard / (B) you will not / (C) pass the examination / (D) No error",
+   "o": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "a": 0,
+   "x": "'Unless' already means 'if not': 'Unless you work hard'."
+  },
+  {
+   "s": "E",
+   "q": "Spot the part with an error:\n(A) The news / (B) is too good / (C) to be true / (D) No error",
+   "o": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "a": 3,
+   "x": "'News' is singular, so 'is' is correct."
+  },
+  {
+   "s": "E",
+   "q": "Spot the part with an error:\n(A) He gave me / (B) many advices / (C) before the exam / (D) No error",
+   "o": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "a": 1,
+   "x": "'Advice' is uncountable: 'a lot of advice' or 'many pieces of advice'."
+  },
+  {
+   "s": "E",
+   "q": "Meaning of the idiom: to let the cat out of the bag",
+   "o": [
+    "To set a pet free",
+    "To reveal a secret",
+    "To make a mistake",
+    "To run away"
+   ],
+   "a": 1,
+   "x": "To let the cat out of the bag = to give away a secret by accident."
+  },
+  {
+   "s": "E",
+   "q": "Meaning of the idiom: to burn the midnight oil",
+   "o": [
+    "To waste money",
+    "To work late into the night",
+    "To start a fire",
+    "To sleep early"
+   ],
+   "a": 1,
+   "x": "To burn the midnight oil = to study or work late at night."
+  },
+  {
+   "s": "E",
+   "q": "Meaning of the idiom: a white elephant",
+   "o": [
+    "A rare animal",
+    "A costly but useless possession",
+    "A peace symbol",
+    "A great leader"
+   ],
+   "a": 1,
+   "x": "A white elephant = something expensive to keep that brings little benefit."
+  },
+  {
+   "s": "E",
+   "q": "One word for: a person who believes in God",
+   "o": [
+    "Atheist",
+    "Theist",
+    "Agnostic",
+    "Heretic"
+   ],
+   "a": 1,
+   "x": "Theist believes in God; atheist does not; agnostic is unsure."
+  },
+  {
+   "s": "E",
+   "q": "One word for: that which cannot be read",
+   "o": [
+    "Illegible",
+    "Ineligible",
+    "Inaudible",
+    "Invisible"
+   ],
+   "a": 0,
+   "x": "Illegible = impossible to read. Ineligible = not qualified."
+  },
+  {
+   "s": "E",
+   "q": "Choose the correctly spelt word.",
+   "o": [
+    "Occurence",
+    "Occurrence",
+    "Ocurrence",
+    "Occurrance"
+   ],
+   "a": 1,
+   "x": "Occurrence: double c, double r, ends in -ence."
+  },
+  {
+   "s": "E",
+   "q": "Improve the sentence if needed: I am used to get up early.",
+   "o": [
+    "used to getting up",
+    "use to get up",
+    "used to got up",
+    "No improvement"
+   ],
+   "a": 0,
+   "x": "'Be used to' (accustomed to) takes a gerund: 'I am used to getting up early'."
+  },
+  {
+   "s": "E",
+   "q": "Choose the correct question tag: Nobody came to the party, ___?",
+   "o": [
+    "did they",
+    "didn't they",
+    "did he",
+    "came they"
+   ],
+   "a": 0,
+   "x": "'Nobody' is negative, so the tag is positive, with 'they': 'did they?'."
+  },
+  {
+   "s": "E",
+   "q": "Fill in the blank: If I ___ you, I would accept the offer.",
+   "o": [
+    "am",
+    "was",
+    "were",
+    "had been"
+   ],
+   "a": 2,
+   "x": "In the second conditional 'were' is used for all persons: 'If I were you'."
+  },
+  {
+   "s": "E",
+   "q": "Fill in the blank: He prefers tea ___ coffee.",
+   "o": [
+    "than",
+    "to",
+    "over than",
+    "from"
+   ],
+   "a": 1,
+   "x": "'Prefer A to B'."
+  },
+  {
+   "s": "E",
+   "q": "Fill in the blank: The book is ___ the table.",
+   "o": [
+    "in",
+    "on",
+    "at",
+    "into"
+   ],
+   "a": 1,
+   "x": "On a surface: 'on the table'."
+  },
+  {
+   "s": "E",
+   "q": "Change the narration: He said, \"I will come tomorrow.\"",
+   "o": [
+    "He said that he would come the next day.",
+    "He said that he will come tomorrow.",
+    "He said that I would come the next day.",
+    "He told that he would come tomorrow."
+   ],
+   "a": 0,
+   "x": "will → would, tomorrow → the next day."
+  },
+  {
+   "s": "E",
+   "q": "Change the narration: The teacher said, \"The earth moves round the sun.\"",
+   "o": [
+    "The teacher said that the earth moved round the sun.",
+    "The teacher said that the earth moves round the sun.",
+    "The teacher said that the earth had moved round the sun.",
+    "The teacher told the earth moves round the sun."
+   ],
+   "a": 1,
+   "x": "A universal truth keeps its present tense in reported speech."
+  },
+  {
+   "s": "E",
+   "q": "Change the voice: Open the door.",
+   "o": [
+    "Let the door be opened.",
+    "The door is opened.",
+    "The door was opened.",
+    "Let the door opened."
+   ],
+   "a": 0,
+   "x": "An imperative becomes 'Let + object + be + past participle'."
+  },
+  {
+   "s": "E",
+   "q": "Choose the word nearest in meaning to OBSOLETE.",
+   "o": [
+    "Modern",
+    "Outdated",
+    "Useful",
+    "Rare"
+   ],
+   "a": 1,
+   "x": "Obsolete = no longer in use."
+  },
+  {
+   "s": "E",
+   "q": "Choose the word opposite in meaning to TIMID.",
+   "o": [
+    "Shy",
+    "Bold",
+    "Weak",
+    "Calm"
+   ],
+   "a": 1,
+   "x": "Timid = lacking courage; opposite: bold."
+  },
+  {
+   "s": "E",
+   "q": "Fill in the blank: No sooner had the bell rung ___ the students rushed out.",
+   "o": [
+    "when",
+    "than",
+    "then",
+    "that"
+   ],
+   "a": 1,
+   "x": "'No sooner … than'."
+  },
+  {
+   "s": "G",
+   "q": "Who founded the Arya Samaj in 1875?",
+   "o": [
+    "Swami Vivekananda",
+    "Swami Dayananda Saraswati",
+    "Raja Rammohan Roy",
+    "Keshab Chandra Sen"
+   ],
+   "a": 1,
+   "x": "Swami Dayananda Saraswati founded it in Bombay in 1875."
+  },
+  {
+   "s": "G",
+   "q": "The Indian National Congress was founded in 1885 on the initiative of:",
+   "o": [
+    "A. O. Hume",
+    "Lord Ripon",
+    "Dadabhai Naoroji",
+    "W. C. Bonnerjee"
+   ],
+   "a": 0,
+   "x": "Retired civil servant A. O. Hume helped set it up; W. C. Bonnerjee presided over the first session."
+  },
+  {
+   "s": "G",
+   "q": "The Quit India Movement was launched in:",
+   "o": [
+    "1930",
+    "1940",
+    "1942",
+    "1945"
+   ],
+   "a": 2,
+   "x": "It began on 8 August 1942 with the 'Do or Die' call."
+  },
+  {
+   "s": "G",
+   "q": "Who was the Viceroy of India at the time of the Partition of Bengal (1905)?",
+   "o": [
+    "Lord Curzon",
+    "Lord Minto",
+    "Lord Ripon",
+    "Lord Hardinge"
+   ],
+   "a": 0,
+   "x": "Lord Curzon ordered the partition in 1905."
+  },
+  {
+   "s": "G",
+   "q": "Who started the Sharda Sadan, a home for widows, in Bombay?",
+   "o": [
+    "Pandita Ramabai",
+    "Savitribai Phule",
+    "Sarojini Naidu",
+    "Anandibai Joshi"
+   ],
+   "a": 0,
+   "x": "Pandita Ramabai founded Sharada Sadan in 1889."
+  },
+  {
+   "s": "G",
+   "q": "The Gupta-era scholar Aryabhata is famous for his work in:",
+   "o": [
+    "Medicine",
+    "Astronomy and mathematics",
+    "Grammar",
+    "Drama"
+   ],
+   "a": 1,
+   "x": "He wrote the Aryabhatiya on astronomy and mathematics."
+  },
+  {
+   "s": "G",
+   "q": "Who built the Qutub Minar's first storey?",
+   "o": [
+    "Iltutmish",
+    "Qutb-ud-din Aibak",
+    "Alauddin Khalji",
+    "Firoz Shah Tughlaq"
+   ],
+   "a": 1,
+   "x": "Aibak began it around 1199; Iltutmish completed the next storeys."
+  },
+  {
+   "s": "G",
+   "q": "Hiuen Tsang visited India during the reign of:",
+   "o": [
+    "Chandragupta II",
+    "Harshavardhana",
+    "Ashoka",
+    "Kanishka"
+   ],
+   "a": 1,
+   "x": "The Chinese pilgrim visited in the 7th century, during Harsha's reign."
+  },
+  {
+   "s": "G",
+   "q": "The Damodar Valley Corporation (1948) was modelled on the:",
+   "o": [
+    "Tennessee Valley Authority (USA)",
+    "Aswan Dam (Egypt)",
+    "Three Gorges (China)",
+    "Hoover Dam (USA)"
+   ],
+   "a": 0,
+   "x": "DVC, India's first multipurpose river valley project, was modelled on the TVA."
+  },
+  {
+   "s": "G",
+   "q": "The Gorumara National Park in West Bengal is famous for the:",
+   "o": [
+    "One-horned rhinoceros",
+    "Snow leopard",
+    "Asiatic lion",
+    "Great Indian bustard"
+   ],
+   "a": 0,
+   "x": "Gorumara in the Dooars is known for its Indian rhinos."
+  },
+  {
+   "s": "G",
+   "q": "Which ocean current is a warm current?",
+   "o": [
+    "Labrador",
+    "Gulf Stream",
+    "Humboldt",
+    "Canary"
+   ],
+   "a": 1,
+   "x": "The Gulf Stream carries warm water across the North Atlantic."
+  },
+  {
+   "s": "G",
+   "q": "'Black cotton soil' is also called:",
+   "o": [
+    "Laterite soil",
+    "Regur soil",
+    "Alluvial soil",
+    "Red soil"
+   ],
+   "a": 1,
+   "x": "Black soil is called regur; it is ideal for cotton."
+  },
+  {
+   "s": "G",
+   "q": "The Tropic of Cancer passes through how many Indian states?",
+   "o": [
+    "6",
+    "7",
+    "8",
+    "9"
+   ],
+   "a": 2,
+   "x": "Gujarat, Rajasthan, MP, Chhattisgarh, Jharkhand, West Bengal, Tripura and Mizoram: 8."
+  },
+  {
+   "s": "G",
+   "q": "Which is the oldest oil refinery in India, still working?",
+   "o": [
+    "Digboi",
+    "Barauni",
+    "Mathura",
+    "Haldia"
+   ],
+   "a": 0,
+   "x": "Digboi in Assam (1901) is the oldest working refinery."
+  },
+  {
+   "s": "G",
+   "q": "The 'Coromandel Coast' is the coast of:",
+   "o": [
+    "Kerala",
+    "Tamil Nadu (and south Andhra)",
+    "Gujarat",
+    "Odisha"
+   ],
+   "a": 1,
+   "x": "The south-eastern coast of Tamil Nadu and Andhra is the Coromandel Coast."
+  },
+  {
+   "s": "G",
+   "q": "Which Part of the Constitution deals with Fundamental Rights?",
+   "o": [
+    "Part II",
+    "Part III",
+    "Part IV",
+    "Part V"
+   ],
+   "a": 1,
+   "x": "Part III (Articles 12–35)."
+  },
+  {
+   "s": "G",
+   "q": "The concept of 'Concurrent List' was borrowed from the Constitution of:",
+   "o": [
+    "USA",
+    "Canada",
+    "Australia",
+    "Ireland"
+   ],
+   "a": 2,
+   "x": "The Concurrent List idea comes from Australia."
+  },
+  {
+   "s": "G",
+   "q": "The Speaker of the Lok Sabha is elected by:",
+   "o": [
+    "The President",
+    "Members of the Lok Sabha",
+    "Both Houses",
+    "The Prime Minister"
+   ],
+   "a": 1,
+   "x": "Lok Sabha members elect the Speaker from among themselves."
+  },
+  {
+   "s": "G",
+   "q": "Which Article deals with the amendment of the Constitution?",
+   "o": [
+    "Article 352",
+    "Article 368",
+    "Article 370",
+    "Article 324"
+   ],
+   "a": 1,
+   "x": "Article 368 lays down the amendment procedure."
+  },
+  {
+   "s": "G",
+   "q": "How many members of the Anglo-Indian community could the President nominate to the Lok Sabha before 2020?",
+   "o": [
+    "1",
+    "2",
+    "3",
+    "None"
+   ],
+   "a": 1,
+   "x": "Up to 2; the provision ended in January 2020 under the 104th Amendment."
+  },
+  {
+   "s": "G",
+   "q": "The 73rd Amendment deals with:",
+   "o": [
+    "Municipalities",
+    "Panchayati Raj",
+    "Anti-defection",
+    "GST"
+   ],
+   "a": 1,
+   "x": "The 73rd (1992) gave constitutional status to Panchayats; the 74th did so for municipalities."
+  },
+  {
+   "s": "G",
+   "q": "'Fiscal deficit' is the gap between the government's total expenditure and its:",
+   "o": [
+    "Tax revenue only",
+    "Total receipts excluding borrowings",
+    "Exports",
+    "Capital receipts"
+   ],
+   "a": 1,
+   "x": "Fiscal deficit = total expenditure − total receipts other than borrowing."
+  },
+  {
+   "s": "G",
+   "q": "Which body releases the Consumer Price Index (CPI) in India?",
+   "o": [
+    "RBI",
+    "NSO (MoSPI)",
+    "SEBI",
+    "NITI Aayog"
+   ],
+   "a": 1,
+   "x": "The National Statistics Office under MoSPI compiles CPI."
+  },
+  {
+   "s": "G",
+   "q": "The 'Blue Revolution' is associated with:",
+   "o": [
+    "Milk",
+    "Fish",
+    "Oilseeds",
+    "Eggs"
+   ],
+   "a": 1,
+   "x": "Blue Revolution = growth in fisheries."
+  },
+  {
+   "s": "G",
+   "q": "Which element is the most abundant in the Earth's crust?",
+   "o": [
+    "Iron",
+    "Silicon",
+    "Oxygen",
+    "Aluminium"
+   ],
+   "a": 2,
+   "x": "Oxygen is about 46% of the crust by mass."
+  },
+  {
+   "s": "G",
+   "q": "The unit of heat in the SI system is the:",
+   "o": [
+    "Calorie",
+    "Joule",
+    "Kelvin",
+    "Watt"
+   ],
+   "a": 1,
+   "x": "Heat is energy, measured in joules."
+  },
+  {
+   "s": "G",
+   "q": "Which disease is caused by the bacterium Mycobacterium tuberculosis?",
+   "o": [
+    "Malaria",
+    "Tuberculosis",
+    "Typhoid",
+    "Cholera"
+   ],
+   "a": 1,
+   "x": "TB is caused by Mycobacterium tuberculosis."
+  },
+  {
+   "s": "G",
+   "q": "Which vitamin helps blood to clot?",
+   "o": [
+    "Vitamin A",
+    "Vitamin B12",
+    "Vitamin K",
+    "Vitamin E"
+   ],
+   "a": 2,
+   "x": "Vitamin K is needed for blood clotting."
+  },
+  {
+   "s": "G",
+   "q": "A rainbow is formed due to:",
+   "o": [
+    "Reflection only",
+    "Dispersion, refraction and reflection of light",
+    "Diffraction only",
+    "Polarisation"
+   ],
+   "a": 1,
+   "x": "Sunlight is refracted, dispersed and reflected inside raindrops."
+  },
+  {
+   "s": "G",
+   "q": "Brass is an alloy of:",
+   "o": [
+    "Copper and tin",
+    "Copper and zinc",
+    "Iron and carbon",
+    "Aluminium and copper"
+   ],
+   "a": 1,
+   "x": "Brass = copper + zinc. Bronze = copper + tin."
+  },
+  {
+   "s": "G",
+   "q": "The study of fungi is called:",
+   "o": [
+    "Mycology",
+    "Phycology",
+    "Entomology",
+    "Virology"
+   ],
+   "a": 0,
+   "x": "Mycology is the study of fungi; phycology studies algae."
+  },
+  {
+   "s": "G",
+   "q": "In which city did the ICC Women's T20 World Cup 2026 final take place?",
+   "o": [
+    "Melbourne",
+    "Lord's, London",
+    "Mumbai",
+    "Dubai"
+   ],
+   "a": 1,
+   "x": "Australia beat England at Lord's on 5 July 2026."
+  },
+  {
+   "s": "G",
+   "q": "India finished in which position on the medal table at the 2026 Commonwealth Games in Glasgow?",
+   "o": [
+    "2nd",
+    "3rd",
+    "4th",
+    "5th"
+   ],
+   "a": 2,
+   "x": "India finished 4th with 39 medals (13 gold, 17 silver, 9 bronze)."
+  },
+  {
+   "s": "G",
+   "q": "The Nobel Prize in Literature 2026 went to Anne Carson, who is from:",
+   "o": [
+    "USA",
+    "Canada",
+    "UK",
+    "Ireland"
+   ],
+   "a": 1,
+   "x": "Anne Carson is a Canadian poet."
+  },
+  {
+   "s": "G",
+   "q": "Who was sworn in as Chief Minister of West Bengal on 9 May 2026?",
+   "o": [
+    "Suvendu Adhikari",
+    "Sukanta Majumdar",
+    "Samik Bhattacharya",
+    "Dilip Ghosh"
+   ],
+   "a": 0,
+   "x": "Suvendu Adhikari became the first BJP Chief Minister of West Bengal."
+  },
+  {
+   "s": "G",
+   "q": "The 'Rasgulla' of West Bengal received a Geographical Indication (GI) tag in:",
+   "o": [
+    "2015",
+    "2017",
+    "2019",
+    "2021"
+   ],
+   "a": 1,
+   "x": "'Banglar Rasogolla' got its GI tag in November 2017."
+  },
+  {
+   "s": "G",
+   "q": "Who composed 'Amar Sonar Bangla', the national anthem of Bangladesh?",
+   "o": [
+    "Kazi Nazrul Islam",
+    "Rabindranath Tagore",
+    "Jibanananda Das",
+    "Dwijendralal Ray"
+   ],
+   "a": 1,
+   "x": "Tagore wrote it in 1905 during the anti-partition movement."
+  },
+  {
+   "s": "G",
+   "q": "Darjeeling Himalayan Railway was declared a UNESCO World Heritage Site in:",
+   "o": [
+    "1989",
+    "1999",
+    "2005",
+    "2010"
+   ],
+   "a": 1,
+   "x": "It was inscribed in 1999; the Nilgiri and Kalka–Shimla lines were added later."
+  },
+  {
+   "s": "G",
+   "q": "Lepcha and Bhutia communities are mainly found in which part of West Bengal?",
+   "o": [
+    "Sundarbans",
+    "Darjeeling–Kalimpong hills",
+    "Purulia plateau",
+    "Rarh region"
+   ],
+   "a": 1,
+   "x": "They live mainly in the Darjeeling and Kalimpong hills (and Sikkim)."
+  },
+  {
+   "s": "G",
+   "q": "Which Indian scientist from Bengal is known for the 'Bose–Einstein statistics'?",
+   "o": [
+    "J. C. Bose",
+    "S. N. Bose",
+    "P. C. Ray",
+    "Meghnad Saha"
+   ],
+   "a": 1,
+   "x": "Satyendra Nath Bose; particles called 'bosons' are named after him."
+  },
+  {
+   "s": "M",
+   "q": "If 30% of a number is 75, what is 45% of it?",
+   "o": [
+    "105",
+    "112.5",
+    "120",
+    "110"
+   ],
+   "a": 1,
+   "x": "Number = 250; 45% of 250 = 112.5."
+  },
+  {
+   "s": "M",
+   "q": "In an election between two candidates, the winner got 58% of the valid votes and won by 2,400 votes. The total valid votes were:",
+   "o": [
+    "12,000",
+    "15,000",
+    "18,000",
+    "20,000"
+   ],
+   "a": 1,
+   "x": "Margin = 58% − 42% = 16% = 2,400, so total = 15,000."
+  },
+  {
+   "s": "M",
+   "q": "The price of sugar rises by 25%. By what percent must a family cut its consumption to keep spending the same?",
+   "o": [
+    "25%",
+    "20%",
+    "15%",
+    "22%"
+   ],
+   "a": 1,
+   "x": "25/125 × 100 = 20%."
+  },
+  {
+   "s": "M",
+   "q": "A man buys an article for ₹500 and sells it for ₹600. His profit percent is:",
+   "o": [
+    "16 2/3%",
+    "20%",
+    "25%",
+    "18%"
+   ],
+   "a": 1,
+   "x": "100/500 × 100 = 20%."
+  },
+  {
+   "s": "M",
+   "q": "A trader sells two watches at ₹990 each, gaining 10% on one and losing 10% on the other. His overall result is:",
+   "o": [
+    "No profit, no loss",
+    "1% loss",
+    "1% gain",
+    "2% loss"
+   ],
+   "a": 1,
+   "x": "Same SP, same % gain and loss always gives a loss of (10)²/100 = 1%."
+  },
+  {
+   "s": "M",
+   "q": "A shopkeeper claims to sell at cost price but gives 800 g instead of 1 kg. His gain percent is:",
+   "o": [
+    "20%",
+    "22.5%",
+    "25%",
+    "18%"
+   ],
+   "a": 2,
+   "x": "He gains 200 g on 800 g: 200/800 × 100 = 25%."
+  },
+  {
+   "s": "M",
+   "q": "The marked price of a shirt is ₹800. After a discount it is sold for ₹680. The discount percent is:",
+   "o": [
+    "12%",
+    "15%",
+    "18%",
+    "20%"
+   ],
+   "a": 1,
+   "x": "120/800 × 100 = 15%."
+  },
+  {
+   "s": "M",
+   "q": "At what rate of simple interest will ₹5,000 amount to ₹6,200 in 3 years?",
+   "o": [
+    "7%",
+    "8%",
+    "9%",
+    "10%"
+   ],
+   "a": 1,
+   "x": "SI = 1200 = 5000 × r × 3/100, so r = 8%."
+  },
+  {
+   "s": "M",
+   "q": "₹8,000 is invested at 10% a year compounded half-yearly. The amount after 1 year is:",
+   "o": [
+    "₹8,800",
+    "₹8,820",
+    "₹8,840",
+    "₹8,810"
+   ],
+   "a": 1,
+   "x": "5% per half-year: 8000 × 1.05² = ₹8,820."
+  },
+  {
+   "s": "M",
+   "q": "A sum becomes ₹1,331 in 3 years at 10% compound interest. The sum is:",
+   "o": [
+    "₹1,000",
+    "₹1,100",
+    "₹900",
+    "₹1,210"
+   ],
+   "a": 0,
+   "x": "1331/1.331 = ₹1,000."
+  },
+  {
+   "s": "M",
+   "q": "The ratio of two numbers is 3 : 5 and their sum is 96. The larger number is:",
+   "o": [
+    "36",
+    "60",
+    "56",
+    "64"
+   ],
+   "a": 1,
+   "x": "96 × 5/8 = 60."
+  },
+  {
+   "s": "M",
+   "q": "What number must be added to each of 7, 11, 19 and 27 so that they become proportional?",
+   "o": [
+    "1",
+    "2",
+    "3",
+    "5"
+   ],
+   "a": 3,
+   "x": "(7+x)(27+x) = (11+x)(19+x) → 189 + 34x = 209 + 30x → x = 5."
+  },
+  {
+   "s": "M",
+   "q": "A invests ₹20,000 for 12 months and B invests ₹30,000 for 6 months. Profit is shared in the ratio:",
+   "o": [
+    "4 : 3",
+    "2 : 3",
+    "3 : 2",
+    "1 : 1"
+   ],
+   "a": 0,
+   "x": "20000 × 12 : 30000 × 6 = 240 : 180 = 4 : 3."
+  },
+  {
+   "s": "M",
+   "q": "The average of the first 20 natural numbers is:",
+   "o": [
+    "10",
+    "10.5",
+    "11",
+    "20"
+   ],
+   "a": 1,
+   "x": "(1 + 20)/2 = 10.5."
+  },
+  {
+   "s": "M",
+   "q": "A batsman's average in 10 innings is 40. How many runs must he score in the 11th to raise his average to 42?",
+   "o": [
+    "60",
+    "62",
+    "64",
+    "66"
+   ],
+   "a": 1,
+   "x": "11 × 42 − 10 × 40 = 462 − 400 = 62."
+  },
+  {
+   "s": "M",
+   "q": "The sum of the ages of A and B is 50. Five years ago A was 3 times as old as B. A's present age is:",
+   "o": [
+    "35",
+    "36",
+    "34",
+    "38"
+   ],
+   "a": 0,
+   "x": "A − 5 = 3(B − 5) and A + B = 50 → A = 35, B = 15."
+  },
+  {
+   "s": "M",
+   "q": "A and B together can do a job in 10 days. A alone can do it in 15 days. B alone can do it in:",
+   "o": [
+    "25 days",
+    "30 days",
+    "20 days",
+    "35 days"
+   ],
+   "a": 1,
+   "x": "1/10 − 1/15 = 1/30, so 30 days."
+  },
+  {
+   "s": "M",
+   "q": "A is twice as efficient as B. Together they finish a job in 12 days. A alone would take:",
+   "o": [
+    "16 days",
+    "18 days",
+    "20 days",
+    "24 days"
+   ],
+   "a": 1,
+   "x": "Rates 2 : 1, total 3 units/day; work = 36 units; A = 36/2 = 18 days."
+  },
+  {
+   "s": "M",
+   "q": "Two pipes can fill a tank in 20 and 30 minutes. Both are opened together. The tank fills in:",
+   "o": [
+    "10 min",
+    "12 min",
+    "15 min",
+    "25 min"
+   ],
+   "a": 1,
+   "x": "1/20 + 1/30 = 1/12, so 12 minutes."
+  },
+  {
+   "s": "M",
+   "q": "Two trains 120 m and 100 m long run in opposite directions at 50 km/h and 40 km/h. They cross each other in:",
+   "o": [
+    "8.8 s",
+    "9.6 s",
+    "10 s",
+    "11 s"
+   ],
+   "a": 0,
+   "x": "Relative speed 90 km/h = 25 m/s; 220/25 = 8.8 s."
+  },
+  {
+   "s": "M",
+   "q": "A car covers 360 km in 6 hours. To cover the same distance in 4.5 hours, its speed must increase by:",
+   "o": [
+    "15 km/h",
+    "20 km/h",
+    "25 km/h",
+    "30 km/h"
+   ],
+   "a": 1,
+   "x": "360/4.5 = 80 vs 60, an increase of 20 km/h."
+  },
+  {
+   "s": "M",
+   "q": "A man walking at 5 km/h reaches office 10 minutes late. At 6 km/h he reaches 5 minutes early. The distance to his office is:",
+   "o": [
+    "6 km",
+    "7.5 km",
+    "8 km",
+    "9 km"
+   ],
+   "a": 1,
+   "x": "d/5 − d/6 = 15 min = 1/4 h → d/30 = 1/4 → d = 7.5 km."
+  },
+  {
+   "s": "M",
+   "q": "A boat's speed in still water is 10 km/h and the stream's speed is 2 km/h. Time to go 36 km downstream is:",
+   "o": [
+    "3 h",
+    "3.6 h",
+    "4 h",
+    "4.5 h"
+   ],
+   "a": 0,
+   "x": "Downstream speed 12 km/h; 36/12 = 3 h."
+  },
+  {
+   "s": "M",
+   "q": "A 40-litre mixture of milk and water has 10% water. How much water must be added to make water 20%?",
+   "o": [
+    "4 litres",
+    "5 litres",
+    "6 litres",
+    "8 litres"
+   ],
+   "a": 1,
+   "x": "Milk = 36 L stays; 36 must be 80%, so total 45 L; add 5 L."
+  },
+  {
+   "s": "M",
+   "q": "The HCF of 84, 126 and 210 is:",
+   "o": [
+    "21",
+    "42",
+    "14",
+    "28"
+   ],
+   "a": 1,
+   "x": "84 = 2²·3·7, 126 = 2·3²·7, 210 = 2·3·5·7; HCF = 2·3·7 = 42."
+  },
+  {
+   "s": "M",
+   "q": "Which of these numbers is divisible by 11?",
+   "o": [
+    "4,57,312",
+    "3,61,724",
+    "5,28,347",
+    "2,47,915"
+   ],
+   "a": 1,
+   "x": "361724: (3 + 1 + 2) − (6 + 7 + 4) = 6 − 17 = −11, a multiple of 11."
+  },
+  {
+   "s": "M",
+   "q": "(0.3)² + (0.4)² = ?",
+   "o": [
+    "0.25",
+    "0.49",
+    "0.7",
+    "0.12"
+   ],
+   "a": 0,
+   "x": "0.09 + 0.16 = 0.25."
+  },
+  {
+   "s": "M",
+   "q": "The value of 25% of 40% of 600 is:",
+   "o": [
+    "50",
+    "60",
+    "80",
+    "100"
+   ],
+   "a": 1,
+   "x": "0.25 × 0.40 × 600 = 60."
+  },
+  {
+   "s": "M",
+   "q": "The perimeter of a square is 48 cm. Its area is:",
+   "o": [
+    "124 cm²",
+    "144 cm²",
+    "164 cm²",
+    "196 cm²"
+   ],
+   "a": 1,
+   "x": "Side = 12, area = 144 cm²."
+  },
+  {
+   "s": "M",
+   "q": "The volume of a cube is 512 cm³. Its total surface area is:",
+   "o": [
+    "256 cm²",
+    "384 cm²",
+    "448 cm²",
+    "512 cm²"
+   ],
+   "a": 1,
+   "x": "Side = 8; 6 × 64 = 384 cm²."
+  }
+ ]
+}
