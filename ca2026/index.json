@@ -17,7 +17,7 @@
   {
    "id": "economy",
    "title": "Economy, budget and banking",
-   "count": 21,
+   "count": 25,
    "short": "Economy"
   },
   {
@@ -29,7 +29,7 @@
   {
    "id": "international",
    "title": "International affairs and summits",
-   "count": 33,
+   "count": 37,
    "short": "International"
   },
   {
@@ -47,7 +47,7 @@
   {
    "id": "science",
    "title": "Science, space and defence",
-   "count": 23,
+   "count": 34,
    "short": "Science & defence"
   },
   {

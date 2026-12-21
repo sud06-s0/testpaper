@@ -105,6 +105,30 @@
 "n": "El Niño often weakens the Indian monsoon."
 },
 {
+"m": "11",
+"q": "What was India's real GDP growth in July–September 2026 (Q2 of 2026–27)?",
+"a": "7.9%",
+"n": "Up from 7.8% in Q1; real GDP was ₹81.39 lakh crore. Data released by MoSPI on 30 November 2026."
+},
+{
+"m": "11",
+"q": "What was India's nominal GDP growth in Q2 of 2026–27?",
+"a": "12.5% (₹89.84 lakh crore)",
+"n": ""
+},
+{
+"m": "11",
+"q": "Which sector's output shrank 5.2% in Q2 of 2026–27?",
+"a": "Mining and quarrying",
+"n": "Manufacturing grew 9.3% and construction 9.8%."
+},
+{
+"m": "11",
+"q": "What is the base year of India's new GDP series used in 2026?",
+"a": "2022–23",
+"n": ""
+},
+{
 "m": "12",
 "q": "What did the RBI do to the repo rate on 4 December 2026?",
 "a": "Raised it by 50 basis points to 6.00%",

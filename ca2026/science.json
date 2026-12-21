@@ -63,10 +63,22 @@
 "n": "He flew aboard Vostok 1."
 },
 {
+"m": "04",
+"q": "What was Mission MITRA, held in Leh in April 2026?",
+"a": "A human-spaceflight analogue study with the IAF Institute of Aerospace Medicine",
+"n": "Part of preparations for Gaganyaan."
+},
+{
 "m": "05",
 "q": "Where was the multilateral exercise PRAGATI 2026 held, with 12 friendly nations?",
 "a": "Umroi Military Station, Meghalaya",
 "n": "It began on 20 May 2026."
+},
+{
+"m": "05",
+"q": "Which ISRO mission won the AIAA Goddard Astronautics Award in 2026?",
+"a": "Chandrayaan-3",
+"n": ""
 },
 {
 "m": "06",
@@ -75,16 +87,46 @@
 "n": "India ordered five squadrons in 2018."
 },
 {
+"m": "06",
+"q": "Which city hosted the BRICS Heads of Space Agencies meeting in June 2026?",
+"a": "Bengaluru",
+"n": ""
+},
+{
+"m": "07",
+"q": "What was special about Skyroot Aerospace's Vikram-I launch on 18 July 2026?",
+"a": "It was the first private orbital launch from Indian soil",
+"n": "On its first attempt it placed the SCOPE and Grahaa satellites in low Earth orbit."
+},
+{
 "m": "08",
 "q": "National Space Day on 23 August 2026 was which edition?",
 "a": "The third",
 "n": "It marks Chandrayaan-3's 2023 Moon landing."
 },
 {
+"m": "08",
+"q": "Which joint NASA–ISRO Earth-observation satellite marked its first year in orbit in August 2026?",
+"a": "NISAR",
+"n": ""
+},
+{
 "m": "09",
 "q": "What did ISRO launch on GSLV-F17 on 4 September 2026?",
 "a": "EOS-05, India's first geosynchronous imaging satellite",
 "n": "An Earth-observation satellite for a strategic user."
+},
+{
+"m": "09",
+"q": "EOS-05, launched on 4 September 2026, was the which flight of the GSLV?",
+"a": "The 19th (GSLV-F17)",
+"n": "EOS-05 is India's first geosynchronous imaging satellite."
+},
+{
+"m": "09",
+"q": "What thrust was the semi-cryogenic engine tested at on 5 September 2026, for the enhanced LVM3?",
+"a": "200 tonnes (full thrust)",
+"n": ""
 },
 {
 "m": "10",
@@ -115,6 +157,30 @@
 "q": "Indian Air Force Day on 8 October 2026 marked which anniversary?",
 "a": "The 94th",
 "n": "The IAF was founded in 1932."
+},
+{
+"m": "10",
+"q": "Which navigation satellite did ISRO launch on GSLV-F18 on 30 October 2026?",
+"a": "NVS-03",
+"n": "It became operational on 3 December, restoring the NavIC service with four satellites."
+},
+{
+"m": "10",
+"q": "Which ISRO mission's two satellites re-entered Earth's atmosphere on 12 October 2026 after completing their docking experiment?",
+"a": "SpaDeX",
+"n": "Launched on PSLV-C60 in December 2024."
+},
+{
+"m": "10",
+"q": "Which city hosted the 20th meeting of the International Committee on GNSS (ICG-20) in October 2026?",
+"a": "Goa",
+"n": ""
+},
+{
+"m": "11",
+"q": "Which new engine is ISRO testing for its Next Generation Launch Vehicle?",
+"a": "A 1,100 kN LOX-methane engine (LME1100)",
+"n": "A 200-second ignition test was done on 14 November 2026."
 },
 {
 "m": "12",
