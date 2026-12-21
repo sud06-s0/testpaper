@@ -3,12 +3,6 @@
 "title": "Sports",
 "items": [
 {
-"m": "01",
-"q": "Which Indian shuttler was elected Chair of the BWF Athletes' Commission for 2026–29?",
-"a": "P. V. Sindhu",
-"n": "She is a two-time Olympic medallist."
-},
-{
 "m": "02",
 "q": "Who won the men's singles at the Australian Open 2026?",
 "a": "Carlos Alcaraz, beating Novak Djokovic",
@@ -237,6 +231,24 @@
 "n": "His first Grand Slam title."
 },
 {
+"m": "06",
+"q": "Which country won the SAFF Women's Championship 2026?",
+"a": "India",
+"n": "It took the title back from Bangladesh."
+},
+{
+"m": "06",
+"q": "Who won the 2026 Spanish (Barcelona) Grand Prix, his first win for Ferrari?",
+"a": "Lewis Hamilton",
+"n": ""
+},
+{
+"m": "06",
+"q": "Which country topped the ISSF Junior World Championship 2026 medal table?",
+"a": "India (25 medals)",
+"n": ""
+},
+{
 "m": "07",
 "q": "Who won the Golden Boot at the FIFA World Cup 2026?",
 "a": "Kylian Mbappé (10 goals)",
@@ -339,6 +351,54 @@
 "n": ""
 },
 {
+"m": "07",
+"q": "Who won the Golden Ball at the FIFA World Cup 2026?",
+"a": "Rodri (Spain)",
+"n": ""
+},
+{
+"m": "07",
+"q": "Who won the women's singles at Wimbledon 2026?",
+"a": "Linda Nosková (Czech Republic)",
+"n": ""
+},
+{
+"m": "07",
+"q": "Which team won the 2026 ICC Women's T20 World Cup?",
+"a": "Australia (beat England; its 7th title)",
+"n": ""
+},
+{
+"m": "07",
+"q": "Who became India's youngest international cricketer in 2026, aged 15 years 99 days?",
+"a": "Vaibhav Sooryavanshi",
+"n": "He broke Sachin Tendulkar's record."
+},
+{
+"m": "07",
+"q": "Who became interim FIDE President in 2026, the first Indian in the post?",
+"a": "Viswanathan Anand",
+"n": ""
+},
+{
+"m": "07",
+"q": "Which state hosted the 8th Khelo India Youth Games in November 2026?",
+"a": "Telangana",
+"n": ""
+},
+{
+"m": "07",
+"q": "Which country will host the 14th South Asian (SAF) Games in March 2027?",
+"a": "Pakistan",
+"n": ""
+},
+{
+"m": "07",
+"q": "Who became India's 98th chess Grandmaster?",
+"a": "Aswath S (Kanyakumari)",
+"n": ""
+},
+{
 "m": "08",
 "q": "Who was named for the Major Dhyan Chand Khel Ratna in the National Sports Awards 2025 (announced August 2026)?",
 "a": "No one",
@@ -435,6 +495,30 @@
 "n": ""
 },
 {
+"m": "08",
+"q": "Who won the Esports World Cup Chess 2026?",
+"a": "Magnus Carlsen",
+"n": ""
+},
+{
+"m": "08",
+"q": "Which Indian cricketer retired from international cricket in August 2026, with 12 Test centuries?",
+"a": "Ajinkya Rahane",
+"n": ""
+},
+{
+"m": "08",
+"q": "Which Nepali mountaineer, who climbed all 14 eight-thousanders in about six months, died in an avalanche on Broad Peak in 2026?",
+"a": "Nirmal Purja",
+"n": ""
+},
+{
+"m": "08",
+"q": "Which Indian shooter won women's 25m pistol gold at the 2026 ISSF World Cup in Hangzhou?",
+"a": "Esha Singh",
+"n": ""
+},
+{
 "m": "09",
 "q": "In which Japanese region were the 2026 Asian Games held, starting 19 September?",
 "a": "Aichi-Nagoya",
@@ -481,6 +565,54 @@
 "q": "Who won the women's singles at the US Open 2026?",
 "a": "Elena Rybakina of Kazakhstan",
 "n": "She also became world No. 1."
+},
+{
+"m": "09",
+"q": "Which tennis great was inducted into the International Tennis Hall of Fame in 2026?",
+"a": "Roger Federer",
+"n": ""
+},
+{
+"m": "09",
+"q": "Which footballer announced his international retirement in September 2026?",
+"a": "Lionel Messi",
+"n": ""
+},
+{
+"m": "09",
+"q": "Where was the 46th Chess Olympiad (2026) held?",
+"a": "Samarkand, Uzbekistan",
+"n": ""
+},
+{
+"m": "09",
+"q": "Which country won the 2026 Women's T20 Asia Cup in Dubai?",
+"a": "India (beat Sri Lanka by 72 runs)",
+"n": ""
+},
+{
+"m": "09",
+"q": "Which Indian archer won the individual title at the Archery World Cup Final 2026?",
+"a": "Dhiraj Bommadevara",
+"n": ""
+},
+{
+"m": "09",
+"q": "Which city will host the 2029 World Athletics Championships, the first in Africa?",
+"a": "Nairobi, Kenya",
+"n": ""
+},
+{
+"m": "09",
+"q": "Which Indian city will host the 2032 UCI Road World Championships?",
+"a": "Pune",
+"n": ""
+},
+{
+"m": "09",
+"q": "Which chess trophy for the best combined women's result did India retain at the 2026 Olympiad?",
+"a": "The Nona Gaprindashvili Trophy",
+"n": ""
 },
 {
 "m": "10",
@@ -549,6 +681,66 @@
 "n": "Sujeet Kalkal won the 65 kg gold."
 },
 {
+"m": "10",
+"q": "Who became the youngest woman chess Grandmaster in 2026?",
+"a": "Bodhana Sivanandan (England)",
+"n": ""
+},
+{
+"m": "10",
+"q": "Who became India's 99th chess Grandmaster in October 2026?",
+"a": "V. S. Rathanvel",
+"n": ""
+},
+{
+"m": "10",
+"q": "Which Indian shooter won 10m air pistol gold in Cairo in October 2026?",
+"a": "Udhayveer Sidhu",
+"n": ""
+},
+{
+"m": "10",
+"q": "Who became the first Indian woman golfer to win an Asian Games gold, in 2026?",
+"a": "Pranavi Urs",
+"n": ""
+},
+{
+"m": "10",
+"q": "Who became the first Indian Greco-Roman wrestler to win two Asian Games medals?",
+"a": "Sunil Kumar (87 kg bronze in 2026)",
+"n": ""
+},
+{
+"m": "10",
+"q": "Who won his 29th world title at the WBL World Billiards Championship in October 2026?",
+"a": "Pankaj Advani",
+"n": ""
+},
+{
+"m": "10",
+"q": "Which Indian chess players won individual gold at the European Chess Club Cup 2026?",
+"a": "Nihal Sarin and Koneru Humpy",
+"n": ""
+},
+{
+"m": "10",
+"q": "Which Indian won the men's doubles at the ATP 250 Almaty Open 2026, with Ryan Seggerman?",
+"a": "Yuki Bhambri",
+"n": ""
+},
+{
+"m": "10",
+"q": "How many gold medals did India win at the International Olympiad on Astronomy and Astrophysics (IOAA) 2026?",
+"a": "Four golds and one silver",
+"n": ""
+},
+{
+"m": "10",
+"q": "Which cricketer became UNICEF India's celebrity advocate in October 2026?",
+"a": "Smriti Mandhana",
+"n": ""
+},
+{
 "m": "11",
 "q": "Who presented the National Sports Awards on 13 November 2026?",
 "a": "President Droupadi Murmu",
@@ -559,6 +751,108 @@
 "q": "Which country won the Davis Cup 2026?",
 "a": "Italy, beating Spain in the final",
 "n": "Played in Bologna."
+},
+{
+"m": "11",
+"q": "Who became India's 100th chess Grandmaster in November 2026?",
+"a": "Anuj Shrivatri, aged 22",
+"n": "After winning the 7th ASEAN+ Individual Open."
+},
+{
+"m": "11",
+"q": "Which fast bowler retired from Test cricket in November 2026, with 229 wickets in 64 Tests?",
+"a": "Mohammed Shami",
+"n": ""
+},
+{
+"m": "11",
+"q": "Who scored his 250th international goal during the Asian Champions Trophy 2026?",
+"a": "Harmanpreet Singh",
+"n": "In the semi-final against South Korea on 5 November 2026."
+},
+{
+"m": "11",
+"q": "Who was elected Chairperson of the IOA Athletes' Commission for 2026–2030?",
+"a": "P. V. Sindhu",
+"n": "Harmanpreet Singh became Vice-Chairperson."
+},
+{
+"m": "11",
+"q": "Who became the first Indian woman to reach a Youth Olympics badminton final?",
+"a": "Tanvi Patri, 15, of Odisha",
+"n": "At the Youth Olympics in Dakar, November 2026."
+},
+{
+"m": "11",
+"q": "Which city hosted the Youth Olympic Games in 2026?",
+"a": "Dakar, Senegal",
+"n": "Swimmer Dhinidhi Desinghu won two bronzes there."
+},
+{
+"m": "11",
+"q": "Who won India's first-ever Youth Olympics wushu medal?",
+"a": "Rajkumari Lanchenbi Chanu (bronze)",
+"n": ""
+},
+{
+"m": "11",
+"q": "Which country topped the 46th Tammer Boxing Tournament in Finland in 2026?",
+"a": "India (14 medals)",
+"n": ""
+},
+{
+"m": "11",
+"q": "Which MLS player became the first to win the league's Golden Boot in consecutive seasons?",
+"a": "Lionel Messi (26 goals in 2026)",
+"n": ""
+},
+{
+"m": "11",
+"q": "Which Indian won bronze and an Olympic quota in men's 50m rifle 3 positions at the 2026 ISSF World Championships in Doha?",
+"a": "Niraj Kumar",
+"n": ""
+},
+{
+"m": "11",
+"q": "Who became the first Indian woman to win gold at the Senior World Wrestling Championships?",
+"a": "Manisha Bhanwala",
+"n": ""
+},
+{
+"m": "11",
+"q": "Which Australian all-rounder retired from international cricket in November 2026?",
+"a": "Glenn Maxwell",
+"n": "After 149 ODIs and 130 T20Is."
+},
+{
+"m": "11",
+"q": "Who won the singles titles at the HYLO Open 2026 badminton tournament?",
+"a": "Lakshya Sen and P. V. Sindhu",
+"n": ""
+},
+{
+"m": "11",
+"q": "Who won the Las Vegas Grand Prix on 21 November 2026, his 75th F1 win?",
+"a": "Max Verstappen",
+"n": ""
+},
+{
+"m": "11",
+"q": "Which countries will host the 2031 FIFA Women's World Cup?",
+"a": "The USA, Mexico, Costa Rica and Jamaica",
+"n": "The UK will host the 2035 edition."
+},
+{
+"m": "11",
+"q": "Which former India cricket captain and which badminton star were named athlete representatives for the 2030 Commonwealth Games organising committee?",
+"a": "Rahul Dravid and Saina Nehwal",
+"n": "Ahmedabad hosts the 2030 Games."
+},
+{
+"m": "11",
+"q": "Who became the first Siddi athlete to win a Youth Olympics medal?",
+"a": "Khushbu Rajakbhai (judo silver)",
+"n": ""
 },
 {
 "m": "12",
