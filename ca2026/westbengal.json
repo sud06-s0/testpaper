@@ -96,7 +96,7 @@
 "m": "05",
 "q": "How many seats did the BJP win in the 2026 West Bengal Assembly election?",
 "a": "207 of 294",
-"n": "Results came on 4 May 2026; turnout was a record of about 92.5%."
+"n": "Results came on 4 May 2026; turnout was a record of about 92.5%. After BJP won the Falta repoll on 24 May, its tally rose to 208."
 },
 {
 "m": "05",
@@ -138,7 +138,7 @@
 "m": "05",
 "q": "How many of West Bengal's 294 Assembly seats did the BJP win in the 2026 election?",
 "a": "207",
-"n": "It ended 15 years of Trinamool Congress rule."
+"n": "It ended 15 years of Trinamool Congress rule. After BJP won the Falta repoll on 24 May, its tally rose to 208."
 },
 {
 "m": "05",
@@ -229,6 +229,42 @@
 "q": "Which bill on land was passed by the West Bengal Assembly on 7 December 2026?",
 "a": "The West Bengal Land Reforms (Amendment) Bill, 2026",
 "n": "The original West Bengal Land Reforms Act dates from 1955."
+},
+{
+"m": "02",
+"q": "What does West Bengal's Banglar Yuva Sathi scheme give?",
+"a": "₹1,500 a month to unemployed youth, from 1 April 2026",
+"n": ""
+},
+{
+"m": "03",
+"q": "Where was India's first ordnance factory set up in 1801, remembered on Ordnance Factory Day (18 March)?",
+"a": "Cossipore, Kolkata",
+"n": ""
+},
+{
+"m": "05",
+"q": "Who won the Falta Assembly repoll in May 2026, taking the BJP's tally to 208?",
+"a": "Debangshu Panda (BJP)",
+"n": "He won by 1,09,021 votes; the TMC candidate came fourth."
+},
+{
+"m": "12",
+"q": "Which India–Bangladesh treaty on water at the Farakka Barrage expired on 12 December 2026?",
+"a": "The Ganga (Ganges) Water Sharing Treaty of 1996",
+"n": "Signed by H. D. Deve Gowda and Sheikh Hasina; no renewal was agreed."
+},
+{
+"m": "12",
+"q": "Which former West Bengal minister and Kamarhati MLA died on 4 December 2026, a day after his 72nd birthday?",
+"a": "Madan Mitra",
+"n": ""
+},
+{
+"m": "12",
+"q": "Which former Calcutta High Court judge and BJP MP died in December 2026?",
+"a": "Abhijit Gangopadhyay",
+"n": ""
 }
 ]
 }

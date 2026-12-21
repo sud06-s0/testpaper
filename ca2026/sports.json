@@ -106,12 +106,6 @@
 },
 {
 "m": "03",
-"q": "Which team won its first Ranji Trophy in March 2026, beating Karnataka in the final?",
-"a": "Jammu and Kashmir",
-"n": "It was a historic first title for J&K."
-},
-{
-"m": "03",
 "q": "Which Indian won heptathlon gold at the Asian Indoor Athletics Championships 2026 in Tianjin?",
 "a": "Tejaswin Shankar",
 "n": "He is also a high jumper."
@@ -864,6 +858,78 @@
 "m": "12",
 "q": "Which country won both the men's and women's titles at the FIH Youth Hockey5s World Cup 2026 in Cairo?",
 "a": "India",
+"n": ""
+},
+{
+"m": "05",
+"q": "Who won the 2026 World Snooker Championship?",
+"a": "Wu Yize of China (beat Shaun Murphy 18–17)",
+"n": ""
+},
+{
+"m": "05",
+"q": "Where did India host the 2026 Asian Weightlifting Championships, its first in 44 years?",
+"a": "Gandhinagar",
+"n": ""
+},
+{
+"m": "04",
+"q": "Which state topped the Khelo India Tribal Games 2026 held in Chhattisgarh?",
+"a": "Karnataka (38 medals)",
+"n": ""
+},
+{
+"m": "04",
+"q": "Who became the first Indian woman to cycle to Everest Base Camp?",
+"a": "Divya Singh",
+"n": ""
+},
+{
+"m": "05",
+"q": "Which seven-year-old became the youngest to swim the Palk Strait?",
+"a": "Ishank Singh",
+"n": ""
+},
+{
+"m": "02",
+"q": "Who won the first FIDE Freestyle Chess World Championship in 2026?",
+"a": "Magnus Carlsen (beat Fabiano Caruana)",
+"n": ""
+},
+{
+"m": "03",
+"q": "Who became India's 94th Grandmaster and the first from Assam?",
+"a": "Mayank Chakraborty",
+"n": ""
+},
+{
+"m": "03",
+"q": "Which city will host the 2028 World Athletics Indoor Championships?",
+"a": "Bhubaneswar",
+"n": ""
+},
+{
+"m": "02",
+"q": "Who won the women's singles at the Thailand Masters 2026, her first Super 300 title?",
+"a": "Devika Sihag",
+"n": ""
+},
+{
+"m": "12",
+"q": "Who was elected President of the Indian Olympic Association on 5 December 2026?",
+"a": "Gagan Narang",
+"n": "The first Olympic medallist to head the IOA; he succeeded P. T. Usha."
+},
+{
+"m": "12",
+"q": "Which country won its fourth straight Davis Cup title in 2026?",
+"a": "Italy",
+"n": ""
+},
+{
+"m": "12",
+"q": "How many Women's Asian Champions Trophy hockey titles has India won, after the 2026 win?",
+"a": "Four",
 "n": ""
 }
 ]

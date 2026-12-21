@@ -22,12 +22,6 @@
 },
 {
 "m": "08",
-"q": "Which lake became Arunachal Pradesh's first Ramsar site in August 2026?",
-"a": "Glaw Lake, Lohit district",
-"n": "India's 101st Ramsar site, inside Kamlang Tiger Reserve."
-},
-{
-"m": "08",
 "q": "Which lake became India's 101st Ramsar site?",
 "a": "Glaw Lake, Lohit district, Arunachal Pradesh",
 "n": ""
@@ -175,6 +169,54 @@
 "q": "The UN Climate Conference COP31 in November 2026 was hosted by which country?",
 "a": "Türkiye (Antalya)",
 "n": "Australia led the negotiations as COP31 President."
+},
+{
+"m": "04",
+"q": "Which country added the second-most new wind power in 2025, according to BNEF?",
+"a": "India (6.3 GW), after China",
+"n": ""
+},
+{
+"m": "05",
+"q": "What is the Asiatic lion count from the 16th Lion Population Estimation (2025)?",
+"a": "891",
+"n": ""
+},
+{
+"m": "04",
+"q": "Which two Arunachal hydro projects were approved in April 2026?",
+"a": "Kalai-II (1,200 MW) and Kamala (1,720 MW)",
+"n": ""
+},
+{
+"m": "05",
+"q": "Which state overtook Gujarat as India's top marine fish producer in 2025 (CMFRI)?",
+"a": "Tamil Nadu",
+"n": ""
+},
+{
+"m": "03",
+"q": "Which hills got Tamil Nadu's first Dark Sky Park?",
+"a": "Kolli Hills",
+"n": ""
+},
+{
+"m": "03",
+"q": "Which is India's first international Dark Sky Park?",
+"a": "Pench Tiger Reserve, Madhya Pradesh",
+"n": ""
+},
+{
+"m": "03",
+"q": "What emissions-intensity cut does India's NDC for 2035 promise?",
+"a": "47% from 2005 levels (60% non-fossil capacity)",
+"n": ""
+},
+{
+"m": "02",
+"q": "Which state is India's largest renewable energy producer?",
+"a": "Gujarat",
+"n": ""
 }
 ]
 }

@@ -5,73 +5,73 @@
   {
    "id": "westbengal",
    "title": "West Bengal",
-   "count": 38,
+   "count": 44,
    "short": "West Bengal"
   },
   {
    "id": "national",
    "title": "National affairs and appointments",
-   "count": 131,
+   "count": 175,
    "short": "National"
   },
   {
    "id": "economy",
    "title": "Economy, budget and banking",
-   "count": 52,
+   "count": 59,
    "short": "Economy"
   },
   {
    "id": "schemes",
    "title": "Government schemes and policies",
-   "count": 46,
+   "count": 69,
    "short": "Schemes"
   },
   {
    "id": "international",
    "title": "International affairs and summits",
-   "count": 63,
+   "count": 77,
    "short": "International"
   },
   {
    "id": "sports",
    "title": "Sports",
-   "count": 144,
+   "count": 155,
    "short": "Sports"
   },
   {
    "id": "awards",
    "title": "Awards and honours",
-   "count": 59,
+   "count": 67,
    "short": "Awards"
   },
   {
    "id": "science",
    "title": "Science, space and defence",
-   "count": 83,
+   "count": 105,
    "short": "Science & defence"
   },
   {
    "id": "environment",
    "title": "Environment and ecology",
-   "count": 29,
+   "count": 36,
    "short": "Environment"
   },
   {
    "id": "reports",
    "title": "Reports, indices and rankings",
-   "count": 27,
+   "count": 38,
    "short": "Reports & indices"
   },
   {
    "id": "days",
    "title": "Important days and themes",
-   "count": 32,
+   "count": 51,
    "short": "Days & themes"
   },
   {
    "id": "obituaries",
    "title": "Obituaries",
-   "count": 25,
+   "count": 32,
    "short": "Obituaries"
   }
  ]

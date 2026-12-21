@@ -142,12 +142,6 @@
 },
 {
 "m": "07",
-"q": "What is Vikram-1?",
-"a": "Skyroot's orbital rocket, India's first private orbital-class rocket",
-"n": ""
-},
-{
-"m": "07",
 "q": "Where was RIMPAC 2026 held?",
 "a": "Hawaii (30th edition)",
 "n": ""
@@ -499,6 +493,144 @@
 "q": "Which possible new planet, 'Planet X2', was proposed by astronomers in December 2026?",
 "a": "A planet beyond Neptune",
 "n": "It would orbit far out, near the Kuiper Belt."
+},
+{
+"m": "04",
+"q": "Which P17A stealth frigate, built by MDL, was commissioned in 2026?",
+"a": "INS Taragiri",
+"n": ""
+},
+{
+"m": "04",
+"q": "In which country was the India–Egypt special forces exercise Cyclone-IV held?",
+"a": "Egypt (Anshas)",
+"n": ""
+},
+{
+"m": "04",
+"q": "DUSTLIK is India's military exercise with which country?",
+"a": "Uzbekistan",
+"n": ""
+},
+{
+"m": "04",
+"q": "What was ISRO's IADT-02 test?",
+"a": "An air-drop test of a 5.7-tonne Gaganyaan crew module with 10 parachutes",
+"n": ""
+},
+{
+"m": "04",
+"q": "What is Mission MITRA of ISRO?",
+"a": "An analog space mission at 3,500 m in Leh, Ladakh",
+"n": ""
+},
+{
+"m": "05",
+"q": "CINBAX is India's military exercise with which country?",
+"a": "Cambodia",
+"n": ""
+},
+{
+"m": "05",
+"q": "What is Mission Drishti?",
+"a": "India's largest privately built Earth-observation satellite (190 kg), launched on a Falcon 9",
+"n": ""
+},
+{
+"m": "04",
+"q": "Which BRO project held its 66th Raising Day in Thimphu, Bhutan, in 2026?",
+"a": "Project DANTAK",
+"n": ""
+},
+{
+"m": "05",
+"q": "What range did DRDO's Long-Range Hypersonic Anti-ship Missile show in its 2026 test?",
+"a": "1,500 km, up to Mach 10",
+"n": ""
+},
+{
+"m": "04",
+"q": "Which NASA mission launched in April 2026, the first crewed Moon flight since Apollo?",
+"a": "Artemis II",
+"n": ""
+},
+{
+"m": "04",
+"q": "Which battle does CRPF Valour Day (9 April) remember?",
+"a": "The 1965 Battle of Sardar Post",
+"n": ""
+},
+{
+"m": "03",
+"q": "What is Vayu Baan?",
+"a": "India's first helicopter-launched drone system",
+"n": ""
+},
+{
+"m": "03",
+"q": "Which GRSE-built anti-submarine craft was commissioned on 28 February 2026?",
+"a": "INS Anjadip",
+"n": ""
+},
+{
+"m": "02",
+"q": "What is the range of Agni-3?",
+"a": "About 3,000 km",
+"n": ""
+},
+{
+"m": "02",
+"q": "Where was the IAF's Vayu Shakti-2026 exercise held?",
+"a": "Pokhran",
+"n": ""
+},
+{
+"m": "02",
+"q": "Which site did ISRO pick as Chandrayaan-4's landing spot?",
+"a": "Mons Mouton-4, near the Moon's south pole",
+"n": ""
+},
+{
+"m": "02",
+"q": "On which carrier did MILAN 2026 conclude?",
+"a": "INS Vikrant",
+"n": ""
+},
+{
+"m": "03",
+"q": "Which Australian-hosted naval exercise did INS Nilgiri win the Kakadu Shield at in 2026?",
+"a": "Exercise Kakadu",
+"n": ""
+},
+{
+"m": "03",
+"q": "LAMITIYE is India's military exercise with which country?",
+"a": "Seychelles",
+"n": ""
+},
+{
+"m": "12",
+"q": "Which company led the consortium chosen in 2026 to build the AMCA fighter?",
+"a": "BEML",
+"n": ""
+},
+{
+"m": "01",
+"q": "What was launched on PSLV-C62 on 12 January 2026?",
+"a": "EOS-N1",
+"n": "It was the 64th PSLV flight."
+},
+{
+"m": "01",
+"q": "By when is the first module of the Bharatiya Antariksh Station planned?",
+"a": "2028 (all five modules by 2035)",
+"n": ""
+},
+{
+"m": "01",
+"q": "What is Suryastra?",
+"a": "India's first Made-in-India universal multi-calibre rocket launcher (300 km range)",
+"n": ""
 }
 ]
 }

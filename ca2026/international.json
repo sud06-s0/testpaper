@@ -4,18 +4,6 @@
 "items": [
 {
 "m": "01",
-"q": "India took over the chair of which grouping on 1 January 2026?",
-"a": "BRICS",
-"n": "From Brazil."
-},
-{
-"m": "01",
-"q": "India signed a free trade agreement with which bloc on 27 January 2026?",
-"a": "The European Union",
-"n": "The EU leaders were chief guests at Republic Day 2026."
-},
-{
-"m": "01",
 "q": "Which two countries are marking 2026 as a 'Dual Year' of culture, tourism and AI?",
 "a": "India and Spain",
 "n": "It was announced in January 2025."
@@ -43,12 +31,6 @@
 "q": "India's 2026 BRICS chairship follows which country, which chaired BRICS in 2025?",
 "a": "Brazil",
 "n": "Brazil hosted the 2025 summit in Rio de Janeiro."
-},
-{
-"m": "02",
-"q": "Which city hosted the India AI Impact Summit in February 2026?",
-"a": "New Delhi",
-"n": "Held in the third week of February 2026."
 },
 {
 "m": "02",
@@ -115,12 +97,6 @@
 "q": "Which country brokered the two-week US–Iran ceasefire of April 2026?",
 "a": "Pakistan",
 "n": "After about 40 days of fighting; Iran agreed to reopen the Strait of Hormuz."
-},
-{
-"m": "04",
-"q": "Which country signed a free trade agreement with India in New Delhi on 28 April 2026?",
-"a": "New Zealand",
-"n": "It followed India's FTAs with the UK (July 2025) and the EU (January 2026)."
 },
 {
 "m": "04",
@@ -379,6 +355,114 @@
 "q": "When does António Guterres's term as UN Secretary-General end?",
 "a": "31 December 2026",
 "n": "The next (10th) Secretary-General takes office on 1 January 2027."
+},
+{
+"m": "04",
+"q": "Which country will host COP31 in 2026?",
+"a": "Türkiye",
+"n": "COP32 will be in Ethiopia in 2027."
+},
+{
+"m": "04",
+"q": "Which country's FTA with India removes tariffs on 100% of Indian goods?",
+"a": "New Zealand",
+"n": ""
+},
+{
+"m": "05",
+"q": "Which country chairs IORA (Indian Ocean Rim Association) for 2025–27?",
+"a": "India",
+"n": ""
+},
+{
+"m": "05",
+"q": "Which country received the most remittances in 2024, per the World Migration Report 2026?",
+"a": "India ($138 billion)",
+"n": "The first country to cross $100 billion."
+},
+{
+"m": "05",
+"q": "Which Vietnamese President visited India in May 2026?",
+"a": "To Lam",
+"n": ""
+},
+{
+"m": "05",
+"q": "Who was sworn in as Uganda's President for a seventh term in 2026?",
+"a": "Yoweri Museveni",
+"n": ""
+},
+{
+"m": "04",
+"q": "Which country completed its withdrawal from the WHO in March 2026?",
+"a": "Argentina",
+"n": ""
+},
+{
+"m": "02",
+"q": "Where and when was the India–AI Impact Summit 2026 held?",
+"a": "New Delhi, 16–20 February 2026",
+"n": "Its Three Sutras: People, Planet, Progress."
+},
+{
+"m": "02",
+"q": "India and France named 2026 as the year of what?",
+"a": "Innovation (India–France Year of Innovation)",
+"n": ""
+},
+{
+"m": "03",
+"q": "Where was the WTO's 14th Ministerial Conference (MC14) held in March 2026?",
+"a": "Yaoundé, Cameroon",
+"n": ""
+},
+{
+"m": "03",
+"q": "Who was Chief Guest at the 11th Raisina Dialogue in March 2026?",
+"a": "Finland's President Alexander Stubb",
+"n": ""
+},
+{
+"m": "02",
+"q": "Who became Prime Minister of the Netherlands in 2026, aged 38?",
+"a": "Rob Jetten",
+"n": ""
+},
+{
+"m": "02",
+"q": "Who was re-elected Barbados PM for a third term in 2026?",
+"a": "Mia Mottley",
+"n": ""
+},
+{
+"m": "03",
+"q": "Which became the first country in the Americas to eliminate leprosy as a public health problem?",
+"a": "Chile",
+"n": ""
+},
+{
+"m": "12",
+"q": "Where was the G20 leaders' summit held on 14–15 December 2026?",
+"a": "Doral, near Miami, USA",
+"n": ""
+},
+{
+"m": "12",
+"q": "Who was re-elected Prime Minister of Sweden in 2026?",
+"a": "Ulf Kristersson",
+"n": ""
+},
+{
+"m": "12",
+"q": "Which country hosted the 25th IORA Council of Ministers meeting in 2026?",
+"a": "India (New Delhi)",
+"n": ""
+},
+{
+"m": "01",
+"q": "When was the 16th India–EU Summit held?",
+"a": "27–28 January 2026",
+"n": "A Security and Defence Partnership was signed."
 }
 ]
 }
