@@ -477,9 +477,363 @@
 "n": ""
 },
 {
-"tp": "Basics & terms",
-"q": "Who was independent India's first Finance Minister?",
-"a": "R. K. Shanmukham Chetty",
+"tp": "Banking & money",
+"q": "Which bank is called the 'banker's bank'?",
+"a": "Reserve Bank of India",
+"n": ""
+},
+{
+"tp": "Banking & money",
+"q": "What is the Standing Deposit Facility (SDF)?",
+"a": "A tool by which RBI absorbs extra money from banks without giving securities",
+"n": ""
+},
+{
+"tp": "Banking & money",
+"q": "Who decides the repo rate in India?",
+"a": "The Monetary Policy Committee (six members, chaired by the RBI Governor)",
+"n": ""
+},
+{
+"tp": "Banking & money",
+"q": "How many members are on the Monetary Policy Committee?",
+"a": "Six",
+"n": ""
+},
+{
+"tp": "Banking & money",
+"q": "What is 'open market operations'?",
+"a": "RBI buying or selling government securities to control money supply",
+"n": ""
+},
+{
+"tp": "Banking & money",
+"q": "Up to how much are bank deposits insured by DICGC?",
+"a": "₹5 lakh per depositor per bank",
+"n": ""
+},
+{
+"tp": "Banking & money",
+"q": "What does 'KYC' stand for?",
+"a": "Know Your Customer",
+"n": ""
+},
+{
+"tp": "Banking & money",
+"q": "What does 'IFSC' stand for?",
+"a": "Indian Financial System Code",
+"n": ""
+},
+{
+"tp": "Banking & money",
+"q": "What does 'NEFT' stand for?",
+"a": "National Electronic Funds Transfer",
+"n": ""
+},
+{
+"tp": "Banking & money",
+"q": "What does 'RTGS' stand for?",
+"a": "Real Time Gross Settlement",
+"n": "Used for large transfers (₹2 lakh and above)."
+},
+{
+"tp": "Banking & money",
+"q": "What does 'UPI' stand for?",
+"a": "Unified Payments Interface (launched 2016)",
+"n": ""
+},
+{
+"tp": "Banking & money",
+"q": "What is 'RuPay'?",
+"a": "India's own card payment network, run by NPCI",
+"n": ""
+},
+{
+"tp": "Banking & money",
+"q": "What are payments banks not allowed to do?",
+"a": "Give loans or issue credit cards",
+"n": ""
+},
+{
+"tp": "Banking & money",
+"q": "What is a Regional Rural Bank?",
+"a": "A bank for rural credit, owned by the Centre, a state and a sponsor bank",
+"n": "Set up from 1975."
+},
+{
+"tp": "Banking & money",
+"q": "Which was India's first Regional Rural Bank?",
+"a": "Prathama Bank (1975), Moradabad",
+"n": ""
+},
+{
+"tp": "Banking & money",
+"q": "What is the Digital Rupee (e₹)?",
+"a": "India's central bank digital currency, issued by RBI (pilot from 2022)",
+"n": ""
+},
+{
+"tp": "Banking & money",
+"q": "Which denomination note was withdrawn in May 2023?",
+"a": "₹2,000",
+"n": ""
+},
+{
+"tp": "Banking & money",
+"q": "When did demonetisation of ₹500 and ₹1,000 notes happen?",
+"a": "8 November 2016",
+"n": ""
+},
+{
+"tp": "Banking & money",
+"q": "What is the symbol of the Indian rupee based on, and who designed it?",
+"a": "Devanagari 'र' and Roman 'R'; designed by D. Udaya Kumar (2010)",
+"n": ""
+},
+{
+"tp": "Banking & money",
+"q": "What is 'microfinance'?",
+"a": "Small loans to poor people, often through self-help groups",
+"n": ""
+},
+{
+"tp": "Banking & money",
+"q": "Which organisation runs the Self-Help Group–Bank Linkage Programme?",
+"a": "NABARD (from 1992)",
+"n": ""
+},
+{
+"tp": "Banking & money",
+"q": "Which bank merger formed India's second-largest public sector bank in 2020?",
+"a": "PNB merged with Oriental Bank of Commerce and United Bank of India",
+"n": ""
+},
+{
+"tp": "Banking & money",
+"q": "Which Kolkata-based public sector bank merged into PNB in 2020?",
+"a": "United Bank of India",
+"n": ""
+},
+{
+"tp": "Banking & money",
+"q": "Which Kolkata-based bank merged with Indian Bank in 2020?",
+"a": "Allahabad Bank",
+"n": ""
+},
+{
+"tp": "Banking & money",
+"q": "Where is UCO Bank headquartered?",
+"a": "Kolkata",
+"n": ""
+},
+{
+"tp": "Banking & money",
+"q": "What is the Insolvency and Bankruptcy Code (2016) for?",
+"a": "Time-bound resolution of failed companies' debts",
+"n": ""
+},
+{
+"tp": "Banking & money",
+"q": "What does 'MCLR' stand for?",
+"a": "Marginal Cost of Funds based Lending Rate",
+"n": ""
+},
+{
+"tp": "Banking & money",
+"q": "What is the 'reverse repo rate'?",
+"a": "The rate at which RBI borrows money from banks",
+"n": ""
+},
+{
+"tp": "Banking & money",
+"q": "What is the 'bank rate'?",
+"a": "The rate at which RBI lends long-term to banks without collateral",
+"n": ""
+},
+{
+"tp": "Banking & money",
+"q": "Where is Bandhan Bank headquartered?",
+"a": "Kolkata",
+"n": ""
+},
+{
+"tp": "Planning, tax & trade",
+"q": "What was the main aim of the First Five-Year Plan?",
+"a": "Agriculture and irrigation (Harrod–Domar model)",
+"n": ""
+},
+{
+"tp": "Planning, tax & trade",
+"q": "Which Five-Year Plan stressed heavy industry?",
+"a": "Second (Mahalanobis model)",
+"n": ""
+},
+{
+"tp": "Planning, tax & trade",
+"q": "What were the 'Plan Holidays'?",
+"a": "1966–69, when annual plans replaced a Five-Year Plan",
+"n": ""
+},
+{
+"tp": "Planning, tax & trade",
+"q": "When was the Planning Commission set up?",
+"a": "15 March 1950",
+"n": ""
+},
+{
+"tp": "Planning, tax & trade",
+"q": "When was NITI Aayog set up?",
+"a": "1 January 2015",
+"n": ""
+},
+{
+"tp": "Planning, tax & trade",
+"q": "What does NITI stand for?",
+"a": "National Institution for Transforming India",
+"n": ""
+},
+{
+"tp": "Planning, tax & trade",
+"q": "What are the three GST rates for most goods after the 2025 reform?",
+"a": "5% and 18% (plus 40% on luxury and sin goods)",
+"n": "Some essentials are 0%."
+},
+{
+"tp": "Planning, tax & trade",
+"q": "What does 'IGST' apply to?",
+"a": "Supply of goods and services between states",
+"n": ""
+},
+{
+"tp": "Planning, tax & trade",
+"q": "What is 'customs duty'?",
+"a": "Tax on imports and exports",
+"n": ""
+},
+{
+"tp": "Planning, tax & trade",
+"q": "Who collects income tax in India?",
+"a": "The Central Board of Direct Taxes (CBDT), via the Income Tax Department",
+"n": ""
+},
+{
+"tp": "Planning, tax & trade",
+"q": "Which body handles GST and customs?",
+"a": "Central Board of Indirect Taxes and Customs (CBIC)",
+"n": ""
+},
+{
+"tp": "Planning, tax & trade",
+"q": "What is 'balance of payments'?",
+"a": "A record of all money transactions between a country and the rest of the world",
+"n": ""
+},
+{
+"tp": "Planning, tax & trade",
+"q": "What is 'trade deficit'?",
+"a": "When imports are more than exports",
+"n": ""
+},
+{
+"tp": "Planning, tax & trade",
+"q": "What is a 'Special Economic Zone' (SEZ)?",
+"a": "An area with special trade and tax rules to boost exports (SEZ Act 2005)",
+"n": ""
+},
+{
+"tp": "Planning, tax & trade",
+"q": "Which was Asia's first Export Processing Zone (1965)?",
+"a": "Kandla (Gujarat)",
+"n": ""
+},
+{
+"tp": "Planning, tax & trade",
+"q": "What does 'MSP' stand for?",
+"a": "Minimum Support Price",
+"n": ""
+},
+{
+"tp": "Planning, tax & trade",
+"q": "Which body recommends MSP?",
+"a": "Commission for Agricultural Costs and Prices (CACP)",
+"n": ""
+},
+{
+"tp": "Planning, tax & trade",
+"q": "Which body buys and stores food grains for the PDS?",
+"a": "Food Corporation of India (1965)",
+"n": ""
+},
+{
+"tp": "Planning, tax & trade",
+"q": "Under which law do most Indians get subsidised grain?",
+"a": "National Food Security Act, 2013",
+"n": ""
+},
+{
+"tp": "Planning, tax & trade",
+"q": "How much free grain per person per month is given under PMGKAY?",
+"a": "5 kg",
+"n": ""
+},
+{
+"tp": "Planning, tax & trade",
+"q": "What is the 'poverty line' measured by in India now?",
+"a": "Multidimensional poverty index (NITI Aayog) and consumption surveys",
+"n": ""
+},
+{
+"tp": "Planning, tax & trade",
+"q": "Which agency conducts the Periodic Labour Force Survey?",
+"a": "National Statistics Office (NSO)",
+"n": ""
+},
+{
+"tp": "Planning, tax & trade",
+"q": "When was the first Census of independent India?",
+"a": "1951",
+"n": ""
+},
+{
+"tp": "Planning, tax & trade",
+"q": "What is the 'demographic dividend'?",
+"a": "Economic benefit from a large working-age population",
+"n": ""
+},
+{
+"tp": "Planning, tax & trade",
+"q": "Which index measures industrial production in India?",
+"a": "Index of Industrial Production (IIP)",
+"n": ""
+},
+{
+"tp": "Planning, tax & trade",
+"q": "How many core industries are in the Index of Eight Core Industries?",
+"a": "Eight: coal, crude oil, natural gas, refinery products, fertilisers, steel, cement, electricity",
+"n": ""
+},
+{
+"tp": "Planning, tax & trade",
+"q": "What is a 'unicorn' startup?",
+"a": "A private startup valued at over US$1 billion",
+"n": ""
+},
+{
+"tp": "Planning, tax & trade",
+"q": "What is 'Startup India' (2016)?",
+"a": "A government scheme to support new businesses",
+"n": ""
+},
+{
+"tp": "Planning, tax & trade",
+"q": "What is 'Stand-Up India' (2016)?",
+"a": "Bank loans of ₹10 lakh–₹1 crore for SC/ST and women entrepreneurs",
+"n": ""
+},
+{
+"tp": "Planning, tax & trade",
+"q": "What is 'PM SVANidhi' for?",
+"a": "Small working-capital loans to street vendors",
 "n": ""
 }
 ]

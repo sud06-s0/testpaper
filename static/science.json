@@ -106,20 +106,8 @@
 },
 {
 "tp": "Physics",
-"q": "Which lens corrects long-sightedness (hypermetropia)?",
-"a": "Convex lens",
-"n": ""
-},
-{
-"tp": "Physics",
 "q": "Which mirror is used as a rear-view mirror in vehicles?",
 "a": "Convex mirror",
-"n": ""
-},
-{
-"tp": "Physics",
-"q": "Which mirror is used by dentists and in torches?",
-"a": "Concave mirror",
 "n": ""
 },
 {
@@ -168,18 +156,6 @@
 "tp": "Physics",
 "q": "Which instrument measures atmospheric pressure?",
 "a": "Barometer",
-"n": ""
-},
-{
-"tp": "Physics",
-"q": "Which instrument measures relative humidity?",
-"a": "Hygrometer",
-"n": ""
-},
-{
-"tp": "Physics",
-"q": "Which instrument measures the density of milk?",
-"a": "Lactometer",
 "n": ""
 },
 {
@@ -279,6 +255,210 @@
 "n": "Used as a moderator in reactors."
 },
 {
+"tp": "Physics",
+"q": "What is the SI unit of electric charge?",
+"a": "Coulomb",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "What is the SI unit of magnetic flux?",
+"a": "Weber",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "What is the SI unit of luminous intensity?",
+"a": "Candela",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "What is 1 horsepower in watts?",
+"a": "About 746 W",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "What is a light-year a unit of?",
+"a": "Distance",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "Why does a spoon look bent in a glass of water?",
+"a": "Refraction of light",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "What is the formula for Ohm's law?",
+"a": "V = IR",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "What kind of current do household supplies in India use, and at what frequency?",
+"a": "AC at 230 V, 50 Hz",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "Why are electric wires covered with plastic?",
+"a": "Plastic is an insulator",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "Which metal is used for filaments in old bulbs?",
+"a": "Tungsten",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "What does a fuse wire do?",
+"a": "Melts and breaks the circuit when current is too high",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "What is the main energy change in a solar cell?",
+"a": "Light energy to electrical energy",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "What is the main energy change in an electric motor?",
+"a": "Electrical energy to mechanical energy",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "What do we call the point where the whole weight of a body seems to act?",
+"a": "Centre of gravity",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "Why is it easier to open a door by pushing far from the hinges?",
+"a": "A larger lever arm gives more torque",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "Why does ice float on water?",
+"a": "Ice is less dense than water",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "At what temperature is water densest?",
+"a": "4°C",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "What is the boiling point of water at sea level?",
+"a": "100°C (212°F)",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "Why does a pressure cooker cook food faster?",
+"a": "Higher pressure raises the boiling point of water",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "Which mode of heat transfer works in a vacuum?",
+"a": "Radiation",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "What kind of lens is in the human eye?",
+"a": "Convex lens",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "What is the colour of light with the longest wavelength in the visible spectrum?",
+"a": "Red",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "Why do stars twinkle?",
+"a": "Atmospheric refraction",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "What is the unit of power of a lens?",
+"a": "Dioptre",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "Which rays are used to see bone fractures?",
+"a": "X-rays",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "Which rays cause sunburn?",
+"a": "Ultraviolet rays",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "Which electromagnetic waves are used in TV remote controls?",
+"a": "Infrared",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "What is an echo?",
+"a": "Reflected sound heard back after a gap",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "What does a 'black box' in aircraft record?",
+"a": "Flight data and cockpit voices",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "Which lens corrects long-sightedness (hypermetropia)?",
+"a": "Convex lens",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "Which mirror is used by dentists and in torches?",
+"a": "Concave mirror",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "Which instrument measures relative humidity?",
+"a": "Hygrometer",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "Which instrument measures the density of milk?",
+"a": "Lactometer",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "What is the escape velocity from Earth?",
+"a": "About 11.2 km/s",
+"n": ""
+},
+{
 "tp": "Chemistry",
 "q": "What is the chemical formula of water?",
 "a": "H₂O",
@@ -298,12 +478,6 @@
 },
 {
 "tp": "Chemistry",
-"q": "What is the chemical name of washing soda?",
-"a": "Sodium carbonate (Na₂CO₃·10H₂O)",
-"n": ""
-},
-{
-"tp": "Chemistry",
 "q": "What is the chemical name of bleaching powder?",
 "a": "Calcium oxychloride",
 "n": ""
@@ -312,12 +486,6 @@
 "tp": "Chemistry",
 "q": "What is plaster of Paris?",
 "a": "Calcium sulphate hemihydrate",
-"n": ""
-},
-{
-"tp": "Chemistry",
-"q": "What is the chemical name of quicklime?",
-"a": "Calcium oxide (CaO)",
 "n": ""
 },
 {
@@ -424,18 +592,6 @@
 },
 {
 "tp": "Chemistry",
-"q": "Which acid is found in lemons?",
-"a": "Citric acid",
-"n": ""
-},
-{
-"tp": "Chemistry",
-"q": "Which acid causes the sting of ants?",
-"a": "Formic acid",
-"n": ""
-},
-{
-"tp": "Chemistry",
 "q": "Which acid is in car batteries?",
 "a": "Sulphuric acid",
 "n": ""
@@ -444,12 +600,6 @@
 "tp": "Chemistry",
 "q": "Brass is an alloy of which metals?",
 "a": "Copper and zinc",
-"n": ""
-},
-{
-"tp": "Chemistry",
-"q": "Bronze is an alloy of which metals?",
-"a": "Copper and tin",
 "n": ""
 },
 {
@@ -516,6 +666,216 @@
 "tp": "Chemistry",
 "q": "Which Indian chemist founded Bengal Chemicals and wrote 'A History of Hindu Chemistry'?",
 "a": "Acharya Prafulla Chandra Ray",
+"n": ""
+},
+{
+"tp": "Chemistry",
+"q": "What is the chemical formula of carbon dioxide?",
+"a": "CO₂",
+"n": ""
+},
+{
+"tp": "Chemistry",
+"q": "What is the chemical formula of methane?",
+"a": "CH₄",
+"n": ""
+},
+{
+"tp": "Chemistry",
+"q": "What is the chemical formula of ammonia?",
+"a": "NH₃",
+"n": ""
+},
+{
+"tp": "Chemistry",
+"q": "What is the chemical name of rust?",
+"a": "Hydrated iron(III) oxide",
+"n": ""
+},
+{
+"tp": "Chemistry",
+"q": "What is the chemical name of blue vitriol?",
+"a": "Copper sulphate",
+"n": ""
+},
+{
+"tp": "Chemistry",
+"q": "What is the chemical name of gypsum?",
+"a": "Calcium sulphate dihydrate",
+"n": ""
+},
+{
+"tp": "Chemistry",
+"q": "What is 'heavy water' used for?",
+"a": "As a moderator in nuclear reactors",
+"n": ""
+},
+{
+"tp": "Chemistry",
+"q": "Which element has the chemical symbol 'Na'?",
+"a": "Sodium",
+"n": ""
+},
+{
+"tp": "Chemistry",
+"q": "Which element has the chemical symbol 'Fe'?",
+"a": "Iron",
+"n": ""
+},
+{
+"tp": "Chemistry",
+"q": "Which element has the chemical symbol 'Au'?",
+"a": "Gold",
+"n": ""
+},
+{
+"tp": "Chemistry",
+"q": "Which element has the chemical symbol 'Ag'?",
+"a": "Silver",
+"n": ""
+},
+{
+"tp": "Chemistry",
+"q": "Which element has the chemical symbol 'Pb'?",
+"a": "Lead",
+"n": ""
+},
+{
+"tp": "Chemistry",
+"q": "Which element has the chemical symbol 'K'?",
+"a": "Potassium",
+"n": ""
+},
+{
+"tp": "Chemistry",
+"q": "Which gas do plants release during photosynthesis?",
+"a": "Oxygen",
+"n": ""
+},
+{
+"tp": "Chemistry",
+"q": "Which gas is used to ripen fruits artificially?",
+"a": "Ethylene (ethene)",
+"n": "Calcium carbide is banned for this."
+},
+{
+"tp": "Chemistry",
+"q": "Which gas is filled in electric bulbs?",
+"a": "Argon (or nitrogen)",
+"n": ""
+},
+{
+"tp": "Chemistry",
+"q": "Which gas is used in balloons for lift?",
+"a": "Helium",
+"n": ""
+},
+{
+"tp": "Chemistry",
+"q": "Which chemical is used to purify drinking water in homes?",
+"a": "Chlorine (bleaching powder) or alum",
+"n": ""
+},
+{
+"tp": "Chemistry",
+"q": "What is 'galvanisation'?",
+"a": "Coating iron with zinc to stop rust",
+"n": ""
+},
+{
+"tp": "Chemistry",
+"q": "Which ore is the main source of aluminium?",
+"a": "Bauxite",
+"n": ""
+},
+{
+"tp": "Chemistry",
+"q": "Which ore is the main source of iron (most common in India)?",
+"a": "Haematite",
+"n": ""
+},
+{
+"tp": "Chemistry",
+"q": "What is an alloy of mercury called?",
+"a": "Amalgam",
+"n": ""
+},
+{
+"tp": "Chemistry",
+"q": "What type of reaction is burning (combustion)?",
+"a": "Oxidation (exothermic)",
+"n": ""
+},
+{
+"tp": "Chemistry",
+"q": "What is the most common greenhouse gas from human activity?",
+"a": "Carbon dioxide",
+"n": ""
+},
+{
+"tp": "Chemistry",
+"q": "Which compound is used as a refrigerant in old fridges and harms the ozone layer?",
+"a": "CFCs (Freon)",
+"n": ""
+},
+{
+"tp": "Chemistry",
+"q": "What is the chemical name of washing soda?",
+"a": "Sodium carbonate (Na₂CO₃·10H₂O)",
+"n": ""
+},
+{
+"tp": "Chemistry",
+"q": "What is the chemical name of quicklime?",
+"a": "Calcium oxide (CaO)",
+"n": ""
+},
+{
+"tp": "Chemistry",
+"q": "Which acid is found in lemons?",
+"a": "Citric acid",
+"n": ""
+},
+{
+"tp": "Chemistry",
+"q": "Which acid causes the sting of ants?",
+"a": "Formic acid",
+"n": ""
+},
+{
+"tp": "Chemistry",
+"q": "Bronze is an alloy of which metals?",
+"a": "Copper and tin",
+"n": ""
+},
+{
+"tp": "Chemistry",
+"q": "What is the chemical formula of sulphuric acid?",
+"a": "H₂SO₄",
+"n": ""
+},
+{
+"tp": "Chemistry",
+"q": "What is the chemical name of caustic soda?",
+"a": "Sodium hydroxide (NaOH)",
+"n": ""
+},
+{
+"tp": "Chemistry",
+"q": "What is the chemical name of chalk / marble / limestone?",
+"a": "Calcium carbonate (CaCO₃)",
+"n": ""
+},
+{
+"tp": "Chemistry",
+"q": "What is the chemical name of green vitriol?",
+"a": "Ferrous sulphate",
+"n": ""
+},
+{
+"tp": "Chemistry",
+"q": "Which acid is in curd (and sour milk)?",
+"a": "Lactic acid",
 "n": ""
 },
 {
@@ -831,6 +1191,246 @@
 "n": ""
 },
 {
+"tp": "Biology & health",
+"q": "What is the normal blood pressure of an adult?",
+"a": "About 120/80 mm Hg",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "About how many litres of blood does an adult have?",
+"a": "About 5 to 6 litres",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "How long do red blood cells live?",
+"a": "About 120 days",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "Where are red blood cells made?",
+"a": "Bone marrow",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "Which organ cleans the blood and makes urine?",
+"a": "Kidney",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "Which organ makes bile?",
+"a": "Liver",
+"n": "Bile is stored in the gall bladder."
+},
+{
+"tp": "Biology & health",
+"q": "Where does most digestion of food happen?",
+"a": "Small intestine",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "Which enzyme in saliva digests starch?",
+"a": "Salivary amylase (ptyalin)",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "Which is the hardest substance in the human body?",
+"a": "Tooth enamel",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "How many teeth does an adult human have?",
+"a": "32",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "How many pairs of chromosomes do humans have?",
+"a": "23",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "Which chromosome decides male sex?",
+"a": "Y chromosome",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "Which disease is a lack of red blood cells or haemoglobin?",
+"a": "Anaemia",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "Which disease is caused by a lack of protein in children?",
+"a": "Kwashiorkor",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "Which disease affects the liver and is caused by a virus spread through blood (one type)?",
+"a": "Hepatitis B",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "Which disease is spread by the bite of an infected dog?",
+"a": "Rabies",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "Which bacterium causes leprosy?",
+"a": "Mycobacterium leprae",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "Which disease does the DPT vaccine prevent?",
+"a": "Diphtheria, pertussis (whooping cough) and tetanus",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "When was India declared polio-free by WHO?",
+"a": "2014",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "Which mineral is needed for strong bones?",
+"a": "Calcium",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "Which part of the eye controls how much light enters?",
+"a": "Iris (the pupil size)",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "Which part of the eye forms the image?",
+"a": "Retina",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "Which glands produce adrenaline?",
+"a": "Adrenal glands",
+"n": "Called the 'fight or flight' hormone."
+},
+{
+"tp": "Biology & health",
+"q": "Which hormone controls blood sugar?",
+"a": "Insulin",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "Which gland makes thyroxine?",
+"a": "Thyroid gland",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "What do we call animals that eat only plants?",
+"a": "Herbivores",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "Which is the only mammal that can truly fly?",
+"a": "Bat",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "Which bird is the largest?",
+"a": "Ostrich",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "Which plant part makes seeds?",
+"a": "Flower (ovary)",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "What is the study of fungi called?",
+"a": "Mycology",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "What is the study of birds called?",
+"a": "Ornithology",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "What is the study of insects called?",
+"a": "Entomology",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "What is the study of the heart called?",
+"a": "Cardiology",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "What does an ECG record?",
+"a": "The heart's electrical activity",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "What does an MRI use to make images?",
+"a": "Strong magnets and radio waves",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "Which organisation leads health research in India?",
+"a": "ICMR (Indian Council of Medical Research)",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "Which is the national programme for children's vaccination?",
+"a": "Universal Immunisation Programme (Mission Indradhanush)",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "What does 'BMI' measure?",
+"a": "Body weight compared with height",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "Which vitamin does the body make with sunlight?",
+"a": "Vitamin D",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "Which vitamin is found in citrus fruits?",
+"a": "Vitamin C",
+"n": ""
+},
+{
 "tp": "Computers & technology",
 "q": "Who is called the father of the computer?",
 "a": "Charles Babbage",
@@ -948,6 +1548,126 @@
 "tp": "Computers & technology",
 "q": "Which keyboard shortcut copies text in most programs?",
 "a": "Ctrl + C",
+"n": ""
+},
+{
+"tp": "Environment & ecology",
+"q": "What is the 'greenhouse effect'?",
+"a": "Trapping of heat by gases like CO₂ in the atmosphere",
+"n": ""
+},
+{
+"tp": "Environment & ecology",
+"q": "Which international treaty (1987) protects the ozone layer?",
+"a": "Montreal Protocol",
+"n": ""
+},
+{
+"tp": "Environment & ecology",
+"q": "Which treaty (2015) aims to keep warming well below 2°C?",
+"a": "Paris Agreement",
+"n": ""
+},
+{
+"tp": "Environment & ecology",
+"q": "Which treaty first set emission targets for rich countries (1997)?",
+"a": "Kyoto Protocol",
+"n": ""
+},
+{
+"tp": "Environment & ecology",
+"q": "When did India launch its National Action Plan on Climate Change?",
+"a": "2008 (eight national missions)",
+"n": ""
+},
+{
+"tp": "Environment & ecology",
+"q": "What is 'biodiversity hotspot'?",
+"a": "A region rich in endemic species that is under threat",
+"n": ""
+},
+{
+"tp": "Environment & ecology",
+"q": "How many biodiversity hotspots are in India?",
+"a": "Four: Himalaya, Indo-Burma, Western Ghats–Sri Lanka, Sundaland",
+"n": ""
+},
+{
+"tp": "Environment & ecology",
+"q": "Which Act protects wild animals in India?",
+"a": "Wildlife (Protection) Act, 1972",
+"n": ""
+},
+{
+"tp": "Environment & ecology",
+"q": "Which Act of 1986 is India's umbrella environment law?",
+"a": "Environment (Protection) Act, 1986",
+"n": ""
+},
+{
+"tp": "Environment & ecology",
+"q": "When was Project Tiger launched?",
+"a": "1973",
+"n": ""
+},
+{
+"tp": "Environment & ecology",
+"q": "When was Project Elephant launched?",
+"a": "1992",
+"n": ""
+},
+{
+"tp": "Environment & ecology",
+"q": "Which body keeps the 'Red List' of threatened species?",
+"a": "IUCN",
+"n": ""
+},
+{
+"tp": "Environment & ecology",
+"q": "What is a Ramsar site?",
+"a": "A wetland of international importance under the Ramsar Convention (1971)",
+"n": ""
+},
+{
+"tp": "Environment & ecology",
+"q": "What is the National Green Tribunal?",
+"a": "A court for environment cases (set up 2010)",
+"n": ""
+},
+{
+"tp": "Environment & ecology",
+"q": "What is 'eutrophication'?",
+"a": "Excess nutrients in water causing algae growth and oxygen loss",
+"n": ""
+},
+{
+"tp": "Environment & ecology",
+"q": "What is the main cause of the 'Minamata disease'?",
+"a": "Mercury poisoning",
+"n": ""
+},
+{
+"tp": "Environment & ecology",
+"q": "Which gas mostly causes the smell in rotten eggs and sewers?",
+"a": "Hydrogen sulphide",
+"n": ""
+},
+{
+"tp": "Environment & ecology",
+"q": "What is 'PM2.5'?",
+"a": "Fine particles smaller than 2.5 micrometres in air",
+"n": ""
+},
+{
+"tp": "Environment & ecology",
+"q": "What is the 'food chain' order starting point?",
+"a": "Producers (green plants)",
+"n": ""
+},
+{
+"tp": "Environment & ecology",
+"q": "What is the main cause of 'Itai-itai' disease?",
+"a": "Cadmium poisoning",
 "n": ""
 }
 ]
