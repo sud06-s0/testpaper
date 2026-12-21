@@ -1,0 +1,42 @@
+{
+"id": "reports",
+"title": "Reports, indices and rankings",
+"items": [
+{
+"m": "03",
+"q": "Which country topped the World Happiness Report 2026?",
+"a": "Finland",
+"n": "For the ninth year in a row."
+},
+{
+"m": "03",
+"q": "What was India's rank in the World Happiness Report 2026?",
+"a": "116th (out of 147)",
+"n": "Up from 118th in 2025."
+},
+{
+"m": "06",
+"q": "What was India's rank in the Global Peace Index 2026?",
+"a": "127th out of 163",
+"n": "Down from 115th in 2025; Iceland was the most peaceful country for the 18th year."
+},
+{
+"m": "06",
+"q": "Who publishes the Global Peace Index?",
+"a": "The Institute for Economics and Peace (IEP)",
+"n": ""
+},
+{
+"m": "10",
+"q": "What was India's rank in the Global Hunger Index 2026?",
+"a": "100th out of 122 (score 24.1, 'serious')",
+"n": "India has been in the 'serious' category since 2012."
+},
+{
+"m": "12",
+"q": "What was India's Human Development Index value in the Human Development Report 2026?",
+"a": "0.700",
+"n": "It put India in the 'High' human development group for the first time."
+}
+]
+}

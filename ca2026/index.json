@@ -1,0 +1,72 @@
+{
+ "title": "Current affairs 2026",
+ "asof": "2026-12-21",
+ "subjects": [
+  {
+   "id": "westbengal",
+   "title": "West Bengal",
+   "count": 36,
+   "short": "West Bengal"
+  },
+  {
+   "id": "national",
+   "title": "National affairs and appointments",
+   "count": 65,
+   "short": "National"
+  },
+  {
+   "id": "economy",
+   "title": "Economy, budget and banking",
+   "count": 21,
+   "short": "Economy"
+  },
+  {
+   "id": "schemes",
+   "title": "Government schemes and policies",
+   "count": 8,
+   "short": "Schemes"
+  },
+  {
+   "id": "international",
+   "title": "International affairs and summits",
+   "count": 33,
+   "short": "International"
+  },
+  {
+   "id": "sports",
+   "title": "Sports",
+   "count": 95,
+   "short": "Sports"
+  },
+  {
+   "id": "awards",
+   "title": "Awards and honours",
+   "count": 32,
+   "short": "Awards"
+  },
+  {
+   "id": "science",
+   "title": "Science, space and defence",
+   "count": 23,
+   "short": "Science & defence"
+  },
+  {
+   "id": "environment",
+   "title": "Environment and ecology",
+   "count": 12,
+   "short": "Environment"
+  },
+  {
+   "id": "reports",
+   "title": "Reports, indices and rankings",
+   "count": 6,
+   "short": "Reports & indices"
+  },
+  {
+   "id": "obituaries",
+   "title": "Obituaries",
+   "count": 10,
+   "short": "Obituaries"
+  }
+ ]
+}

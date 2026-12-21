@@ -1,0 +1,134 @@
+<!-- ca-2026.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Current affairs 2026 · WBPSC Clerkship</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f7f6f2,#111216);--ink:light-dark(#121318,#f0f0f4);--mute:light-dark(#4f525c,#b4b7c3);--line:light-dark(#dcdad1,#2c2e36);--card:light-dark(#ffffff,#18191f);--band:#15171e;--acc:light-dark(#0b6b5c,#5fd3b5);--accbg:light-dark(#e3f4ef,#13302a);--ans:light-dark(#8a1d4b,#ff8fb4)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "IBM Plex Sans",system-ui,sans-serif}
+button,select,input{font:inherit;color:inherit}
+button{cursor:pointer;border-radius:10px;min-height:44px;background:var(--card);border:1.5px solid var(--line);padding:0 14px}
+button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+h1,h2{font-family:"IBM Plex Serif",Georgia,serif;line-height:1.12;margin:0;text-wrap:balance}
+.top{position:sticky;top:0;z-index:5;background:var(--band);color:#f3f3f6;padding:10px max(4vw,14px);display:flex;align-items:center;gap:10px}
+.top b{font-size:16px}.top .sp{flex:1}
+.top a{color:#f3f3f6;border:1.5px solid #454857;border-radius:10px;padding:9px 12px;text-decoration:none;font-weight:600;white-space:nowrap;font-size:15px}
+.wrap{max-width:960px;margin:0 auto;padding:clamp(18px,3vw,36px) max(4vw,14px) 60px}
+.intro h1{font-size:clamp(28px,4.4vw,42px);margin-bottom:8px}
+.intro p{color:var(--mute);margin:0 0 18px;max-width:64ch}
+.subs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+@media (max-width:640px){.subs{flex-wrap:nowrap;overflow-x:auto;margin:0 calc(-1 * max(4vw,14px)) 14px;padding:0 max(4vw,14px) 4px;scrollbar-width:none}.sub{flex:none}}
+.sub{font-weight:600;font-size:15px}
+.sub small{font-weight:500;color:var(--mute);margin-left:4px}
+.sub.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.sub.on small{color:inherit;opacity:.8}
+.tools{display:grid;grid-template-columns:1fr auto auto;gap:8px;margin-bottom:10px}
+.tools input,.tools select{min-height:44px;border-radius:10px;border:1.5px solid var(--line);background:var(--card);padding:0 12px}
+@media (max-width:640px){.tools{grid-template-columns:1fr 1fr}.tools input{grid-column:1/-1}}
+.modes{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:16px}
+.modes .on{border-color:var(--acc);background:var(--accbg);color:var(--acc);font-weight:600}
+.meta{color:var(--mute);font-size:15px;margin-left:auto}
+.list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.card{background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:14px 16px}
+.card.known{opacity:.6}
+.tag{display:flex;gap:8px;align-items:center;font-size:12.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--acc);margin-bottom:4px}
+.tag .m{color:var(--mute);font-weight:600}
+.q{margin:0 0 8px;font-weight:600;font-size:17.5px}
+.a{margin:0;font-weight:700;color:var(--ans)}
+.n{margin:4px 0 0;color:var(--mute);font-size:15.5px}
+.row{display:flex;gap:8px;align-items:center;margin-top:10px;flex-wrap:wrap}
+.reveal{border-style:dashed;font-weight:600}
+.know{display:inline-flex;align-items:center;gap:8px;font-size:15px;color:var(--mute);cursor:pointer;min-height:44px}
+.know input{width:20px;height:20px;accent-color:var(--acc)}
+.hidden-ans .a,.hidden-ans .n{display:none}
+.empty{color:var(--mute);padding:30px 0}
+.more{display:block;margin:16px auto 0}
+.src{color:var(--mute);font-size:14px;margin-top:28px}
+@media (max-width:560px){.top a.lg{display:none}}
+</style>
+</head>
+<body>
+<header class="top">
+  <b>Current affairs 2026</b><div class="sp"></div>
+  <a class="lg" href="gk.html">Monthly GK</a>
+  <a href="index.html">Mock tests</a>
+</header>
+<main class="wrap">
+  <section class="intro">
+    <h1>2026 current affairs, by subject</h1>
+    <p id="lead">January to December 2026, as questions with answers. Read through a subject, or switch to “Test me” to hide answers. Tick what you know, then hide those to revise the rest.</p>
+  </section>
+  <div class="subs" id="subs" role="group" aria-label="Subjects"></div>
+  <div class="tools">
+    <input id="q" type="search" placeholder="Search, e.g. Nobel, Kolkata, ISRO" aria-label="Search questions">
+    <select id="month" aria-label="Month"></select>
+    <select id="sort" aria-label="Order"><option value="m">By month</option><option value="r">Shuffled</option></select>
+  </div>
+  <div class="modes">
+    <button id="mRead" class="on">Read</button>
+    <button id="mTest">Test me</button>
+    <button id="hideKnown" aria-pressed="false">Hide ones I know</button>
+    <span class="meta" id="meta"></span>
+  </div>
+  <ol class="list" id="list"></ol>
+  <button class="more hide" id="more">Show more</button>
+  <p class="src">Facts checked against news and official sources as of 21 December 2026. If an answer looks out of date, check it before the exam.</p>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const MN=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+const store={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+let SUBJ=[],ALL=[],sub=store.get("ca26-sub","all"),mode=store.get("ca26-mode","read"),hideKnown=store.get("ca26-hk",false),known=new Set(store.get("ca26-known",[])),shown=60,seed=Math.random();
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const key=it=>it.s+"|"+it.q;
+async function init(){
+  const idx=await (await fetch("ca2026/index.json")).json();
+  SUBJ=idx.subjects;
+  const files=await Promise.all(SUBJ.map(s=>fetch(`ca2026/${s.id}.json`).then(r=>r.json())));
+  files.forEach((d,i)=>d.items.forEach(it=>ALL.push({...it,s:SUBJ[i].id,t:SUBJ[i].title})));
+  $("month").innerHTML=`<option value="">All months</option>`+MN.map((n,i)=>`<option value="${String(i+1).padStart(2,"0")}">${n} 2026</option>`).join("");
+  $("lead").textContent=`${ALL.length} questions with answers, January to December 2026. Read through a subject, or switch to “Test me” to hide answers. Tick what you know, then hide those to revise the rest.`;
+  subsUI();modeUI();render();
+}
+function subsUI(){
+  const c={};ALL.forEach(i=>c[i.s]=(c[i.s]||0)+1);
+  $("subs").innerHTML=[{id:"all",short:"All"},...SUBJ].map(s=>`<button class="sub${s.id===sub?" on":""}" data-s="${s.id}" aria-pressed="${s.id===sub}">${esc(s.short)}<small>${s.id==="all"?ALL.length:c[s.id]||0}</small></button>`).join("");
+  $("subs").querySelectorAll(".sub").forEach(b=>b.onclick=()=>{sub=b.dataset.s;store.set("ca26-sub",sub);shown=60;subsUI();render()});
+}
+function modeUI(){
+  $("mRead").classList.toggle("on",mode==="read");$("mTest").classList.toggle("on",mode==="test");
+  $("hideKnown").classList.toggle("on",hideKnown);$("hideKnown").setAttribute("aria-pressed",hideKnown);
+}
+function rnd(s){return()=>{s=Math.sin(s*9301+49297)*233280;return s-Math.floor(s)}}
+function filtered(){
+  const q=$("q").value.trim().toLowerCase(),m=$("month").value;
+  let r=ALL.filter(i=>(sub==="all"||i.s===sub)&&(!m||i.m===m)&&(!hideKnown||!known.has(key(i)))&&(!q||(i.q+" "+i.a+" "+i.n).toLowerCase().includes(q)));
+  if($("sort").value==="r"){const g=rnd(seed);r=r.map(x=>[g(),x]).sort((a,b)=>a[0]-b[0]).map(x=>x[1])}
+  else r.sort((a,b)=>a.m.localeCompare(b.m));
+  return r;
+}
+function render(){
+  const r=filtered(),k=ALL.filter(i=>known.has(key(i))).length;
+  $("meta").textContent=`${r.length} shown · ${k} of ${ALL.length} known`;
+  $("list").innerHTML=r.length?r.slice(0,shown).map(it=>{const id=esc(key(it));const kn=known.has(key(it));return `<li class="card${kn?" known":""}${mode==="test"?" hidden-ans":""}">
+    <div class="tag">${esc(sub==="all"?it.t:"")}<span class="m">${MN[+it.m-1]} 2026</span></div>
+    <p class="q">${esc(it.q)}</p><p class="a">${esc(it.a)}</p>${it.n?`<p class="n">${esc(it.n)}</p>`:""}
+    <div class="row">${mode==="test"?`<button class="reveal">Show answer</button>`:""}<label class="know"><input type="checkbox" data-k="${id}"${kn?" checked":""}> I know this</label></div></li>`}).join(""):`<li class="empty">Nothing matches. Clear the search or pick another month.</li>`;
+  $("list").querySelectorAll(".reveal").forEach(b=>b.onclick=()=>{b.closest(".card").classList.remove("hidden-ans");b.remove()});
+  $("list").querySelectorAll(".know input").forEach(c=>c.onchange=()=>{c.checked?known.add(c.dataset.k):known.delete(c.dataset.k);store.set("ca26-known",[...known]);c.closest(".card").classList.toggle("known",c.checked);$("meta").textContent=`${r.length} shown · ${ALL.filter(i=>known.has(key(i))).length} of ${ALL.length} known`});
+  $("more").classList.toggle("hide",r.length<=shown);$("more").style.display=r.length>shown?"":"none";
+}
+$("more").onclick=()=>{shown+=60;render()};
+$("q").oninput=()=>{shown=60;render()};$("month").onchange=()=>{shown=60;render()};$("sort").onchange=()=>{seed=Math.random();render()};
+$("mRead").onclick=()=>{mode="read";store.set("ca26-mode",mode);modeUI();render()};
+$("mTest").onclick=()=>{mode="test";store.set("ca26-mode",mode);modeUI();render()};
+$("hideKnown").onclick=()=>{hideKnown=!hideKnown;store.set("ca26-hk",hideKnown);modeUI();shown=60;render()};
+init().catch(()=>{$("list").innerHTML=`<li class="empty">Couldn't load the questions. Refresh the page.</li>`});
+</script>
+</body>
+</html>
