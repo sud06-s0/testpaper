@@ -1,0 +1,47 @@
+{
+ "title": "Static GK",
+ "subjects": [
+  {
+   "id": "westbengal",
+   "title": "West Bengal",
+   "short": "West Bengal",
+   "count": 158
+  },
+  {
+   "id": "history",
+   "title": "History",
+   "short": "History",
+   "count": 225
+  },
+  {
+   "id": "geography",
+   "title": "Geography",
+   "short": "Geography",
+   "count": 148
+  },
+  {
+   "id": "polity",
+   "title": "Polity",
+   "short": "Polity",
+   "count": 129
+  },
+  {
+   "id": "economy",
+   "title": "Economy",
+   "short": "Economy",
+   "count": 80
+  },
+  {
+   "id": "science",
+   "title": "Science",
+   "short": "Science",
+   "count": 158
+  },
+  {
+   "id": "misc",
+   "title": "Miscellaneous",
+   "short": "General",
+   "count": 189
+  }
+ ]
+}

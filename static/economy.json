@@ -1,0 +1,486 @@
+{
+"id": "economy",
+"title": "Economy",
+"items": [
+{
+"tp": "Indian economy",
+"q": "When was the Reserve Bank of India set up?",
+"a": "1 April 1935 (nationalised in 1949)",
+"n": "It was first headquartered in Calcutta; now in Mumbai."
+},
+{
+"tp": "Indian economy",
+"q": "Who was the first Indian Governor of the RBI?",
+"a": "C. D. Deshmukh",
+"n": ""
+},
+{
+"tp": "Indian economy",
+"q": "Whose signature appears on Indian currency notes (except ₹1)?",
+"a": "The RBI Governor",
+"n": ""
+},
+{
+"tp": "Indian economy",
+"q": "Whose signature appears on the ₹1 note?",
+"a": "The Finance Secretary",
+"n": ""
+},
+{
+"tp": "Indian economy",
+"q": "What is the repo rate?",
+"a": "The rate at which RBI lends short-term money to banks",
+"n": ""
+},
+{
+"tp": "Indian economy",
+"q": "What is CRR?",
+"a": "The share of deposits banks must keep with the RBI as cash",
+"n": ""
+},
+{
+"tp": "Indian economy",
+"q": "What is SLR?",
+"a": "The share of deposits banks must keep in liquid assets like gold and government securities",
+"n": ""
+},
+{
+"tp": "Indian economy",
+"q": "When were 14 major banks nationalised?",
+"a": "19 July 1969",
+"n": ""
+},
+{
+"tp": "Indian economy",
+"q": "Which is India's largest public sector bank?",
+"a": "State Bank of India (formerly Imperial Bank, 1955)",
+"n": ""
+},
+{
+"tp": "Indian economy",
+"q": "Which was the first bank with only Indian ownership?",
+"a": "Punjab National Bank (1895)",
+"n": ""
+},
+{
+"tp": "Indian economy",
+"q": "Which bank is the apex bank for agriculture and rural development?",
+"a": "NABARD (1982)",
+"n": ""
+},
+{
+"tp": "Indian economy",
+"q": "Which bank is the apex bank for small industries?",
+"a": "SIDBI (1990)",
+"n": ""
+},
+{
+"tp": "Indian economy",
+"q": "When was India's New Economic Policy (LPG reforms) introduced?",
+"a": "1991, by Finance Minister Manmohan Singh",
+"n": ""
+},
+{
+"tp": "Indian economy",
+"q": "Who designed the model for India's Second Five-Year Plan?",
+"a": "P. C. Mahalanobis",
+"n": ""
+},
+{
+"tp": "Indian economy",
+"q": "When did the First Five-Year Plan start?",
+"a": "1951",
+"n": ""
+},
+{
+"tp": "Indian economy",
+"q": "Which Five-Year Plan was the last?",
+"a": "12th (2012–17)",
+"n": ""
+},
+{
+"tp": "Indian economy",
+"q": "When did GST come into force?",
+"a": "1 July 2017",
+"n": ""
+},
+{
+"tp": "Indian economy",
+"q": "Who chairs the GST Council?",
+"a": "The Union Finance Minister",
+"n": ""
+},
+{
+"tp": "Indian economy",
+"q": "What is GDP?",
+"a": "The total value of final goods and services produced within a country in a year",
+"n": ""
+},
+{
+"tp": "Indian economy",
+"q": "What does 'fiscal deficit' measure?",
+"a": "Total expenditure minus total receipts excluding borrowings",
+"n": ""
+},
+{
+"tp": "Indian economy",
+"q": "What is inflation?",
+"a": "A general rise in prices over time",
+"n": ""
+},
+{
+"tp": "Indian economy",
+"q": "Which index is used for India's inflation targeting?",
+"a": "Consumer Price Index (CPI)",
+"n": "Target 4% ± 2%."
+},
+{
+"tp": "Indian economy",
+"q": "Which body is India's stock market regulator?",
+"a": "SEBI (statutory since 1992)",
+"n": ""
+},
+{
+"tp": "Indian economy",
+"q": "Which is India's oldest stock exchange?",
+"a": "Bombay Stock Exchange (1875)",
+"n": ""
+},
+{
+"tp": "Indian economy",
+"q": "What is the Sensex based on?",
+"a": "30 stocks on the BSE",
+"n": "Nifty 50 is on the NSE."
+},
+{
+"tp": "Indian economy",
+"q": "Which body regulates insurance in India?",
+"a": "IRDAI",
+"n": ""
+},
+{
+"tp": "Indian economy",
+"q": "Who regulates pension funds?",
+"a": "PFRDA",
+"n": ""
+},
+{
+"tp": "Indian economy",
+"q": "Which organisation runs UPI?",
+"a": "National Payments Corporation of India (NPCI)",
+"n": ""
+},
+{
+"tp": "Indian economy",
+"q": "Which scheme gives ₹6,000 a year to farmers?",
+"a": "PM-KISAN (launched 2019)",
+"n": ""
+},
+{
+"tp": "Indian economy",
+"q": "Which scheme gives free LPG connections to poor women?",
+"a": "Pradhan Mantri Ujjwala Yojana (2016)",
+"n": ""
+},
+{
+"tp": "Indian economy",
+"q": "Which scheme opened zero-balance bank accounts in 2014?",
+"a": "Pradhan Mantri Jan Dhan Yojana",
+"n": ""
+},
+{
+"tp": "Indian economy",
+"q": "Which law guarantees 100 days of rural work (until 2026)?",
+"a": "MGNREGA, 2005",
+"n": "Replaced by VB-G RAM G from 1 July 2026."
+},
+{
+"tp": "Indian economy",
+"q": "Which scheme gives health cover of ₹5 lakh per family?",
+"a": "Ayushman Bharat PM-JAY (2018)",
+"n": ""
+},
+{
+"tp": "Indian economy",
+"q": "Who is called the father of the Green Revolution in India?",
+"a": "M. S. Swaminathan",
+"n": ""
+},
+{
+"tp": "Indian economy",
+"q": "Who is the father of the White Revolution (Operation Flood)?",
+"a": "Verghese Kurien",
+"n": ""
+},
+{
+"tp": "Indian economy",
+"q": "What is the 'Yellow Revolution' about?",
+"a": "Oilseeds",
+"n": ""
+},
+{
+"tp": "Indian economy",
+"q": "What is the 'Blue Revolution' about?",
+"a": "Fish (aquaculture)",
+"n": ""
+},
+{
+"tp": "Indian economy",
+"q": "What is the 'Golden Revolution' about?",
+"a": "Horticulture (fruits, honey)",
+"n": ""
+},
+{
+"tp": "Indian economy",
+"q": "Which sector contributes most to India's GDP?",
+"a": "The services (tertiary) sector",
+"n": ""
+},
+{
+"tp": "Indian economy",
+"q": "Which body releases India's GDP data?",
+"a": "National Statistics Office (NSO), MoSPI",
+"n": ""
+},
+{
+"tp": "Indian economy",
+"q": "Where is the Security Printing Press for currency notes in West Bengal?",
+"a": "Salboni (Bharatiya Reserve Bank Note Mudran)",
+"n": ""
+},
+{
+"tp": "Indian economy",
+"q": "Where are coins minted in India?",
+"a": "Mumbai, Kolkata (Alipore), Hyderabad and Noida",
+"n": ""
+},
+{
+"tp": "Indian economy",
+"q": "What does 'Kharif' crop mean?",
+"a": "Crops sown with the monsoon (June–July), like rice and jute",
+"n": ""
+},
+{
+"tp": "Indian economy",
+"q": "What does 'Rabi' crop mean?",
+"a": "Crops sown in winter (October–November), like wheat and mustard",
+"n": ""
+},
+{
+"tp": "Indian economy",
+"q": "Who announces Minimum Support Prices on CACP's advice?",
+"a": "The Union Government (CCEA)",
+"n": ""
+},
+{
+"tp": "Indian economy",
+"q": "Which is the largest crop by area in India?",
+"a": "Rice",
+"n": ""
+},
+{
+"tp": "Indian economy",
+"q": "What is 'disinvestment'?",
+"a": "Selling the government's stake in public sector companies",
+"n": ""
+},
+{
+"tp": "Indian economy",
+"q": "Which international body is headquartered in Washington and lends for development?",
+"a": "World Bank (IBRD)",
+"n": "The IMF is also in Washington."
+},
+{
+"tp": "Indian economy",
+"q": "Where is the WTO headquartered?",
+"a": "Geneva",
+"n": ""
+},
+{
+"tp": "Indian economy",
+"q": "Where is the Asian Development Bank headquartered?",
+"a": "Manila",
+"n": ""
+},
+{
+"tp": "Indian economy",
+"q": "Where is the New Development Bank (BRICS Bank) headquartered?",
+"a": "Shanghai",
+"n": ""
+},
+{
+"tp": "Indian economy",
+"q": "Where is the Asian Infrastructure Investment Bank (AIIB) headquartered?",
+"a": "Beijing",
+"n": ""
+},
+{
+"tp": "Indian economy",
+"q": "Which status is given to the biggest profit-making central public sector companies?",
+"a": "Maharatna",
+"n": ""
+},
+{
+"tp": "Indian economy",
+"q": "What does 'MSME' stand for?",
+"a": "Micro, Small and Medium Enterprises",
+"n": ""
+},
+{
+"tp": "Indian economy",
+"q": "Which tax is collected by states on liquor and petrol (outside GST)?",
+"a": "State excise / VAT",
+"n": ""
+},
+{
+"tp": "Basics & terms",
+"q": "What is the difference between GDP and GNP?",
+"a": "GNP adds net income earned from abroad to GDP",
+"n": ""
+},
+{
+"tp": "Basics & terms",
+"q": "What is 'per capita income'?",
+"a": "National income divided by population",
+"n": ""
+},
+{
+"tp": "Basics & terms",
+"q": "What is 'stagflation'?",
+"a": "High inflation together with slow growth and high unemployment",
+"n": ""
+},
+{
+"tp": "Basics & terms",
+"q": "What is 'deflation'?",
+"a": "A general fall in prices",
+"n": ""
+},
+{
+"tp": "Basics & terms",
+"q": "Which tax is a direct tax: income tax or GST?",
+"a": "Income tax",
+"n": "GST is an indirect tax."
+},
+{
+"tp": "Basics & terms",
+"q": "Who presents the Union Budget?",
+"a": "The Union Finance Minister",
+"n": ""
+},
+{
+"tp": "Basics & terms",
+"q": "Who presented independent India's first budget?",
+"a": "R. K. Shanmukham Chetty (1947)",
+"n": ""
+},
+{
+"tp": "Basics & terms",
+"q": "Since which year has the Railway Budget been merged with the Union Budget?",
+"a": "2017",
+"n": ""
+},
+{
+"tp": "Basics & terms",
+"q": "Which body recommends how taxes are shared between the Centre and states?",
+"a": "Finance Commission",
+"n": ""
+},
+{
+"tp": "Basics & terms",
+"q": "Who chairs the 16th Finance Commission?",
+"a": "Arvind Panagariya",
+"n": ""
+},
+{
+"tp": "Basics & terms",
+"q": "What does 'NPA' mean in banking?",
+"a": "Non-Performing Asset — a loan not repaid for 90 days or more",
+"n": ""
+},
+{
+"tp": "Basics & terms",
+"q": "What does a 'bear market' mean?",
+"a": "A market with falling share prices",
+"n": ""
+},
+{
+"tp": "Basics & terms",
+"q": "What does 'FDI' stand for?",
+"a": "Foreign Direct Investment",
+"n": ""
+},
+{
+"tp": "Basics & terms",
+"q": "What is the 'Make in India' initiative (2014) about?",
+"a": "Promoting manufacturing in India",
+"n": ""
+},
+{
+"tp": "Basics & terms",
+"q": "What does 'Mudra' loans support?",
+"a": "Small and micro businesses (Shishu, Kishore, Tarun)",
+"n": ""
+},
+{
+"tp": "Basics & terms",
+"q": "Which scheme gives a pension to unorganised workers?",
+"a": "Atal Pension Yojana (2015)",
+"n": ""
+},
+{
+"tp": "Basics & terms",
+"q": "Which scheme is a small-savings scheme for girl children?",
+"a": "Sukanya Samriddhi Yojana (2015)",
+"n": ""
+},
+{
+"tp": "Basics & terms",
+"q": "What is the full form of NABARD?",
+"a": "National Bank for Agriculture and Rural Development",
+"n": ""
+},
+{
+"tp": "Basics & terms",
+"q": "What is the full form of SEBI?",
+"a": "Securities and Exchange Board of India",
+"n": ""
+},
+{
+"tp": "Basics & terms",
+"q": "What is the 'Human Development Index' based on?",
+"a": "Life expectancy, education and per capita income",
+"n": ""
+},
+{
+"tp": "Basics & terms",
+"q": "What is 'Gini coefficient' used to measure?",
+"a": "Income inequality",
+"n": ""
+},
+{
+"tp": "Basics & terms",
+"q": "Which Indian city has the RBI's head office?",
+"a": "Mumbai",
+"n": ""
+},
+{
+"tp": "Basics & terms",
+"q": "Which is India's largest export destination?",
+"a": "United States",
+"n": ""
+},
+{
+"tp": "Basics & terms",
+"q": "Which commodity does India import the most by value?",
+"a": "Crude oil",
+"n": ""
+},
+{
+"tp": "Basics & terms",
+"q": "Who was independent India's first Finance Minister?",
+"a": "R. K. Shanmukham Chetty",
+"n": ""
+}
+]
+}

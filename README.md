@@ -68,3 +68,6 @@ Some items in each month are month-linked static GK (important days, anniversari
 - Every Arithmetic answer was recomputed in code against its answer key.
 - The current affairs questions (2025–26: FIFA World Cup 2026, Men's and Women's T20 World Cups 2026, Nobel Prizes 2025–26, Commonwealth Games 2026, Asian Games 2026) were checked against news reports as of December 2026.
 - This is unofficial practice material and is not affiliated with the Public Service Commission, West Bengal.
+
+## Static GK
+`gk-static.html` — 1,087 static GK questions with answers (West Bengal, history, geography, polity, economy, science, general), filterable by subject and topic, with a Test me mode. Data in `static/`.

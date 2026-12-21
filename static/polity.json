@@ -1,0 +1,780 @@
+{
+"id": "polity",
+"title": "Polity",
+"items": [
+{
+"tp": "Constitution basics",
+"q": "When did the Constituent Assembly first meet?",
+"a": "9 December 1946",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "Who was the permanent President of the Constituent Assembly?",
+"a": "Dr Rajendra Prasad",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "Who chaired the Drafting Committee of the Constitution?",
+"a": "Dr B. R. Ambedkar",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "When was the Constitution adopted?",
+"a": "26 November 1949 (Constitution Day)",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "When did the Constitution come into force?",
+"a": "26 January 1950",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "How long did the Constituent Assembly take to make the Constitution?",
+"a": "2 years, 11 months, 18 days",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "Who moved the Objectives Resolution?",
+"a": "Jawaharlal Nehru (13 December 1946)",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "Which words were added to the Preamble by the 42nd Amendment (1976)?",
+"a": "Socialist, Secular and Integrity",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "From which country's constitution did India borrow Fundamental Rights?",
+"a": "USA",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "From which country did India borrow the Directive Principles?",
+"a": "Ireland",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "From which country did India borrow Fundamental Duties?",
+"a": "USSR (Soviet Union)",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "From which country did India borrow the parliamentary system?",
+"a": "Britain (UK)",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "From which country did India borrow the procedure for amending the Constitution?",
+"a": "South Africa",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "From which country did India borrow the idea of a federation with a strong Centre?",
+"a": "Canada",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "From which country did India borrow the Concurrent List?",
+"a": "Australia",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "From which country was the idea of the Emergency provision (suspension of rights) taken?",
+"a": "Germany (Weimar)",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "How many Schedules does the Constitution have now?",
+"a": "12",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "Which Schedule lists the official languages?",
+"a": "Eighth Schedule (22 languages)",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "Which Schedule contains the anti-defection law?",
+"a": "Tenth Schedule (52nd Amendment, 1985)",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "Which Schedule lists the powers of Panchayats?",
+"a": "Eleventh Schedule (29 subjects)",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "Which Schedule lists the powers of Municipalities?",
+"a": "Twelfth Schedule (18 subjects)",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "Which Schedule divides subjects between the Union and States?",
+"a": "Seventh Schedule",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "Which Schedule deals with tribal areas of Assam, Meghalaya, Tripura and Mizoram?",
+"a": "Sixth Schedule",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "Which part of the Constitution contains Fundamental Rights?",
+"a": "Part III (Articles 12–35)",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "Which part contains the Directive Principles?",
+"a": "Part IV (Articles 36–51)",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "Which Article contains the Fundamental Duties?",
+"a": "Article 51A (Part IVA)",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "Which Amendment added Fundamental Duties?",
+"a": "42nd Amendment, 1976 (on the Swaran Singh Committee's advice)",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "How many Fundamental Duties are there now?",
+"a": "11",
+"n": "The 11th was added by the 86th Amendment, 2002."
+},
+{
+"tp": "Constitution basics",
+"q": "Which Article abolishes untouchability?",
+"a": "Article 17",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "Which Article guarantees equality before law?",
+"a": "Article 14",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "Which Article protects life and personal liberty?",
+"a": "Article 21",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "Which Article gives the right to education for children aged 6–14?",
+"a": "Article 21A (86th Amendment, 2002)",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "Which Article prohibits employment of children below 14 in factories?",
+"a": "Article 24",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "Which Article lets people go to the Supreme Court for Fundamental Rights?",
+"a": "Article 32",
+"n": "Ambedkar called it the 'heart and soul' of the Constitution."
+},
+{
+"tp": "Constitution basics",
+"q": "Which Article lets High Courts issue writs?",
+"a": "Article 226",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "Which writ means 'you may have the body'?",
+"a": "Habeas Corpus",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "Which writ is issued to a public official to do a duty?",
+"a": "Mandamus",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "Which writ asks 'by what authority' someone holds a public office?",
+"a": "Quo Warranto",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "The right to property is now which kind of right?",
+"a": "A legal (constitutional) right under Article 300A",
+"n": "It was removed from Fundamental Rights by the 44th Amendment, 1978."
+},
+{
+"tp": "Constitution basics",
+"q": "Which Article asks the State to provide a Uniform Civil Code?",
+"a": "Article 44",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "Which Article deals with the organisation of village panchayats (DPSP)?",
+"a": "Article 40",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "Which Article deals with protection of monuments?",
+"a": "Article 49",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "Which Article separates the judiciary from the executive?",
+"a": "Article 50",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "Which Amendment lowered the voting age from 21 to 18?",
+"a": "61st Amendment, 1988",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "Which Amendment gave constitutional status to Panchayati Raj?",
+"a": "73rd Amendment, 1992",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "Which Amendment gave constitutional status to urban local bodies?",
+"a": "74th Amendment, 1992",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "Which Amendment introduced GST?",
+"a": "101st Amendment, 2016",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "Which Amendment gave 10% reservation to economically weaker sections?",
+"a": "103rd Amendment, 2019",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "Which Amendment is called the 'mini-Constitution'?",
+"a": "42nd Amendment, 1976",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "Which Article deals with amendment of the Constitution?",
+"a": "Article 368",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "Which case established the 'basic structure' doctrine?",
+"a": "Kesavananda Bharati case (1973)",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "Which Article provides for National Emergency?",
+"a": "Article 352",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "Which Article provides for President's Rule in states?",
+"a": "Article 356",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "Which Article provides for Financial Emergency?",
+"a": "Article 360",
+"n": "It has never been used."
+},
+{
+"tp": "Constitution basics",
+"q": "Which Article gave special status to Jammu and Kashmir until 2019?",
+"a": "Article 370",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "Which Article deals with the Finance Commission?",
+"a": "Article 280",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "Which Article deals with the Election Commission?",
+"a": "Article 324",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "Which Article deals with the CAG?",
+"a": "Article 148",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "Which Article deals with the UPSC?",
+"a": "Article 315",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "Which Article makes Hindi in Devanagari the official language of the Union?",
+"a": "Article 343",
+"n": ""
+},
+{
+"tp": "Union & state government",
+"q": "What is the minimum age to become President of India?",
+"a": "35 years",
+"n": ""
+},
+{
+"tp": "Union & state government",
+"q": "Who elects the President?",
+"a": "An electoral college of elected MPs and elected MLAs (of states, Delhi and Puducherry)",
+"n": ""
+},
+{
+"tp": "Union & state government",
+"q": "Who administers the oath to the President?",
+"a": "The Chief Justice of India",
+"n": ""
+},
+{
+"tp": "Union & state government",
+"q": "To whom does the President address his resignation?",
+"a": "The Vice-President",
+"n": ""
+},
+{
+"tp": "Union & state government",
+"q": "Which Article provides for the impeachment of the President?",
+"a": "Article 61",
+"n": ""
+},
+{
+"tp": "Union & state government",
+"q": "Who was the first President of India?",
+"a": "Dr Rajendra Prasad",
+"n": ""
+},
+{
+"tp": "Union & state government",
+"q": "Who was the first Vice-President of India?",
+"a": "Dr S. Radhakrishnan",
+"n": ""
+},
+{
+"tp": "Union & state government",
+"q": "Who is the ex officio Chairman of the Rajya Sabha?",
+"a": "The Vice-President",
+"n": ""
+},
+{
+"tp": "Union & state government",
+"q": "Which Article lets the President grant pardons?",
+"a": "Article 72",
+"n": ""
+},
+{
+"tp": "Union & state government",
+"q": "Which Article lets the President make ordinances?",
+"a": "Article 123",
+"n": ""
+},
+{
+"tp": "Union & state government",
+"q": "Who appoints the Prime Minister?",
+"a": "The President",
+"n": ""
+},
+{
+"tp": "Union & state government",
+"q": "What is the maximum strength of the Council of Ministers?",
+"a": "15% of the Lok Sabha's strength (91st Amendment)",
+"n": ""
+},
+{
+"tp": "Union & state government",
+"q": "Who was the first Prime Minister of India?",
+"a": "Jawaharlal Nehru",
+"n": ""
+},
+{
+"tp": "Union & state government",
+"q": "Who presides over a joint sitting of Parliament?",
+"a": "The Speaker of the Lok Sabha",
+"n": ""
+},
+{
+"tp": "Union & state government",
+"q": "Which Article provides for a joint sitting of Parliament?",
+"a": "Article 108",
+"n": ""
+},
+{
+"tp": "Union & state government",
+"q": "What is the minimum age to be a Lok Sabha member?",
+"a": "25 years",
+"n": "For the Rajya Sabha it is 30."
+},
+{
+"tp": "Union & state government",
+"q": "How many members can the President nominate to the Rajya Sabha?",
+"a": "12",
+"n": ""
+},
+{
+"tp": "Union & state government",
+"q": "What is the term of a Rajya Sabha member?",
+"a": "6 years; one-third retire every 2 years",
+"n": ""
+},
+{
+"tp": "Union & state government",
+"q": "Which House cannot be dissolved?",
+"a": "Rajya Sabha (a permanent house)",
+"n": ""
+},
+{
+"tp": "Union & state government",
+"q": "A Money Bill can be introduced only in which House?",
+"a": "Lok Sabha",
+"n": ""
+},
+{
+"tp": "Union & state government",
+"q": "Who decides whether a bill is a Money Bill?",
+"a": "The Speaker of the Lok Sabha",
+"n": ""
+},
+{
+"tp": "Union & state government",
+"q": "For how many days can the Rajya Sabha hold a Money Bill?",
+"a": "14 days",
+"n": ""
+},
+{
+"tp": "Union & state government",
+"q": "Which Article defines a Money Bill?",
+"a": "Article 110",
+"n": ""
+},
+{
+"tp": "Union & state government",
+"q": "Which Article deals with the Union Budget (Annual Financial Statement)?",
+"a": "Article 112",
+"n": ""
+},
+{
+"tp": "Union & state government",
+"q": "Who was the first Speaker of the Lok Sabha?",
+"a": "G. V. Mavalankar",
+"n": ""
+},
+{
+"tp": "Union & state government",
+"q": "What is 'Zero Hour'?",
+"a": "The time right after Question Hour when members raise urgent matters",
+"n": ""
+},
+{
+"tp": "Union & state government",
+"q": "What is the minimum age to become a judge of the Supreme Court?",
+"a": "No minimum age is fixed",
+"n": "Judges retire at 65."
+},
+{
+"tp": "Union & state government",
+"q": "At what age do High Court judges retire?",
+"a": "62",
+"n": ""
+},
+{
+"tp": "Union & state government",
+"q": "Who was the first Chief Justice of India?",
+"a": "H. J. Kania",
+"n": ""
+},
+{
+"tp": "Union & state government",
+"q": "Who appoints the Governor of a state?",
+"a": "The President",
+"n": ""
+},
+{
+"tp": "Union & state government",
+"q": "What is the minimum age to be a Governor?",
+"a": "35 years",
+"n": ""
+},
+{
+"tp": "Union & state government",
+"q": "Which Article provides for the Governor's office?",
+"a": "Article 153",
+"n": ""
+},
+{
+"tp": "Union & state government",
+"q": "Which states have a Legislative Council (Vidhan Parishad)?",
+"a": "Six: Andhra Pradesh, Telangana, Karnataka, Maharashtra, Bihar and Uttar Pradesh",
+"n": ""
+},
+{
+"tp": "Union & state government",
+"q": "When did West Bengal abolish its Legislative Council?",
+"a": "1969",
+"n": ""
+},
+{
+"tp": "Union & state government",
+"q": "Who was the first Chief Election Commissioner of India?",
+"a": "Sukumar Sen",
+"n": ""
+},
+{
+"tp": "Union & state government",
+"q": "When was the first general election held?",
+"a": "1951–52",
+"n": ""
+},
+{
+"tp": "Union & state government",
+"q": "Which committee recommended the three-tier Panchayati Raj system?",
+"a": "Balwant Rai Mehta Committee (1957)",
+"n": ""
+},
+{
+"tp": "Union & state government",
+"q": "Which state first adopted Panchayati Raj?",
+"a": "Rajasthan (Nagaur, 2 October 1959)",
+"n": ""
+},
+{
+"tp": "Union & state government",
+"q": "What is the minimum age to contest panchayat elections?",
+"a": "21 years",
+"n": ""
+},
+{
+"tp": "Union & state government",
+"q": "Which body replaced the Planning Commission in 2015?",
+"a": "NITI Aayog",
+"n": ""
+},
+{
+"tp": "Union & state government",
+"q": "Who chairs NITI Aayog?",
+"a": "The Prime Minister",
+"n": ""
+},
+{
+"tp": "Union & state government",
+"q": "Who appoints the Chief Election Commissioner?",
+"a": "The President",
+"n": "On the advice of a selection committee under the 2023 Act."
+},
+{
+"tp": "Union & state government",
+"q": "Which constitutional body audits government accounts?",
+"a": "Comptroller and Auditor General (CAG)",
+"n": ""
+},
+{
+"tp": "Union & state government",
+"q": "Who is the first law officer of the Government of India?",
+"a": "Attorney General of India (Article 76)",
+"n": ""
+},
+{
+"tp": "Union & state government",
+"q": "Who is the chief legal adviser of a state government?",
+"a": "Advocate General (Article 165)",
+"n": ""
+},
+{
+"tp": "Union & state government",
+"q": "When was the National Human Rights Commission set up?",
+"a": "12 October 1993",
+"n": ""
+},
+{
+"tp": "Union & state government",
+"q": "Under which Act was the Lokpal created?",
+"a": "Lokpal and Lokayuktas Act, 2013",
+"n": ""
+},
+{
+"tp": "Union & state government",
+"q": "When did the Right to Information Act come into force?",
+"a": "12 October 2005",
+"n": ""
+},
+{
+"tp": "Union & state government",
+"q": "Which state first passed an RTI law?",
+"a": "Tamil Nadu (1997)",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "With which words does the Preamble begin?",
+"a": "'We, the People of India'",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "What does the Preamble declare India to be?",
+"a": "A Sovereign, Socialist, Secular, Democratic Republic",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "Which Article says India is a 'Union of States'?",
+"a": "Article 1",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "Which Article lets Parliament form new states or change names?",
+"a": "Article 3",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "Which Articles deal with citizenship?",
+"a": "Articles 5–11",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "Which Article gives freedom of speech and expression?",
+"a": "Article 19(1)(a)",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "Which Article prohibits discrimination on grounds of religion, race, caste, sex or place of birth?",
+"a": "Article 15",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "Which Article provides equality of opportunity in public jobs?",
+"a": "Article 16",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "Which Article gives freedom of religion?",
+"a": "Article 25",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "Which Article protects minorities' right to run educational institutions?",
+"a": "Article 30",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "Which Article guarantees free legal aid (DPSP)?",
+"a": "Article 39A",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "Which Article deals with the Gram Sabha?",
+"a": "Article 243A",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "Which Article provides for the Goods and Services Tax Council?",
+"a": "Article 279A",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "Which Article provides for State Public Service Commissions?",
+"a": "Article 315",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "How many languages are in the Eighth Schedule?",
+"a": "22",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "Which four languages were added to the Eighth Schedule in 2003 (92nd Amendment)?",
+"a": "Bodo, Dogri, Maithili and Santali",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "Which language was declared India's first classical language (2004)?",
+"a": "Tamil",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "Bengali was declared a classical language in which year?",
+"a": "2024",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "What is the quorum for a sitting of either House of Parliament?",
+"a": "One-tenth of total members",
+"n": ""
+},
+{
+"tp": "Constitution basics",
+"q": "Who can remove the Chief Election Commissioner?",
+"a": "Parliament, the same way as a Supreme Court judge",
+"n": ""
+}
+]
+}

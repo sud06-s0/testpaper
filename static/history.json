@@ -1,0 +1,1356 @@
+{
+"id": "history",
+"title": "History",
+"items": [
+{
+"tp": "Ancient India",
+"q": "Which is the largest Harappan site in India?",
+"a": "Rakhigarhi (Haryana)",
+"n": "Dholavira (Gujarat) is also large; Mohenjo-daro is in Pakistan."
+},
+{
+"tp": "Ancient India",
+"q": "Who first discovered Harappa, in 1921?",
+"a": "Daya Ram Sahni",
+"n": "Mohenjo-daro was excavated by R. D. Banerji in 1922."
+},
+{
+"tp": "Ancient India",
+"q": "At which Harappan site was a dockyard found?",
+"a": "Lothal (Gujarat)",
+"n": ""
+},
+{
+"tp": "Ancient India",
+"q": "Where was the Great Bath of the Indus Valley Civilisation found?",
+"a": "Mohenjo-daro",
+"n": ""
+},
+{
+"tp": "Ancient India",
+"q": "Which Harappan site is famous for its water-management system and a signboard?",
+"a": "Dholavira",
+"n": ""
+},
+{
+"tp": "Ancient India",
+"q": "Which Harappan site in Rajasthan shows a ploughed field?",
+"a": "Kalibangan",
+"n": ""
+},
+{
+"tp": "Ancient India",
+"q": "Which metal was unknown to the Harappans?",
+"a": "Iron",
+"n": ""
+},
+{
+"tp": "Ancient India",
+"q": "Which is the oldest Veda?",
+"a": "Rigveda",
+"n": "It has 10 mandalas and 1,028 hymns."
+},
+{
+"tp": "Ancient India",
+"q": "Which Veda deals with music (chants)?",
+"a": "Samaveda",
+"n": ""
+},
+{
+"tp": "Ancient India",
+"q": "Which Veda contains charms and spells?",
+"a": "Atharvaveda",
+"n": ""
+},
+{
+"tp": "Ancient India",
+"q": "In which text does the Gayatri Mantra first appear?",
+"a": "Rigveda (3rd mandala)",
+"n": "Dedicated to Savitri."
+},
+{
+"tp": "Ancient India",
+"q": "The phrase 'Satyameva Jayate' is taken from which Upanishad?",
+"a": "Mundaka Upanishad",
+"n": ""
+},
+{
+"tp": "Ancient India",
+"q": "How many Mahajanapadas are listed in Buddhist and Jain texts?",
+"a": "16",
+"n": ""
+},
+{
+"tp": "Ancient India",
+"q": "Which Mahajanapada became the most powerful?",
+"a": "Magadha",
+"n": "Capital: Rajagriha, later Pataliputra."
+},
+{
+"tp": "Ancient India",
+"q": "Where was Gautama Buddha born?",
+"a": "Lumbini (Nepal)",
+"n": ""
+},
+{
+"tp": "Ancient India",
+"q": "Where did Buddha attain enlightenment?",
+"a": "Bodh Gaya, under a peepal (Bodhi) tree",
+"n": ""
+},
+{
+"tp": "Ancient India",
+"q": "Where did Buddha give his first sermon?",
+"a": "Sarnath, near Varanasi",
+"n": "Called Dharmachakra Pravartana."
+},
+{
+"tp": "Ancient India",
+"q": "Where did Buddha die (attain Mahaparinirvana)?",
+"a": "Kushinagar (Uttar Pradesh)",
+"n": ""
+},
+{
+"tp": "Ancient India",
+"q": "Where was the First Buddhist Council held?",
+"a": "Rajagriha, under Ajatashatru",
+"n": ""
+},
+{
+"tp": "Ancient India",
+"q": "Under which king was the Fourth Buddhist Council held in Kashmir?",
+"a": "Kanishka",
+"n": "It split Buddhism into Hinayana and Mahayana."
+},
+{
+"tp": "Ancient India",
+"q": "Who was the 24th and last Jain Tirthankara?",
+"a": "Mahavira (Vardhamana)",
+"n": "The first was Rishabhanatha."
+},
+{
+"tp": "Ancient India",
+"q": "Where was Mahavira born?",
+"a": "Kundagrama, near Vaishali (Bihar)",
+"n": ""
+},
+{
+"tp": "Ancient India",
+"q": "Who founded the Maurya Empire?",
+"a": "Chandragupta Maurya",
+"n": "With the help of Chanakya (Kautilya)."
+},
+{
+"tp": "Ancient India",
+"q": "Who wrote the Arthashastra?",
+"a": "Kautilya (Chanakya)",
+"n": ""
+},
+{
+"tp": "Ancient India",
+"q": "Which Greek ambassador came to Chandragupta Maurya's court and wrote 'Indica'?",
+"a": "Megasthenes",
+"n": ""
+},
+{
+"tp": "Ancient India",
+"q": "Which battle changed Ashoka into a follower of Buddhism?",
+"a": "The Kalinga War (about 261 BCE)",
+"n": ""
+},
+{
+"tp": "Ancient India",
+"q": "Who deciphered Ashoka's Brahmi inscriptions in 1837?",
+"a": "James Prinsep",
+"n": ""
+},
+{
+"tp": "Ancient India",
+"q": "Which pillar's lion capital is India's National Emblem?",
+"a": "Ashoka's Sarnath pillar",
+"n": ""
+},
+{
+"tp": "Ancient India",
+"q": "Who founded the Gupta Empire?",
+"a": "Sri Gupta (Chandragupta I made it great)",
+"n": ""
+},
+{
+"tp": "Ancient India",
+"q": "Which Gupta king is called the 'Napoleon of India'?",
+"a": "Samudragupta",
+"n": "The title was given by V. A. Smith."
+},
+{
+"tp": "Ancient India",
+"q": "Which inscription describes Samudragupta's conquests?",
+"a": "The Allahabad (Prayag) pillar inscription, by Harisena",
+"n": ""
+},
+{
+"tp": "Ancient India",
+"q": "Which Chinese pilgrim visited India during Chandragupta II's reign?",
+"a": "Fa-Hien (Faxian)",
+"n": ""
+},
+{
+"tp": "Ancient India",
+"q": "Which Chinese pilgrim visited Harshavardhana's court?",
+"a": "Hiuen Tsang (Xuanzang)",
+"n": ""
+},
+{
+"tp": "Ancient India",
+"q": "Who wrote 'Abhijnanashakuntalam'?",
+"a": "Kalidasa",
+"n": "He was one of the 'nine gems' of Chandragupta II."
+},
+{
+"tp": "Ancient India",
+"q": "Who wrote 'Aryabhatiya'?",
+"a": "Aryabhata",
+"n": ""
+},
+{
+"tp": "Ancient India",
+"q": "Who wrote 'Harshacharita'?",
+"a": "Banabhatta",
+"n": ""
+},
+{
+"tp": "Ancient India",
+"q": "Which ancient university was founded by Kumaragupta I?",
+"a": "Nalanda",
+"n": "It was destroyed by Bakhtiyar Khilji around 1193."
+},
+{
+"tp": "Ancient India",
+"q": "Which Pala king founded Vikramashila University?",
+"a": "Dharmapala",
+"n": ""
+},
+{
+"tp": "Ancient India",
+"q": "Which dynasty built the Kailasa temple at Ellora?",
+"a": "The Rashtrakutas (Krishna I)",
+"n": ""
+},
+{
+"tp": "Ancient India",
+"q": "Which Chola king built the Brihadeeswara temple at Thanjavur?",
+"a": "Rajaraja Chola I",
+"n": ""
+},
+{
+"tp": "Ancient India",
+"q": "Which Chola king sent a naval expedition to South-East Asia?",
+"a": "Rajendra Chola I",
+"n": ""
+},
+{
+"tp": "Ancient India",
+"q": "Who built the Shore Temple at Mahabalipuram?",
+"a": "The Pallavas (Narasimhavarman II)",
+"n": ""
+},
+{
+"tp": "Ancient India",
+"q": "Which Pallava king built the rathas at Mahabalipuram?",
+"a": "Narasimhavarman I (Mamalla)",
+"n": ""
+},
+{
+"tp": "Ancient India",
+"q": "Who was the founder of the Pala dynasty of Bengal?",
+"a": "Gopala",
+"n": "He was elected by the people, around 750 CE."
+},
+{
+"tp": "Ancient India",
+"q": "Who was the first independent king of Bengal, ruling from Karnasuvarna?",
+"a": "Shashanka",
+"n": ""
+},
+{
+"tp": "Ancient India",
+"q": "Which dynasty followed the Palas in Bengal?",
+"a": "The Senas",
+"n": "Lakshmana Sena was the last major king."
+},
+{
+"tp": "Ancient India",
+"q": "Which Sangam-era epic was written by Ilango Adigal?",
+"a": "Silappatikaram",
+"n": ""
+},
+{
+"tp": "Ancient India",
+"q": "Who wrote the 'Tirukkural'?",
+"a": "Thiruvalluvar",
+"n": ""
+},
+{
+"tp": "Ancient India",
+"q": "Which Kushana king started the Saka era in 78 CE?",
+"a": "Kanishka",
+"n": "India's national calendar uses the Saka era."
+},
+{
+"tp": "Ancient India",
+"q": "Which art school mixed Greek and Indian styles?",
+"a": "Gandhara art",
+"n": ""
+},
+{
+"tp": "Medieval India",
+"q": "Who founded the Slave (Mamluk) dynasty of Delhi?",
+"a": "Qutb-ud-din Aibak (1206)",
+"n": ""
+},
+{
+"tp": "Medieval India",
+"q": "Who started building the Qutub Minar?",
+"a": "Qutb-ud-din Aibak",
+"n": "Completed by Iltutmish."
+},
+{
+"tp": "Medieval India",
+"q": "Who was the first woman ruler of the Delhi Sultanate?",
+"a": "Razia Sultan",
+"n": ""
+},
+{
+"tp": "Medieval India",
+"q": "Which Sultan introduced the silver 'tanka' and copper 'jital'?",
+"a": "Iltutmish",
+"n": ""
+},
+{
+"tp": "Medieval India",
+"q": "Who founded the Khilji dynasty?",
+"a": "Jalal-ud-din Khilji (1290)",
+"n": ""
+},
+{
+"tp": "Medieval India",
+"q": "Which Sultan introduced market control (price regulation)?",
+"a": "Alauddin Khilji",
+"n": ""
+},
+{
+"tp": "Medieval India",
+"q": "Which Sultan shifted his capital from Delhi to Daulatabad?",
+"a": "Muhammad bin Tughlaq",
+"n": ""
+},
+{
+"tp": "Medieval India",
+"q": "Which Sultan introduced token (copper) currency?",
+"a": "Muhammad bin Tughlaq",
+"n": ""
+},
+{
+"tp": "Medieval India",
+"q": "Which Moroccan traveller visited Muhammad bin Tughlaq's court?",
+"a": "Ibn Battuta",
+"n": "His travel book is the Rihla."
+},
+{
+"tp": "Medieval India",
+"q": "Which Sultan founded cities such as Hisar, Firozabad and Jaunpur?",
+"a": "Firoz Shah Tughlaq",
+"n": ""
+},
+{
+"tp": "Medieval India",
+"q": "Who founded the Lodi dynasty?",
+"a": "Bahlul Lodi",
+"n": ""
+},
+{
+"tp": "Medieval India",
+"q": "Who founded the city of Agra in 1504?",
+"a": "Sikandar Lodi",
+"n": ""
+},
+{
+"tp": "Medieval India",
+"q": "Who was the last Sultan of Delhi?",
+"a": "Ibrahim Lodi",
+"n": "He lost the First Battle of Panipat (1526)."
+},
+{
+"tp": "Medieval India",
+"q": "Who won the First Battle of Panipat in 1526?",
+"a": "Babur",
+"n": ""
+},
+{
+"tp": "Medieval India",
+"q": "Whom did Babur defeat at Khanwa in 1527?",
+"a": "Rana Sanga of Mewar",
+"n": ""
+},
+{
+"tp": "Medieval India",
+"q": "Who defeated Humayun at Chausa (1539) and Kannauj (1540)?",
+"a": "Sher Shah Suri",
+"n": ""
+},
+{
+"tp": "Medieval India",
+"q": "Who introduced the silver 'rupiya'?",
+"a": "Sher Shah Suri",
+"n": "He also rebuilt the Grand Trunk Road."
+},
+{
+"tp": "Medieval India",
+"q": "Who won the Second Battle of Panipat in 1556?",
+"a": "Akbar's forces (under Bairam Khan), defeating Hemu",
+"n": ""
+},
+{
+"tp": "Medieval India",
+"q": "Which faith did Akbar start in 1582?",
+"a": "Din-i-Ilahi",
+"n": ""
+},
+{
+"tp": "Medieval India",
+"q": "Which battle was fought between Akbar's army and Maharana Pratap in 1576?",
+"a": "Battle of Haldighati",
+"n": ""
+},
+{
+"tp": "Medieval India",
+"q": "Who wrote the 'Akbarnama' and 'Ain-i-Akbari'?",
+"a": "Abul Fazl",
+"n": ""
+},
+{
+"tp": "Medieval India",
+"q": "Which Mughal emperor built Fatehpur Sikri and the Buland Darwaza?",
+"a": "Akbar",
+"n": ""
+},
+{
+"tp": "Medieval India",
+"q": "Under which Mughal ruler did the English get trading rights, via Sir Thomas Roe?",
+"a": "Jahangir",
+"n": ""
+},
+{
+"tp": "Medieval India",
+"q": "Who built the Taj Mahal?",
+"a": "Shah Jahan, in memory of Mumtaz Mahal",
+"n": ""
+},
+{
+"tp": "Medieval India",
+"q": "Who built the Red Fort and Jama Masjid in Delhi?",
+"a": "Shah Jahan",
+"n": ""
+},
+{
+"tp": "Medieval India",
+"q": "Which Mughal emperor reimposed the jizya in 1679?",
+"a": "Aurangzeb",
+"n": ""
+},
+{
+"tp": "Medieval India",
+"q": "Which Sikh Guru was executed by Aurangzeb?",
+"a": "Guru Tegh Bahadur (ninth Guru), 1675",
+"n": ""
+},
+{
+"tp": "Medieval India",
+"q": "Who founded the Khalsa in 1699?",
+"a": "Guru Gobind Singh",
+"n": ""
+},
+{
+"tp": "Medieval India",
+"q": "Who compiled the Adi Granth?",
+"a": "Guru Arjan Dev (1604)",
+"n": ""
+},
+{
+"tp": "Medieval India",
+"q": "Who founded the Vijayanagara Empire in 1336?",
+"a": "Harihara I and Bukka I (Sangama dynasty)",
+"n": ""
+},
+{
+"tp": "Medieval India",
+"q": "Who was the greatest Vijayanagara ruler, author of 'Amuktamalyada'?",
+"a": "Krishnadevaraya",
+"n": ""
+},
+{
+"tp": "Medieval India",
+"q": "Which battle in 1565 led to the fall of Vijayanagara?",
+"a": "Battle of Talikota (Rakshasi-Tangadi)",
+"n": ""
+},
+{
+"tp": "Medieval India",
+"q": "Who founded the Bahmani kingdom?",
+"a": "Alauddin Hasan Bahman Shah (1347)",
+"n": ""
+},
+{
+"tp": "Medieval India",
+"q": "Which Bahmani minister built a madrasa at Bidar?",
+"a": "Mahmud Gawan",
+"n": ""
+},
+{
+"tp": "Medieval India",
+"q": "Who was crowned Chhatrapati at Raigad in 1674?",
+"a": "Shivaji",
+"n": ""
+},
+{
+"tp": "Medieval India",
+"q": "Who was the first Peshwa of note under the Marathas?",
+"a": "Balaji Vishwanath",
+"n": ""
+},
+{
+"tp": "Medieval India",
+"q": "Who won the Third Battle of Panipat in 1761?",
+"a": "Ahmad Shah Abdali, defeating the Marathas",
+"n": ""
+},
+{
+"tp": "Medieval India",
+"q": "Which Bhakti saint was a disciple of Ramananda and wrote dohas?",
+"a": "Kabir",
+"n": ""
+},
+{
+"tp": "Medieval India",
+"q": "Who founded Sikhism?",
+"a": "Guru Nanak (1469–1539)",
+"n": ""
+},
+{
+"tp": "Medieval India",
+"q": "Which saint of Bengal popularised the Krishna kirtan movement?",
+"a": "Sri Chaitanya Mahaprabhu (born Nabadwip, 1486)",
+"n": ""
+},
+{
+"tp": "Medieval India",
+"q": "Which Sufi saint's dargah is at Ajmer?",
+"a": "Khwaja Moinuddin Chishti",
+"n": ""
+},
+{
+"tp": "Medieval India",
+"q": "Whose dargah is at Delhi, a Chishti saint linked with Amir Khusrau?",
+"a": "Nizamuddin Auliya",
+"n": ""
+},
+{
+"tp": "Medieval India",
+"q": "Who is called the 'Parrot of India' and invented qawwali?",
+"a": "Amir Khusrau",
+"n": ""
+},
+{
+"tp": "Medieval India",
+"q": "Who wrote 'Ramcharitmanas'?",
+"a": "Tulsidas",
+"n": ""
+},
+{
+"tp": "Medieval India",
+"q": "Which Portuguese navigator reached Calicut in 1498?",
+"a": "Vasco da Gama",
+"n": ""
+},
+{
+"tp": "Medieval India",
+"q": "Which Portuguese governor captured Goa in 1510?",
+"a": "Afonso de Albuquerque",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "When was the English East India Company founded?",
+"a": "31 December 1600",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Who was the Nawab of Bengal defeated at the Battle of Plassey (1757)?",
+"a": "Siraj-ud-Daulah",
+"n": "Robert Clive led the Company; Mir Jafar betrayed the Nawab."
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Which battle of 1764 confirmed British power in Bengal?",
+"a": "Battle of Buxar",
+"n": "Against Mir Qasim, Shuja-ud-Daula and Shah Alam II."
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Which treaty of 1765 gave the Company the Diwani of Bengal, Bihar and Orissa?",
+"a": "Treaty of Allahabad",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Who introduced the Dual Government in Bengal?",
+"a": "Robert Clive (1765)",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Who was the first Governor-General of Bengal?",
+"a": "Warren Hastings (1773)",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Which Act made the Governor of Bengal the Governor-General of Bengal?",
+"a": "Regulating Act, 1773",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Who introduced the Permanent Settlement in 1793?",
+"a": "Lord Cornwallis",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Who introduced the Subsidiary Alliance?",
+"a": "Lord Wellesley",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Who was the first Governor-General of India?",
+"a": "Lord William Bentinck (Charter Act 1833)",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Which Governor-General banned Sati in 1829?",
+"a": "Lord William Bentinck",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Who introduced the Doctrine of Lapse?",
+"a": "Lord Dalhousie",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Under which Governor-General did the first railway run (Bombay–Thane, 1853)?",
+"a": "Lord Dalhousie",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Who was the first Viceroy of India?",
+"a": "Lord Canning (1858)",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "In which year was the Revolt of 1857 started at Meerut?",
+"a": "10 May 1857",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Which sepoy was hanged at Barrackpore in March 1857?",
+"a": "Mangal Pandey",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Who led the 1857 revolt at Lucknow?",
+"a": "Begum Hazrat Mahal",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Who led the 1857 revolt at Kanpur?",
+"a": "Nana Saheb (with Tantia Tope)",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Who led the 1857 revolt in Bihar (Jagdishpur)?",
+"a": "Kunwar Singh",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Which Act transferred power from the Company to the Crown?",
+"a": "Government of India Act, 1858",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Who founded the Brahmo Samaj in 1828?",
+"a": "Raja Ram Mohan Roy",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Who founded the Arya Samaj in 1875?",
+"a": "Swami Dayanand Saraswati",
+"n": "He wrote 'Satyarth Prakash'."
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Who founded the Ramakrishna Mission in 1897?",
+"a": "Swami Vivekananda",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Who founded the Prarthana Samaj?",
+"a": "Atmaram Pandurang (1867)",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Who founded the Satyashodhak Samaj?",
+"a": "Jyotiba Phule (1873)",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Who founded the Aligarh Muslim (MAO) College?",
+"a": "Sir Syed Ahmad Khan (1875)",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Whose efforts led to the Hindu Widows' Remarriage Act, 1856?",
+"a": "Ishwar Chandra Vidyasagar",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Who founded the Indian National Congress in 1885?",
+"a": "A. O. Hume",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Who presided over the first INC session in Bombay (1885)?",
+"a": "W. C. Bonnerjee",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Who was the first woman President of the INC?",
+"a": "Annie Besant (1917)",
+"n": "Sarojini Naidu was the first Indian woman president (1925)."
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Who partitioned Bengal in 1905?",
+"a": "Lord Curzon",
+"n": "The partition took effect on 16 October 1905."
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "When was the Partition of Bengal annulled?",
+"a": "1911",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "When was the capital moved from Calcutta to Delhi?",
+"a": "1911 (announced at the Delhi Durbar)",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Where was the Muslim League founded in 1906?",
+"a": "Dacca (Dhaka)",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "At which INC session did the party split into Moderates and Extremists?",
+"a": "Surat, 1907",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Which Act of 1909 introduced separate electorates for Muslims?",
+"a": "Morley–Minto Reforms (Indian Councils Act, 1909)",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Who founded the Ghadar Party in 1913?",
+"a": "Lala Har Dayal (with Sohan Singh Bhakna)",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Who started the Home Rule Leagues in 1916?",
+"a": "Bal Gangadhar Tilak and Annie Besant",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Where did Gandhi launch his first satyagraha in India, in 1917?",
+"a": "Champaran (Bihar)",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "On which date did the Jallianwala Bagh massacre happen?",
+"a": "13 April 1919, Amritsar",
+"n": "Ordered by General Dyer."
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Who gave up his knighthood after the Jallianwala Bagh massacre?",
+"a": "Rabindranath Tagore",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Which incident made Gandhi withdraw the Non-Cooperation Movement in 1922?",
+"a": "Chauri Chaura (Gorakhpur)",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Who founded the Swaraj Party in 1923?",
+"a": "C. R. Das and Motilal Nehru",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Why was the Simon Commission boycotted?",
+"a": "It had no Indian member",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "At which INC session was 'Purna Swaraj' adopted in 1929?",
+"a": "Lahore, presided by Jawaharlal Nehru",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "When did the Dandi March begin?",
+"a": "12 March 1930, from Sabarmati Ashram",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Which pact ended the first phase of Civil Disobedience in 1931?",
+"a": "Gandhi–Irwin Pact",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Who represented the INC at the Second Round Table Conference?",
+"a": "Mahatma Gandhi",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Which pact of 1932 between Gandhi and Ambedkar was about depressed classes' seats?",
+"a": "Poona Pact",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Which Act of 1935 provided for provincial autonomy?",
+"a": "Government of India Act, 1935",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "When was the Quit India Movement launched?",
+"a": "8 August 1942, Bombay (Gowalia Tank)",
+"n": "Slogan: 'Do or Die'."
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Who founded the Forward Bloc in 1939?",
+"a": "Subhas Chandra Bose",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Where did Subhas Bose take over the Indian National Army?",
+"a": "Singapore (1943)",
+"n": "Rash Behari Bose had organised it earlier."
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Which mission of 1946 proposed a Constituent Assembly?",
+"a": "Cabinet Mission",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Who was the last Viceroy and first Governor-General of free India?",
+"a": "Lord Mountbatten",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Who was the first and only Indian Governor-General?",
+"a": "C. Rajagopalachari",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Who drew the India–Pakistan border in 1947?",
+"a": "Sir Cyril Radcliffe",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Who killed Michael O'Dwyer in London in 1940?",
+"a": "Udham Singh",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Who threw a bomb in the Central Legislative Assembly in 1929 with B. K. Dutt?",
+"a": "Bhagat Singh",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Who led the Chittagong Armoury Raid in 1930?",
+"a": "Surya Sen (Masterda)",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Which three young revolutionaries attacked the Writers' Building in 1930?",
+"a": "Benoy, Badal and Dinesh",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Who said 'Swaraj is my birthright and I shall have it'?",
+"a": "Bal Gangadhar Tilak",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Who gave the slogan 'Inquilab Zindabad'?",
+"a": "Maulana Hasrat Mohani",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Who wrote 'Poverty and Un-British Rule in India' (drain theory)?",
+"a": "Dadabhai Naoroji",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Who is known as the 'Iron Man of India'?",
+"a": "Sardar Vallabhbhai Patel",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Who is called the 'Frontier Gandhi'?",
+"a": "Khan Abdul Ghaffar Khan",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Who led the Santhal Rebellion of 1855–56?",
+"a": "Sidhu and Kanhu Murmu",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Which revolt in Bengal (1859–60) was against forced cultivation by European planters?",
+"a": "The Indigo Revolt",
+"n": "Dinabandhu Mitra's play 'Nil Darpan' described it."
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Who led the Munda Ulgulan (1899–1900)?",
+"a": "Birsa Munda",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Which Sannyasi-Fakir rebellion is the setting of Bankim Chandra's 'Anandamath'?",
+"a": "The Sannyasi Rebellion (late 18th century)",
+"n": ""
+},
+{
+"tp": "World history",
+"q": "In which year did the French Revolution begin?",
+"a": "1789",
+"n": "Storming of the Bastille, 14 July."
+},
+{
+"tp": "World history",
+"q": "Which slogan is linked with the French Revolution?",
+"a": "Liberty, Equality, Fraternity",
+"n": ""
+},
+{
+"tp": "World history",
+"q": "When did the American Declaration of Independence come?",
+"a": "4 July 1776",
+"n": ""
+},
+{
+"tp": "World history",
+"q": "In which country did the Industrial Revolution begin?",
+"a": "Britain (England)",
+"n": ""
+},
+{
+"tp": "World history",
+"q": "In which year did the Russian (Bolshevik) Revolution take place?",
+"a": "1917, led by Lenin",
+"n": ""
+},
+{
+"tp": "World history",
+"q": "Which event triggered World War I?",
+"a": "Assassination of Archduke Franz Ferdinand at Sarajevo (1914)",
+"n": ""
+},
+{
+"tp": "World history",
+"q": "Which treaty ended World War I?",
+"a": "Treaty of Versailles (1919)",
+"n": ""
+},
+{
+"tp": "World history",
+"q": "When did World War II begin?",
+"a": "1 September 1939, with Germany's invasion of Poland",
+"n": ""
+},
+{
+"tp": "World history",
+"q": "On which cities were atomic bombs dropped in 1945?",
+"a": "Hiroshima (6 Aug) and Nagasaki (9 Aug)",
+"n": ""
+},
+{
+"tp": "World history",
+"q": "When was the United Nations founded?",
+"a": "24 October 1945",
+"n": ""
+},
+{
+"tp": "World history",
+"q": "Who led the Chinese Communist Revolution of 1949?",
+"a": "Mao Zedong",
+"n": ""
+},
+{
+"tp": "World history",
+"q": "Who was the first President of the USA?",
+"a": "George Washington",
+"n": ""
+},
+{
+"tp": "World history",
+"q": "Who wrote 'Das Kapital'?",
+"a": "Karl Marx",
+"n": ""
+},
+{
+"tp": "World history",
+"q": "Which wall fell in 1989?",
+"a": "The Berlin Wall",
+"n": ""
+},
+{
+"tp": "World history",
+"q": "When did the Soviet Union break up?",
+"a": "1991",
+"n": ""
+},
+{
+"tp": "World history",
+"q": "Who led the unification of Germany in 1871?",
+"a": "Otto von Bismarck",
+"n": ""
+},
+{
+"tp": "World history",
+"q": "Who led the unification of Italy along with Garibaldi and Cavour?",
+"a": "Giuseppe Mazzini",
+"n": ""
+},
+{
+"tp": "World history",
+"q": "When did Bangladesh become independent?",
+"a": "1971 (16 December, Victory Day)",
+"n": ""
+},
+{
+"tp": "Bengal Renaissance & reformers",
+"q": "Who led the 'Young Bengal' movement at Hindu College?",
+"a": "Henry Louis Vivian Derozio",
+"n": ""
+},
+{
+"tp": "Bengal Renaissance & reformers",
+"q": "Which newspaper did Raja Ram Mohan Roy publish in Bengali?",
+"a": "Sambad Kaumudi",
+"n": ""
+},
+{
+"tp": "Bengal Renaissance & reformers",
+"q": "Who founded the Tattvabodhini Sabha (1839)?",
+"a": "Debendranath Tagore",
+"n": ""
+},
+{
+"tp": "Bengal Renaissance & reformers",
+"q": "Who split from the Brahmo Samaj to form the Brahmo Samaj of India (1866)?",
+"a": "Keshab Chandra Sen",
+"n": ""
+},
+{
+"tp": "Bengal Renaissance & reformers",
+"q": "Who was the guru of Swami Vivekananda?",
+"a": "Sri Ramakrishna Paramahamsa",
+"n": ""
+},
+{
+"tp": "Bengal Renaissance & reformers",
+"q": "In which city did Swami Vivekananda address the Parliament of Religions in 1893?",
+"a": "Chicago",
+"n": ""
+},
+{
+"tp": "Bengal Renaissance & reformers",
+"q": "What was Swami Vivekananda's original name?",
+"a": "Narendranath Datta",
+"n": ""
+},
+{
+"tp": "Bengal Renaissance & reformers",
+"q": "Who founded the Indian Association in 1876?",
+"a": "Surendranath Banerjee (with Ananda Mohan Bose)",
+"n": ""
+},
+{
+"tp": "Bengal Renaissance & reformers",
+"q": "Which newspaper did Surendranath Banerjee edit?",
+"a": "The Bengalee",
+"n": ""
+},
+{
+"tp": "Bengal Renaissance & reformers",
+"q": "Which Bengali play exposed the cruelty of indigo planters (1860)?",
+"a": "Nil Darpan, by Dinabandhu Mitra",
+"n": ""
+},
+{
+"tp": "Bengal Renaissance & reformers",
+"q": "Who founded the Anushilan Samiti?",
+"a": "Pramathanath Mitra (with others), 1902",
+"n": ""
+},
+{
+"tp": "Bengal Renaissance & reformers",
+"q": "Which revolutionary group published the newspaper 'Jugantar'?",
+"a": "Jugantar group (Barindra Kumar Ghosh)",
+"n": ""
+},
+{
+"tp": "Bengal Renaissance & reformers",
+"q": "In which case were Aurobindo Ghosh and others tried in 1908?",
+"a": "Alipore Bomb Case",
+"n": ""
+},
+{
+"tp": "Bengal Renaissance & reformers",
+"q": "Who was the first principal of the Bengal National College (1906)?",
+"a": "Aurobindo Ghosh",
+"n": ""
+},
+{
+"tp": "Bengal Renaissance & reformers",
+"q": "Which woman revolutionary shot at the Bengal Governor in 1932 at a convocation?",
+"a": "Bina Das",
+"n": ""
+},
+{
+"tp": "Bengal Renaissance & reformers",
+"q": "Who wrote 'Sultana's Dream'?",
+"a": "Begum Rokeya Sakhawat Hossain",
+"n": ""
+},
+{
+"tp": "Bengal Renaissance & reformers",
+"q": "Which Act of 1829 banned Sati after Ram Mohan Roy's campaign?",
+"a": "Bengal Sati Regulation (Regulation XVII), 1829",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Where was Gandhi's Sabarmati Ashram?",
+"a": "Ahmedabad",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Which 1918 satyagraha did Gandhi lead for mill workers?",
+"a": "Ahmedabad mill strike",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Which 1918 satyagraha was for peasants hit by crop failure?",
+"a": "Kheda (Gujarat)",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Which Act of 1919 allowed detention without trial?",
+"a": "Rowlatt Act",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Which reforms introduced 'dyarchy' in the provinces?",
+"a": "Montagu–Chelmsford Reforms (Government of India Act, 1919)",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Which movement of 1919–24 was led by the Ali brothers?",
+"a": "Khilafat Movement",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Which INC session of 1920 approved Non-Cooperation?",
+"a": "Calcutta special session (confirmed at Nagpur)",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Who led the Bardoli Satyagraha (1928) and got the title 'Sardar'?",
+"a": "Vallabhbhai Patel",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Who led the Salt Satyagraha at Vedaranyam (Tamil Nadu)?",
+"a": "C. Rajagopalachari",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Which plan of 1940 offered dominion status, rejected by the INC?",
+"a": "August Offer",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Which mission came to India in 1942?",
+"a": "Cripps Mission",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Where in Calcutta did Gandhi stay and fast in 1947 to stop communal riots?",
+"a": "Hydari Manzil, Beliaghata",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "When did Gandhi die?",
+"a": "30 January 1948, shot by Nathuram Godse",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Who was called 'Lokmanya'?",
+"a": "Bal Gangadhar Tilak",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Which newspapers did Tilak run?",
+"a": "Kesari (Marathi) and Mahratta (English)",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Who gave the slogan 'Jai Hind'?",
+"a": "Subhas Chandra Bose (popularised by the INA)",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Who gave the slogan 'Give me blood, I will give you freedom'?",
+"a": "Subhas Chandra Bose",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Who composed 'Saare Jahan Se Achha'?",
+"a": "Muhammad Iqbal",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Where did the Royal Indian Navy mutiny of February 1946 begin?",
+"a": "On HMIS Talwar, Bombay",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Which Viceroy announced the 3 June 1947 plan for partition?",
+"a": "Lord Mountbatten",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Which Act gave India independence?",
+"a": "Indian Independence Act, 1947",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "Who integrated the princely states after 1947?",
+"a": "Sardar Vallabhbhai Patel (with V. P. Menon)",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "When was Goa freed from Portugal?",
+"a": "1961 (Operation Vijay)",
+"n": ""
+},
+{
+"tp": "Modern India & freedom struggle",
+"q": "When did Sikkim become a state of India?",
+"a": "1975",
+"n": ""
+}
+]
+}

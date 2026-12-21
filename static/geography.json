@@ -1,0 +1,894 @@
+{
+"id": "geography",
+"title": "Geography",
+"items": [
+{
+"tp": "Earth & physical geography",
+"q": "Which layer of the atmosphere is closest to the Earth?",
+"a": "Troposphere",
+"n": "All weather happens here."
+},
+{
+"tp": "Earth & physical geography",
+"q": "In which atmospheric layer is the ozone layer mostly found?",
+"a": "Stratosphere",
+"n": ""
+},
+{
+"tp": "Earth & physical geography",
+"q": "Which gas is most plentiful in the atmosphere?",
+"a": "Nitrogen (about 78%)",
+"n": "Oxygen is about 21%."
+},
+{
+"tp": "Earth & physical geography",
+"q": "Which is the largest ocean?",
+"a": "Pacific Ocean",
+"n": ""
+},
+{
+"tp": "Earth & physical geography",
+"q": "Which is the deepest point in the oceans?",
+"a": "Challenger Deep, Mariana Trench (Pacific)",
+"n": ""
+},
+{
+"tp": "Earth & physical geography",
+"q": "Which is the longest river in the world?",
+"a": "The Nile",
+"n": ""
+},
+{
+"tp": "Earth & physical geography",
+"q": "Which river carries the most water in the world?",
+"a": "The Amazon",
+"n": ""
+},
+{
+"tp": "Earth & physical geography",
+"q": "Which is the largest desert in the world (hot)?",
+"a": "The Sahara",
+"n": "Antarctica is the largest overall (cold) desert."
+},
+{
+"tp": "Earth & physical geography",
+"q": "Which is the highest mountain peak in the world?",
+"a": "Mount Everest (8,849 m)",
+"n": ""
+},
+{
+"tp": "Earth & physical geography",
+"q": "Which is the largest continent?",
+"a": "Asia",
+"n": ""
+},
+{
+"tp": "Earth & physical geography",
+"q": "Which is the smallest continent?",
+"a": "Australia",
+"n": ""
+},
+{
+"tp": "Earth & physical geography",
+"q": "Which line of latitude passes through India's middle?",
+"a": "Tropic of Cancer (23.5° N)",
+"n": "It passes through 8 states, including West Bengal."
+},
+{
+"tp": "Earth & physical geography",
+"q": "Which line is 0° longitude?",
+"a": "Prime Meridian (Greenwich)",
+"n": ""
+},
+{
+"tp": "Earth & physical geography",
+"q": "Roughly what is the International Date Line?",
+"a": "180° longitude",
+"n": ""
+},
+{
+"tp": "Earth & physical geography",
+"q": "What causes day and night?",
+"a": "Earth's rotation on its axis",
+"n": ""
+},
+{
+"tp": "Earth & physical geography",
+"q": "What causes seasons?",
+"a": "Earth's revolution round the Sun with its tilted axis",
+"n": ""
+},
+{
+"tp": "Earth & physical geography",
+"q": "On which dates are day and night equal (equinoxes)?",
+"a": "About 21 March and 23 September",
+"n": ""
+},
+{
+"tp": "Earth & physical geography",
+"q": "When is the longest day in the Northern Hemisphere?",
+"a": "21 June (summer solstice)",
+"n": ""
+},
+{
+"tp": "Earth & physical geography",
+"q": "Which is the largest planet in the Solar System?",
+"a": "Jupiter",
+"n": ""
+},
+{
+"tp": "Earth & physical geography",
+"q": "Which planet is called the Red Planet?",
+"a": "Mars",
+"n": ""
+},
+{
+"tp": "Earth & physical geography",
+"q": "Which planet is closest to the Sun?",
+"a": "Mercury",
+"n": ""
+},
+{
+"tp": "Earth & physical geography",
+"q": "Which is the hottest planet?",
+"a": "Venus",
+"n": ""
+},
+{
+"tp": "Earth & physical geography",
+"q": "Which planet has the most prominent rings?",
+"a": "Saturn",
+"n": ""
+},
+{
+"tp": "Earth & physical geography",
+"q": "What is the name of the boundary between the Earth's crust and mantle?",
+"a": "Mohorovičić (Moho) discontinuity",
+"n": ""
+},
+{
+"tp": "Earth & physical geography",
+"q": "What instrument records earthquakes?",
+"a": "Seismograph",
+"n": ""
+},
+{
+"tp": "Earth & physical geography",
+"q": "Which ocean current warms north-western Europe?",
+"a": "The Gulf Stream (North Atlantic Drift)",
+"n": ""
+},
+{
+"tp": "Earth & physical geography",
+"q": "What are the local hot, dry winds of north India in summer called?",
+"a": "Loo",
+"n": ""
+},
+{
+"tp": "Earth & physical geography",
+"q": "What is the name of tropical cyclones in the Pacific near China and Japan?",
+"a": "Typhoons",
+"n": ""
+},
+{
+"tp": "Earth & physical geography",
+"q": "Which rock type is formed by cooling of magma?",
+"a": "Igneous rock",
+"n": ""
+},
+{
+"tp": "Earth & physical geography",
+"q": "Marble is a metamorphic form of which rock?",
+"a": "Limestone",
+"n": ""
+},
+{
+"tp": "Indian geography",
+"q": "What is the standard meridian of India (IST)?",
+"a": "82.5° E, passing near Mirzapur (Prayagraj)",
+"n": ""
+},
+{
+"tp": "Indian geography",
+"q": "Which is the southernmost point of India?",
+"a": "Indira Point (Great Nicobar)",
+"n": "Kanyakumari is the southernmost point of the mainland."
+},
+{
+"tp": "Indian geography",
+"q": "India shares its longest land border with which country?",
+"a": "Bangladesh (about 4,096 km)",
+"n": ""
+},
+{
+"tp": "Indian geography",
+"q": "Which line separates India and Pakistan?",
+"a": "Radcliffe Line",
+"n": ""
+},
+{
+"tp": "Indian geography",
+"q": "Which line separates India and China in the east?",
+"a": "McMahon Line",
+"n": ""
+},
+{
+"tp": "Indian geography",
+"q": "Which line separates India and Afghanistan (PoK)?",
+"a": "Durand Line",
+"n": ""
+},
+{
+"tp": "Indian geography",
+"q": "Which strait separates India and Sri Lanka?",
+"a": "Palk Strait",
+"n": ""
+},
+{
+"tp": "Indian geography",
+"q": "Which is the highest peak in India?",
+"a": "Kangchenjunga (8,586 m)",
+"n": "Shared with Nepal; seen from Darjeeling."
+},
+{
+"tp": "Indian geography",
+"q": "Which is the highest peak of the Western Ghats?",
+"a": "Anamudi (Kerala)",
+"n": ""
+},
+{
+"tp": "Indian geography",
+"q": "Which is the highest peak of the Aravallis?",
+"a": "Guru Shikhar (Mount Abu)",
+"n": ""
+},
+{
+"tp": "Indian geography",
+"q": "Which pass connects Sikkim with Tibet?",
+"a": "Nathu La",
+"n": ""
+},
+{
+"tp": "Indian geography",
+"q": "Which pass connects Srinagar and Leh?",
+"a": "Zoji La",
+"n": ""
+},
+{
+"tp": "Indian geography",
+"q": "Which is the longest river of India?",
+"a": "The Ganga (about 2,525 km)",
+"n": ""
+},
+{
+"tp": "Indian geography",
+"q": "Where does the Ganga rise?",
+"a": "Gangotri glacier (Gaumukh), as the Bhagirathi",
+"n": ""
+},
+{
+"tp": "Indian geography",
+"q": "At which place do the Bhagirathi and Alaknanda join to form the Ganga?",
+"a": "Devprayag",
+"n": ""
+},
+{
+"tp": "Indian geography",
+"q": "Which is the longest river of peninsular India?",
+"a": "Godavari ('Dakshin Ganga')",
+"n": ""
+},
+{
+"tp": "Indian geography",
+"q": "Which two major west-flowing rivers of the peninsula flow through rift valleys?",
+"a": "Narmada and Tapti",
+"n": ""
+},
+{
+"tp": "Indian geography",
+"q": "Which river is called the 'Sorrow of Bihar'?",
+"a": "Kosi",
+"n": ""
+},
+{
+"tp": "Indian geography",
+"q": "Where is the world's largest river island, Majuli?",
+"a": "Brahmaputra, Assam",
+"n": ""
+},
+{
+"tp": "Indian geography",
+"q": "Which is the largest freshwater lake in India?",
+"a": "Wular Lake (J&K)",
+"n": ""
+},
+{
+"tp": "Indian geography",
+"q": "Which is the largest saltwater (brackish) lake in India?",
+"a": "Chilika Lake (Odisha)",
+"n": ""
+},
+{
+"tp": "Indian geography",
+"q": "Which is the highest dam in India?",
+"a": "Tehri Dam (Bhagirathi)",
+"n": ""
+},
+{
+"tp": "Indian geography",
+"q": "On which river is the Bhakra Nangal dam built?",
+"a": "Sutlej",
+"n": ""
+},
+{
+"tp": "Indian geography",
+"q": "On which river is Hirakud Dam?",
+"a": "Mahanadi",
+"n": "One of the longest earthen dams in the world."
+},
+{
+"tp": "Indian geography",
+"q": "On which river is the Sardar Sarovar Dam?",
+"a": "Narmada",
+"n": ""
+},
+{
+"tp": "Indian geography",
+"q": "Which state has the longest coastline in India?",
+"a": "Gujarat",
+"n": ""
+},
+{
+"tp": "Indian geography",
+"q": "Which is the largest state of India by area?",
+"a": "Rajasthan",
+"n": ""
+},
+{
+"tp": "Indian geography",
+"q": "Which is the most populous state?",
+"a": "Uttar Pradesh",
+"n": ""
+},
+{
+"tp": "Indian geography",
+"q": "Which is the smallest state by area?",
+"a": "Goa",
+"n": ""
+},
+{
+"tp": "Indian geography",
+"q": "Which place gets among the highest rainfall in the world?",
+"a": "Mawsynram (Meghalaya)",
+"n": ""
+},
+{
+"tp": "Indian geography",
+"q": "Which soil is best for cotton?",
+"a": "Black (regur) soil",
+"n": ""
+},
+{
+"tp": "Indian geography",
+"q": "Which soil is formed by leaching in heavy rainfall areas?",
+"a": "Laterite soil",
+"n": ""
+},
+{
+"tp": "Indian geography",
+"q": "Which state is the largest producer of tea in India?",
+"a": "Assam",
+"n": ""
+},
+{
+"tp": "Indian geography",
+"q": "Which state is the largest producer of coffee?",
+"a": "Karnataka",
+"n": ""
+},
+{
+"tp": "Indian geography",
+"q": "Which state is the largest producer of jute?",
+"a": "West Bengal",
+"n": ""
+},
+{
+"tp": "Indian geography",
+"q": "Where is India's first oil refinery (1901)?",
+"a": "Digboi, Assam",
+"n": ""
+},
+{
+"tp": "Indian geography",
+"q": "Which is India's largest coalfield by reserves?",
+"a": "Jharia (Jharkhand)",
+"n": "Raniganj in West Bengal is India's oldest coalfield (1774)."
+},
+{
+"tp": "Indian geography",
+"q": "Which national park is famous for the one-horned rhinoceros?",
+"a": "Kaziranga (Assam)",
+"n": ""
+},
+{
+"tp": "Indian geography",
+"q": "Which national park is the only home of the Asiatic lion?",
+"a": "Gir (Gujarat)",
+"n": ""
+},
+{
+"tp": "Indian geography",
+"q": "Which is India's first national park?",
+"a": "Jim Corbett (Hailey) National Park, 1936",
+"n": ""
+},
+{
+"tp": "Indian geography",
+"q": "Which monsoon gives Tamil Nadu most of its rain?",
+"a": "The North-East (retreating) monsoon",
+"n": ""
+},
+{
+"tp": "Indian geography",
+"q": "Which state has the largest forest cover by area?",
+"a": "Madhya Pradesh",
+"n": ""
+},
+{
+"tp": "Indian geography",
+"q": "Which group of islands lies in the Arabian Sea?",
+"a": "Lakshadweep",
+"n": ""
+},
+{
+"tp": "Indian geography",
+"q": "What separates the Andaman from the Nicobar Islands?",
+"a": "Ten Degree Channel",
+"n": ""
+},
+{
+"tp": "Indian geography",
+"q": "Which is India's only active volcano?",
+"a": "Barren Island (Andaman)",
+"n": ""
+},
+{
+"tp": "Indian geography",
+"q": "Which is the oldest mountain range in India?",
+"a": "The Aravallis",
+"n": ""
+},
+{
+"tp": "States, capitals & places",
+"q": "How many states and Union Territories does India have?",
+"a": "28 states and 8 Union Territories",
+"n": ""
+},
+{
+"tp": "States, capitals & places",
+"q": "Which is the capital of Arunachal Pradesh?",
+"a": "Itanagar",
+"n": ""
+},
+{
+"tp": "States, capitals & places",
+"q": "Which is the capital of Assam?",
+"a": "Dispur",
+"n": ""
+},
+{
+"tp": "States, capitals & places",
+"q": "Which is the capital of Meghalaya?",
+"a": "Shillong",
+"n": ""
+},
+{
+"tp": "States, capitals & places",
+"q": "Which is the capital of Mizoram?",
+"a": "Aizawl",
+"n": ""
+},
+{
+"tp": "States, capitals & places",
+"q": "Which is the capital of Nagaland?",
+"a": "Kohima",
+"n": ""
+},
+{
+"tp": "States, capitals & places",
+"q": "Which is the capital of Manipur?",
+"a": "Imphal",
+"n": ""
+},
+{
+"tp": "States, capitals & places",
+"q": "Which is the capital of Tripura?",
+"a": "Agartala",
+"n": ""
+},
+{
+"tp": "States, capitals & places",
+"q": "Which is the capital of Sikkim?",
+"a": "Gangtok",
+"n": ""
+},
+{
+"tp": "States, capitals & places",
+"q": "Which is the capital of Jharkhand?",
+"a": "Ranchi",
+"n": ""
+},
+{
+"tp": "States, capitals & places",
+"q": "Which is the capital of Chhattisgarh?",
+"a": "Raipur (Nava Raipur being developed)",
+"n": ""
+},
+{
+"tp": "States, capitals & places",
+"q": "Which is the capital of Uttarakhand?",
+"a": "Dehradun (Gairsain is the summer capital)",
+"n": ""
+},
+{
+"tp": "States, capitals & places",
+"q": "Which is the capital of Odisha?",
+"a": "Bhubaneswar",
+"n": ""
+},
+{
+"tp": "States, capitals & places",
+"q": "Which city is the common capital of Punjab and Haryana?",
+"a": "Chandigarh",
+"n": ""
+},
+{
+"tp": "States, capitals & places",
+"q": "Which is the capital of Andhra Pradesh?",
+"a": "Amaravati",
+"n": "Made the sole capital by a 2026 law."
+},
+{
+"tp": "States, capitals & places",
+"q": "Which is the capital of Telangana?",
+"a": "Hyderabad",
+"n": ""
+},
+{
+"tp": "States, capitals & places",
+"q": "Which is the capital of Goa?",
+"a": "Panaji",
+"n": ""
+},
+{
+"tp": "States, capitals & places",
+"q": "What are the capitals of Jammu and Kashmir UT?",
+"a": "Srinagar (summer) and Jammu (winter)",
+"n": ""
+},
+{
+"tp": "States, capitals & places",
+"q": "Which is the capital of Ladakh UT?",
+"a": "Leh",
+"n": ""
+},
+{
+"tp": "States, capitals & places",
+"q": "Which is the capital of the Andaman and Nicobar Islands?",
+"a": "Sri Vijaya Puram (formerly Port Blair)",
+"n": ""
+},
+{
+"tp": "States, capitals & places",
+"q": "Which is the capital of Lakshadweep?",
+"a": "Kavaratti",
+"n": ""
+},
+{
+"tp": "States, capitals & places",
+"q": "When was Telangana formed?",
+"a": "2 June 2014",
+"n": ""
+},
+{
+"tp": "States, capitals & places",
+"q": "Which three states were formed in 2000?",
+"a": "Chhattisgarh, Uttarakhand and Jharkhand",
+"n": ""
+},
+{
+"tp": "States, capitals & places",
+"q": "Which city is called the 'Pink City'?",
+"a": "Jaipur",
+"n": ""
+},
+{
+"tp": "States, capitals & places",
+"q": "Which city is called the 'City of Joy'?",
+"a": "Kolkata",
+"n": ""
+},
+{
+"tp": "States, capitals & places",
+"q": "Which city is called the 'Silicon Valley of India'?",
+"a": "Bengaluru",
+"n": ""
+},
+{
+"tp": "States, capitals & places",
+"q": "Which city is called the 'Manchester of India'?",
+"a": "Ahmedabad",
+"n": ""
+},
+{
+"tp": "States, capitals & places",
+"q": "Which city is called the 'City of Lakes'?",
+"a": "Udaipur",
+"n": ""
+},
+{
+"tp": "States, capitals & places",
+"q": "Which state is called the 'Land of Five Rivers'?",
+"a": "Punjab",
+"n": ""
+},
+{
+"tp": "States, capitals & places",
+"q": "Which state is called 'God's Own Country'?",
+"a": "Kerala",
+"n": ""
+},
+{
+"tp": "States, capitals & places",
+"q": "Which is India's largest major port by cargo handled?",
+"a": "Deendayal Port (Kandla), Gujarat",
+"n": "Mundra is the largest private port."
+},
+{
+"tp": "States, capitals & places",
+"q": "Which port is India's only major riverine port?",
+"a": "Kolkata (Syama Prasad Mookerjee Port)",
+"n": ""
+},
+{
+"tp": "States, capitals & places",
+"q": "Which is India's first deep-water container transshipment port?",
+"a": "Vizhinjam (Kerala)",
+"n": ""
+},
+{
+"tp": "States, capitals & places",
+"q": "Which is India's longest national highway?",
+"a": "NH 44 (Srinagar to Kanyakumari)",
+"n": ""
+},
+{
+"tp": "States, capitals & places",
+"q": "Which is India's longest railway platform?",
+"a": "Hubballi (Sri Siddharoodha Swamiji), Karnataka",
+"n": ""
+},
+{
+"tp": "States, capitals & places",
+"q": "Which is India's longest river bridge?",
+"a": "Bhupen Hazarika (Dhola–Sadiya) Bridge, Assam",
+"n": ""
+},
+{
+"tp": "States, capitals & places",
+"q": "Which is India's longest sea bridge?",
+"a": "Atal Setu (Mumbai Trans Harbour Link)",
+"n": ""
+},
+{
+"tp": "States, capitals & places",
+"q": "Where is the Statue of Unity?",
+"a": "Kevadia (Ekta Nagar), Gujarat",
+"n": "The world's tallest statue, 182 m."
+},
+{
+"tp": "States, capitals & places",
+"q": "Which is the world's highest railway bridge?",
+"a": "Chenab Bridge (J&K)",
+"n": ""
+},
+{
+"tp": "World geography",
+"q": "Which is the capital of Bangladesh?",
+"a": "Dhaka; currency taka",
+"n": ""
+},
+{
+"tp": "World geography",
+"q": "Which is the capital of Nepal?",
+"a": "Kathmandu; currency Nepalese rupee",
+"n": ""
+},
+{
+"tp": "World geography",
+"q": "Which is the capital of Bhutan?",
+"a": "Thimphu; currency ngultrum",
+"n": ""
+},
+{
+"tp": "World geography",
+"q": "Which is the capital of Sri Lanka (administrative)?",
+"a": "Sri Jayawardenepura Kotte (Colombo is commercial)",
+"n": ""
+},
+{
+"tp": "World geography",
+"q": "Which is the capital of Myanmar?",
+"a": "Naypyidaw",
+"n": ""
+},
+{
+"tp": "World geography",
+"q": "Which is the capital of Afghanistan?",
+"a": "Kabul",
+"n": ""
+},
+{
+"tp": "World geography",
+"q": "Which is the capital of the Maldives?",
+"a": "Malé",
+"n": ""
+},
+{
+"tp": "World geography",
+"q": "Which is the capital of Australia?",
+"a": "Canberra",
+"n": ""
+},
+{
+"tp": "World geography",
+"q": "Which is the capital of Canada?",
+"a": "Ottawa",
+"n": ""
+},
+{
+"tp": "World geography",
+"q": "Which is the capital of Brazil?",
+"a": "Brasília",
+"n": ""
+},
+{
+"tp": "World geography",
+"q": "Which is the capital of Japan, and its currency?",
+"a": "Tokyo; yen",
+"n": ""
+},
+{
+"tp": "World geography",
+"q": "What is the currency of China?",
+"a": "Renminbi (yuan)",
+"n": ""
+},
+{
+"tp": "World geography",
+"q": "What is the currency of Russia?",
+"a": "Rouble",
+"n": ""
+},
+{
+"tp": "World geography",
+"q": "What is the currency of the UK?",
+"a": "Pound sterling",
+"n": ""
+},
+{
+"tp": "World geography",
+"q": "What is the currency of most of the European Union?",
+"a": "Euro",
+"n": ""
+},
+{
+"tp": "World geography",
+"q": "Which country is called the 'Land of the Rising Sun'?",
+"a": "Japan",
+"n": ""
+},
+{
+"tp": "World geography",
+"q": "Which country is called the 'Land of the Midnight Sun'?",
+"a": "Norway",
+"n": ""
+},
+{
+"tp": "World geography",
+"q": "Which country is called the 'Land of Thunder Dragon'?",
+"a": "Bhutan",
+"n": ""
+},
+{
+"tp": "World geography",
+"q": "Which is the largest country by area?",
+"a": "Russia",
+"n": ""
+},
+{
+"tp": "World geography",
+"q": "Which is the most populous country?",
+"a": "India (since 2023)",
+"n": ""
+},
+{
+"tp": "World geography",
+"q": "Which is the smallest country?",
+"a": "Vatican City",
+"n": ""
+},
+{
+"tp": "World geography",
+"q": "Which strait separates Asia and North America?",
+"a": "Bering Strait",
+"n": ""
+},
+{
+"tp": "World geography",
+"q": "Which canal connects the Mediterranean and the Red Sea?",
+"a": "Suez Canal",
+"n": ""
+},
+{
+"tp": "World geography",
+"q": "Which canal connects the Atlantic and Pacific Oceans?",
+"a": "Panama Canal",
+"n": ""
+},
+{
+"tp": "World geography",
+"q": "Which is the largest coral reef system?",
+"a": "Great Barrier Reef (Australia)",
+"n": ""
+},
+{
+"tp": "World geography",
+"q": "Which is the largest lake in the world?",
+"a": "Caspian Sea",
+"n": "The largest freshwater lake by area is Lake Superior."
+},
+{
+"tp": "World geography",
+"q": "Which is the deepest lake?",
+"a": "Lake Baikal (Russia)",
+"n": ""
+},
+{
+"tp": "World geography",
+"q": "Which is the highest waterfall?",
+"a": "Angel Falls (Venezuela)",
+"n": ""
+},
+{
+"tp": "World geography",
+"q": "Which is the longest mountain range?",
+"a": "The Andes",
+"n": ""
+},
+{
+"tp": "World geography",
+"q": "Which desert lies in India and Pakistan?",
+"a": "Thar Desert",
+"n": ""
+},
+{
+"tp": "World geography",
+"q": "Which river flows through Baghdad?",
+"a": "Tigris",
+"n": ""
+},
+{
+"tp": "World geography",
+"q": "Which river does Egypt depend on?",
+"a": "Nile",
+"n": ""
+},
+{
+"tp": "World geography",
+"q": "Which country has the most time zones?",
+"a": "France (because of overseas territories)",
+"n": ""
+}
+]
+}

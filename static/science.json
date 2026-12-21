@@ -1,0 +1,954 @@
+{
+"id": "science",
+"title": "Science",
+"items": [
+{
+"tp": "Physics",
+"q": "What is the SI unit of force?",
+"a": "Newton",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "What is the SI unit of energy (work)?",
+"a": "Joule",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "What is the SI unit of power?",
+"a": "Watt",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "What is the SI unit of pressure?",
+"a": "Pascal",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "What is the SI unit of electric current?",
+"a": "Ampere",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "What is the SI unit of electrical resistance?",
+"a": "Ohm",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "What is the SI unit of frequency?",
+"a": "Hertz",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "What is the SI unit of temperature?",
+"a": "Kelvin",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "At what temperature are the Celsius and Fahrenheit readings equal?",
+"a": "−40°",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "What is the speed of light in vacuum?",
+"a": "About 3 × 10⁸ m/s",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "In which medium does sound travel fastest: solid, liquid or gas?",
+"a": "Solid",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "What is the approximate speed of sound in air?",
+"a": "About 343 m/s (at 20°C)",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "Which law says every action has an equal and opposite reaction?",
+"a": "Newton's third law of motion",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "Why does a body feel lighter in water?",
+"a": "Upthrust (buoyancy) — Archimedes' principle",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "What is the value of acceleration due to gravity on Earth?",
+"a": "About 9.8 m/s²",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "Where is a body's weight zero?",
+"a": "At the centre of the Earth",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "Which lens is used to correct short-sightedness (myopia)?",
+"a": "Concave lens",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "Which lens corrects long-sightedness (hypermetropia)?",
+"a": "Convex lens",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "Which mirror is used as a rear-view mirror in vehicles?",
+"a": "Convex mirror",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "Which mirror is used by dentists and in torches?",
+"a": "Concave mirror",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "Why does the sky look blue?",
+"a": "Scattering of sunlight by air molecules (Rayleigh scattering)",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "Which phenomenon causes a rainbow?",
+"a": "Dispersion, refraction and total internal reflection of light in raindrops",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "Which phenomenon makes diamonds sparkle?",
+"a": "Total internal reflection",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "What device converts AC to DC?",
+"a": "Rectifier",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "What does a transformer change?",
+"a": "AC voltage",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "Which device converts mechanical energy into electrical energy?",
+"a": "Generator (dynamo)",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "Which device measures electric current?",
+"a": "Ammeter",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "Which instrument measures atmospheric pressure?",
+"a": "Barometer",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "Which instrument measures relative humidity?",
+"a": "Hygrometer",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "Which instrument measures the density of milk?",
+"a": "Lactometer",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "What does an odometer measure?",
+"a": "Distance travelled by a vehicle",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "What is the unit of sound intensity?",
+"a": "Decibel (dB)",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "Which waves are used in SONAR?",
+"a": "Ultrasonic waves",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "Above what frequency is sound called ultrasonic?",
+"a": "20,000 Hz",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "Who discovered the laws of planetary motion?",
+"a": "Johannes Kepler",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "Who discovered X-rays?",
+"a": "Wilhelm Röntgen",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "Who discovered radioactivity?",
+"a": "Henri Becquerel",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "Who discovered the electron?",
+"a": "J. J. Thomson",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "Who discovered the neutron?",
+"a": "James Chadwick",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "Who gave the theory of relativity?",
+"a": "Albert Einstein",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "Which Indian won the Nobel Prize in Physics in 1930?",
+"a": "C. V. Raman, for the Raman effect",
+"n": "National Science Day, 28 February, marks the discovery."
+},
+{
+"tp": "Physics",
+"q": "Which Kolkata scientist invented the crescograph?",
+"a": "Jagadish Chandra Bose",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "With which scientist is the 'Bose–Einstein statistics' linked?",
+"a": "Satyendra Nath Bose",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "What is the main fuel in nuclear power reactors in India?",
+"a": "Uranium",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "Which process powers the Sun?",
+"a": "Nuclear fusion",
+"n": ""
+},
+{
+"tp": "Physics",
+"q": "What is heavy water?",
+"a": "Deuterium oxide (D₂O)",
+"n": "Used as a moderator in reactors."
+},
+{
+"tp": "Chemistry",
+"q": "What is the chemical formula of water?",
+"a": "H₂O",
+"n": ""
+},
+{
+"tp": "Chemistry",
+"q": "What is the chemical name of common salt?",
+"a": "Sodium chloride (NaCl)",
+"n": ""
+},
+{
+"tp": "Chemistry",
+"q": "What is the chemical name of baking soda?",
+"a": "Sodium bicarbonate (NaHCO₃)",
+"n": ""
+},
+{
+"tp": "Chemistry",
+"q": "What is the chemical name of washing soda?",
+"a": "Sodium carbonate (Na₂CO₃·10H₂O)",
+"n": ""
+},
+{
+"tp": "Chemistry",
+"q": "What is the chemical name of bleaching powder?",
+"a": "Calcium oxychloride",
+"n": ""
+},
+{
+"tp": "Chemistry",
+"q": "What is plaster of Paris?",
+"a": "Calcium sulphate hemihydrate",
+"n": ""
+},
+{
+"tp": "Chemistry",
+"q": "What is the chemical name of quicklime?",
+"a": "Calcium oxide (CaO)",
+"n": ""
+},
+{
+"tp": "Chemistry",
+"q": "Which gas is called 'laughing gas'?",
+"a": "Nitrous oxide (N₂O)",
+"n": ""
+},
+{
+"tp": "Chemistry",
+"q": "Which gas is mainly found in natural gas / CNG?",
+"a": "Methane",
+"n": ""
+},
+{
+"tp": "Chemistry",
+"q": "Which gas is mainly in LPG?",
+"a": "Butane (with propane)",
+"n": ""
+},
+{
+"tp": "Chemistry",
+"q": "Which gas is added to LPG to detect leaks by smell?",
+"a": "Ethyl mercaptan",
+"n": ""
+},
+{
+"tp": "Chemistry",
+"q": "Which gas caused the Bhopal gas tragedy (1984)?",
+"a": "Methyl isocyanate (MIC)",
+"n": ""
+},
+{
+"tp": "Chemistry",
+"q": "Which gas is used in fire extinguishers?",
+"a": "Carbon dioxide",
+"n": ""
+},
+{
+"tp": "Chemistry",
+"q": "Which is the lightest gas?",
+"a": "Hydrogen",
+"n": ""
+},
+{
+"tp": "Chemistry",
+"q": "Which noble gas is used in advertising lights?",
+"a": "Neon",
+"n": ""
+},
+{
+"tp": "Chemistry",
+"q": "Which metal is liquid at room temperature?",
+"a": "Mercury",
+"n": ""
+},
+{
+"tp": "Chemistry",
+"q": "Which non-metal is liquid at room temperature?",
+"a": "Bromine",
+"n": ""
+},
+{
+"tp": "Chemistry",
+"q": "Which is the hardest natural substance?",
+"a": "Diamond",
+"n": ""
+},
+{
+"tp": "Chemistry",
+"q": "Diamond and graphite are forms of which element?",
+"a": "Carbon",
+"n": ""
+},
+{
+"tp": "Chemistry",
+"q": "Which is the most abundant element in the Earth's crust?",
+"a": "Oxygen",
+"n": "The most abundant metal is aluminium."
+},
+{
+"tp": "Chemistry",
+"q": "What is the pH of pure water?",
+"a": "7",
+"n": ""
+},
+{
+"tp": "Chemistry",
+"q": "A pH below 7 means the solution is what?",
+"a": "Acidic",
+"n": ""
+},
+{
+"tp": "Chemistry",
+"q": "Which acid is in the human stomach?",
+"a": "Hydrochloric acid",
+"n": ""
+},
+{
+"tp": "Chemistry",
+"q": "Which acid is found in vinegar?",
+"a": "Acetic acid",
+"n": ""
+},
+{
+"tp": "Chemistry",
+"q": "Which acid is found in lemons?",
+"a": "Citric acid",
+"n": ""
+},
+{
+"tp": "Chemistry",
+"q": "Which acid causes the sting of ants?",
+"a": "Formic acid",
+"n": ""
+},
+{
+"tp": "Chemistry",
+"q": "Which acid is in car batteries?",
+"a": "Sulphuric acid",
+"n": ""
+},
+{
+"tp": "Chemistry",
+"q": "Brass is an alloy of which metals?",
+"a": "Copper and zinc",
+"n": ""
+},
+{
+"tp": "Chemistry",
+"q": "Bronze is an alloy of which metals?",
+"a": "Copper and tin",
+"n": ""
+},
+{
+"tp": "Chemistry",
+"q": "Stainless steel contains iron, carbon and which main metals?",
+"a": "Chromium and nickel",
+"n": ""
+},
+{
+"tp": "Chemistry",
+"q": "Which metal is used for galvanising iron?",
+"a": "Zinc",
+"n": ""
+},
+{
+"tp": "Chemistry",
+"q": "Rusting of iron needs what?",
+"a": "Oxygen and moisture",
+"n": ""
+},
+{
+"tp": "Chemistry",
+"q": "Who created the modern periodic table based on atomic number?",
+"a": "Henry Moseley",
+"n": "Mendeleev made the first periodic table."
+},
+{
+"tp": "Chemistry",
+"q": "What is the atomic number of carbon?",
+"a": "6",
+"n": ""
+},
+{
+"tp": "Chemistry",
+"q": "Which particle has no charge?",
+"a": "Neutron",
+"n": ""
+},
+{
+"tp": "Chemistry",
+"q": "Which vitamin's chemical name is ascorbic acid?",
+"a": "Vitamin C",
+"n": ""
+},
+{
+"tp": "Chemistry",
+"q": "What is dry ice?",
+"a": "Solid carbon dioxide",
+"n": ""
+},
+{
+"tp": "Chemistry",
+"q": "Which gas is responsible for ozone layer depletion?",
+"a": "Chlorofluorocarbons (CFCs)",
+"n": ""
+},
+{
+"tp": "Chemistry",
+"q": "Which gas is the main cause of acid rain?",
+"a": "Sulphur dioxide (and nitrogen oxides)",
+"n": ""
+},
+{
+"tp": "Chemistry",
+"q": "Which Indian chemist founded Bengal Chemicals and wrote 'A History of Hindu Chemistry'?",
+"a": "Acharya Prafulla Chandra Ray",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "Who is called the father of biology?",
+"a": "Aristotle",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "Which is called the powerhouse of the cell?",
+"a": "Mitochondria",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "Which cell organelle makes proteins?",
+"a": "Ribosome",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "Who discovered the cell?",
+"a": "Robert Hooke (1665)",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "Who discovered penicillin?",
+"a": "Alexander Fleming (1928)",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "Who discovered the vaccine for smallpox?",
+"a": "Edward Jenner",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "Who developed the polio vaccine (injectable)?",
+"a": "Jonas Salk",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "Who gave the theory of evolution by natural selection?",
+"a": "Charles Darwin",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "Who is called the father of genetics?",
+"a": "Gregor Mendel",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "Which is the largest organ of the human body?",
+"a": "Skin",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "Which is the largest gland in the human body?",
+"a": "Liver",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "Which is the smallest bone in the human body?",
+"a": "Stapes (in the ear)",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "Which is the longest bone in the human body?",
+"a": "Femur (thigh bone)",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "How many bones does an adult human have?",
+"a": "206",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "What is the normal human body temperature?",
+"a": "37°C (98.6°F)",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "Which blood group is the universal donor?",
+"a": "O negative",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "Which blood group is the universal recipient?",
+"a": "AB positive",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "Who discovered blood groups?",
+"a": "Karl Landsteiner",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "Which blood cells fight infection?",
+"a": "White blood cells (leucocytes)",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "Which pigment carries oxygen in blood?",
+"a": "Haemoglobin",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "Which organ makes insulin?",
+"a": "Pancreas (islets of Langerhans)",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "Lack of insulin causes which disease?",
+"a": "Diabetes mellitus",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "Lack of iodine causes which disease?",
+"a": "Goitre",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "Lack of vitamin A causes which disease?",
+"a": "Night blindness",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "Lack of vitamin C causes which disease?",
+"a": "Scurvy",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "Lack of vitamin D causes which disease in children?",
+"a": "Rickets",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "Lack of vitamin B1 (thiamine) causes which disease?",
+"a": "Beriberi",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "Which vitamin helps blood clot?",
+"a": "Vitamin K",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "Which disease is caused by the Plasmodium parasite?",
+"a": "Malaria",
+"n": "Spread by the female Anopheles mosquito."
+},
+{
+"tp": "Biology & health",
+"q": "Which mosquito spreads dengue?",
+"a": "Aedes aegypti",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "Which disease is caused by Mycobacterium tuberculosis?",
+"a": "Tuberculosis",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "Which disease does the BCG vaccine prevent?",
+"a": "Tuberculosis",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "Which virus causes AIDS?",
+"a": "HIV",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "Which disease is caused by Vibrio cholerae?",
+"a": "Cholera",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "Which kind of organism causes typhoid?",
+"a": "A bacterium (Salmonella typhi)",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "Which gland is called the master gland?",
+"a": "Pituitary gland",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "What is the functional unit of the kidney?",
+"a": "Nephron",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "How many chambers does the human heart have?",
+"a": "Four",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "Which part of the brain controls balance?",
+"a": "Cerebellum",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "In which process do plants make food using sunlight?",
+"a": "Photosynthesis",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "Which pigment makes leaves green?",
+"a": "Chlorophyll",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "Which part of the plant takes in water?",
+"a": "Roots (root hairs)",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "Which plant hormone promotes cell elongation?",
+"a": "Auxin",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "Which is the national animal of India?",
+"a": "Tiger",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "Which is the national aquatic animal of India?",
+"a": "Ganges river dolphin",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "Which is the national bird of India?",
+"a": "Peacock (Indian peafowl)",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "Which is the national tree of India?",
+"a": "Banyan",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "Which is the largest mammal?",
+"a": "Blue whale",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "Which is the fastest land animal?",
+"a": "Cheetah",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "What does DNA stand for?",
+"a": "Deoxyribonucleic acid",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "Who described the double-helix structure of DNA?",
+"a": "James Watson and Francis Crick (1953)",
+"n": ""
+},
+{
+"tp": "Biology & health",
+"q": "Which Indian-born scientist won the Nobel Prize in 1968 for work on the genetic code?",
+"a": "Har Gobind Khorana",
+"n": ""
+},
+{
+"tp": "Computers & technology",
+"q": "Who is called the father of the computer?",
+"a": "Charles Babbage",
+"n": ""
+},
+{
+"tp": "Computers & technology",
+"q": "What does CPU stand for?",
+"a": "Central Processing Unit",
+"n": ""
+},
+{
+"tp": "Computers & technology",
+"q": "What does RAM stand for?",
+"a": "Random Access Memory",
+"n": ""
+},
+{
+"tp": "Computers & technology",
+"q": "Which memory keeps data when the power is off?",
+"a": "ROM / non-volatile memory (e.g. hard disk, SSD)",
+"n": ""
+},
+{
+"tp": "Computers & technology",
+"q": "How many bits make a byte?",
+"a": "8",
+"n": ""
+},
+{
+"tp": "Computers & technology",
+"q": "What does 'www' stand for?",
+"a": "World Wide Web",
+"n": ""
+},
+{
+"tp": "Computers & technology",
+"q": "Who invented the World Wide Web?",
+"a": "Tim Berners-Lee",
+"n": ""
+},
+{
+"tp": "Computers & technology",
+"q": "What does URL stand for?",
+"a": "Uniform Resource Locator",
+"n": ""
+},
+{
+"tp": "Computers & technology",
+"q": "What does HTML stand for?",
+"a": "HyperText Markup Language",
+"n": ""
+},
+{
+"tp": "Computers & technology",
+"q": "What does PDF stand for?",
+"a": "Portable Document Format",
+"n": ""
+},
+{
+"tp": "Computers & technology",
+"q": "Which is India's first indigenous supercomputer?",
+"a": "PARAM 8000 (C-DAC, 1991)",
+"n": ""
+},
+{
+"tp": "Computers & technology",
+"q": "When was ISRO set up?",
+"a": "15 August 1969",
+"n": "Founder: Vikram Sarabhai."
+},
+{
+"tp": "Computers & technology",
+"q": "What was India's first satellite?",
+"a": "Aryabhata (1975)",
+"n": ""
+},
+{
+"tp": "Computers & technology",
+"q": "Which was India's first mission to Mars?",
+"a": "Mangalyaan (Mars Orbiter Mission), 2013",
+"n": ""
+},
+{
+"tp": "Computers & technology",
+"q": "Which mission made India the first to land near the Moon's south pole?",
+"a": "Chandrayaan-3 (23 August 2023)",
+"n": ""
+},
+{
+"tp": "Computers & technology",
+"q": "Who was the first Indian in space?",
+"a": "Rakesh Sharma (1984)",
+"n": ""
+},
+{
+"tp": "Computers & technology",
+"q": "Where is India's main satellite launch centre?",
+"a": "Satish Dhawan Space Centre, Sriharikota",
+"n": ""
+},
+{
+"tp": "Computers & technology",
+"q": "What is NavIC?",
+"a": "India's own satellite navigation system",
+"n": ""
+},
+{
+"tp": "Computers & technology",
+"q": "Who is called the 'Missile Man of India'?",
+"a": "Dr A. P. J. Abdul Kalam",
+"n": ""
+},
+{
+"tp": "Computers & technology",
+"q": "Which keyboard shortcut copies text in most programs?",
+"a": "Ctrl + C",
+"n": ""
+}
+]
+}

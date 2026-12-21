@@ -1,0 +1,954 @@
+{
+"id": "westbengal",
+"title": "West Bengal",
+"items": [
+{
+"tp": "West Bengal: land & rivers",
+"q": "How many districts does West Bengal have?",
+"a": "23",
+"n": "Five more were proposed in the 2026–27 budget."
+},
+{
+"tp": "West Bengal: land & rivers",
+"q": "Which is West Bengal's largest district by area?",
+"a": "South 24 Parganas",
+"n": ""
+},
+{
+"tp": "West Bengal: land & rivers",
+"q": "Which is West Bengal's smallest district by area?",
+"a": "Kolkata",
+"n": ""
+},
+{
+"tp": "West Bengal: land & rivers",
+"q": "Which is West Bengal's most populous district?",
+"a": "North 24 Parganas",
+"n": ""
+},
+{
+"tp": "West Bengal: land & rivers",
+"q": "What was West Bengal's population rank in Census 2011?",
+"a": "4th (about 9.13 crore)",
+"n": ""
+},
+{
+"tp": "West Bengal: land & rivers",
+"q": "West Bengal is second in India in which population measure (Census 2011)?",
+"a": "Population density (1,028 per sq km), after Bihar",
+"n": ""
+},
+{
+"tp": "West Bengal: land & rivers",
+"q": "What is West Bengal's area?",
+"a": "About 88,752 sq km",
+"n": ""
+},
+{
+"tp": "West Bengal: land & rivers",
+"q": "Which three countries border West Bengal?",
+"a": "Bangladesh, Nepal and Bhutan",
+"n": ""
+},
+{
+"tp": "West Bengal: land & rivers",
+"q": "Which five Indian states border West Bengal?",
+"a": "Sikkim, Assam, Bihar, Jharkhand and Odisha",
+"n": ""
+},
+{
+"tp": "West Bengal: land & rivers",
+"q": "Which is the highest peak in West Bengal?",
+"a": "Sandakphu (3,636 m), on the Singalila ridge",
+"n": ""
+},
+{
+"tp": "West Bengal: land & rivers",
+"q": "What is the narrow strip near Siliguri linking the North-East to the rest of India called?",
+"a": "Siliguri Corridor ('Chicken's Neck')",
+"n": ""
+},
+{
+"tp": "West Bengal: land & rivers",
+"q": "Into which two main channels does the Ganga split at Farakka?",
+"a": "The Hooghly (Bhagirathi) in India and the Padma in Bangladesh",
+"n": ""
+},
+{
+"tp": "West Bengal: land & rivers",
+"q": "In which district is Farakka Barrage, commissioned in 1975?",
+"a": "Murshidabad",
+"n": ""
+},
+{
+"tp": "West Bengal: land & rivers",
+"q": "Why was Farakka Barrage built?",
+"a": "To divert water into the Hooghly and keep Kolkata Port navigable",
+"n": ""
+},
+{
+"tp": "West Bengal: land & rivers",
+"q": "Which river was called the 'Sorrow of Bengal'?",
+"a": "Damodar",
+"n": ""
+},
+{
+"tp": "West Bengal: land & rivers",
+"q": "On which American model was the Damodar Valley Corporation (1948) based?",
+"a": "Tennessee Valley Authority (TVA)",
+"n": ""
+},
+{
+"tp": "West Bengal: land & rivers",
+"q": "Name the DVC dams.",
+"a": "Tilaiya, Konar, Maithon and Panchet",
+"n": "Maithon is on the Barakar; Panchet on the Damodar."
+},
+{
+"tp": "West Bengal: land & rivers",
+"q": "On which river is Mukutmanipur dam (Bankura)?",
+"a": "Kangsabati (and Kumari)",
+"n": ""
+},
+{
+"tp": "West Bengal: land & rivers",
+"q": "On which river is the Massanjore (Canada) Dam?",
+"a": "Mayurakshi",
+"n": "It is in Jharkhand but serves Birbhum."
+},
+{
+"tp": "West Bengal: land & rivers",
+"q": "Where is the Teesta barrage?",
+"a": "Gajoldoba (Jalpaiguri)",
+"n": ""
+},
+{
+"tp": "West Bengal: land & rivers",
+"q": "Which river is the main river of North Bengal, rising in Sikkim?",
+"a": "Teesta",
+"n": ""
+},
+{
+"tp": "West Bengal: land & rivers",
+"q": "Which border river between India and Bangladesh flows through North 24 Parganas?",
+"a": "Ichamati",
+"n": ""
+},
+{
+"tp": "West Bengal: land & rivers",
+"q": "What are the foothill plains of north Bengal called?",
+"a": "Terai (west) and Dooars (east)",
+"n": ""
+},
+{
+"tp": "West Bengal: land & rivers",
+"q": "Which coalfield in West Bengal is India's oldest (mining from 1774)?",
+"a": "Raniganj",
+"n": ""
+},
+{
+"tp": "West Bengal: land & rivers",
+"q": "Where was India's first jute mill set up in 1855?",
+"a": "Rishra (Hooghly)",
+"n": ""
+},
+{
+"tp": "West Bengal: land & rivers",
+"q": "What are West Bengal's two Ramsar sites (before 2026)?",
+"a": "East Kolkata Wetlands (2002) and Sundarban Wetland (2019)",
+"n": ""
+},
+{
+"tp": "West Bengal: land & rivers",
+"q": "What are the pre-monsoon thunderstorms of Bengal called?",
+"a": "Kalbaisakhi",
+"n": ""
+},
+{
+"tp": "West Bengal: land & rivers",
+"q": "Which forest in West Bengal is the world's largest mangrove forest (shared with Bangladesh)?",
+"a": "Sundarbans",
+"n": ""
+},
+{
+"tp": "West Bengal: land & rivers",
+"q": "When was Sundarbans National Park declared a UNESCO World Heritage Site?",
+"a": "1987",
+"n": ""
+},
+{
+"tp": "West Bengal: land & rivers",
+"q": "Which mangrove tree gives the Sundarbans its name?",
+"a": "Sundari (Heritiera fomes)",
+"n": ""
+},
+{
+"tp": "West Bengal: land & rivers",
+"q": "Which national park in Alipurduar is known for the one-horned rhino?",
+"a": "Jaldapara National Park",
+"n": ""
+},
+{
+"tp": "West Bengal: land & rivers",
+"q": "Which national park in Jalpaiguri district is known for rhinos and bison?",
+"a": "Gorumara National Park",
+"n": ""
+},
+{
+"tp": "West Bengal: land & rivers",
+"q": "How many national parks does West Bengal have?",
+"a": "Six: Sundarban, Jaldapara, Gorumara, Buxa, Neora Valley and Singalila",
+"n": ""
+},
+{
+"tp": "West Bengal: land & rivers",
+"q": "What are West Bengal's two tiger reserves?",
+"a": "Sundarban and Buxa",
+"n": ""
+},
+{
+"tp": "West Bengal: land & rivers",
+"q": "Which is West Bengal's state animal?",
+"a": "Fishing cat",
+"n": ""
+},
+{
+"tp": "West Bengal: land & rivers",
+"q": "Which is West Bengal's state bird?",
+"a": "White-throated kingfisher",
+"n": ""
+},
+{
+"tp": "West Bengal: land & rivers",
+"q": "Which is West Bengal's state flower?",
+"a": "Night-flowering jasmine (Shiuli / Parijat)",
+"n": ""
+},
+{
+"tp": "West Bengal: land & rivers",
+"q": "Which is West Bengal's state tree?",
+"a": "Chhatim (Alstonia scholaris)",
+"n": ""
+},
+{
+"tp": "West Bengal: land & rivers",
+"q": "Which hill town is called the 'Land of White Orchids'?",
+"a": "Kurseong",
+"n": ""
+},
+{
+"tp": "West Bengal: land & rivers",
+"q": "Which was India's first product to get a GI tag (2004)?",
+"a": "Darjeeling tea",
+"n": ""
+},
+{
+"tp": "West Bengal: land & rivers",
+"q": "Which toy train is a UNESCO World Heritage Site (1999)?",
+"a": "Darjeeling Himalayan Railway",
+"n": ""
+},
+{
+"tp": "West Bengal: land & rivers",
+"q": "Which is the major port of Kolkata now named after?",
+"a": "Syama Prasad Mookerjee (Syama Prasad Mookerjee Port)",
+"n": "Haldia Dock Complex is part of it."
+},
+{
+"tp": "West Bengal: land & rivers",
+"q": "Where is the Chittaranjan Locomotive Works (1950)?",
+"a": "Chittaranjan, Paschim Bardhaman",
+"n": ""
+},
+{
+"tp": "West Bengal: land & rivers",
+"q": "With which country's help was the Durgapur Steel Plant built?",
+"a": "Britain",
+"n": ""
+},
+{
+"tp": "West Bengal: land & rivers",
+"q": "Where is IISCO steel plant?",
+"a": "Burnpur (Asansol)",
+"n": ""
+},
+{
+"tp": "West Bengal: land & rivers",
+"q": "Where is the Kazi Nazrul Islam Airport?",
+"a": "Andal, near Durgapur",
+"n": "India's first private airport city."
+},
+{
+"tp": "West Bengal: land & rivers",
+"q": "Which airport serves Siliguri and Darjeeling?",
+"a": "Bagdogra",
+"n": ""
+},
+{
+"tp": "West Bengal: land & rivers",
+"q": "What are the two official languages of West Bengal's Darjeeling hills?",
+"a": "Bengali and Nepali",
+"n": ""
+},
+{
+"tp": "West Bengal: land & rivers",
+"q": "How many Lok Sabha seats does West Bengal have?",
+"a": "42",
+"n": ""
+},
+{
+"tp": "West Bengal: land & rivers",
+"q": "How many Rajya Sabha seats does West Bengal have?",
+"a": "16",
+"n": ""
+},
+{
+"tp": "West Bengal: land & rivers",
+"q": "How many seats are in the West Bengal Legislative Assembly?",
+"a": "294",
+"n": ""
+},
+{
+"tp": "West Bengal: land & rivers",
+"q": "Which body governs the Darjeeling hills under a 2011 agreement?",
+"a": "Gorkhaland Territorial Administration (GTA)",
+"n": ""
+},
+{
+"tp": "West Bengal: history",
+"q": "Which ancient port of Bengal is today's Tamluk?",
+"a": "Tamralipta",
+"n": ""
+},
+{
+"tp": "West Bengal: history",
+"q": "Which archaeological site in North 24 Parganas shows early historic Bengal?",
+"a": "Chandraketugarh",
+"n": ""
+},
+{
+"tp": "West Bengal: history",
+"q": "Which chalcolithic site is on the Ajay river in Purba Bardhaman?",
+"a": "Pandu Rajar Dhibi",
+"n": ""
+},
+{
+"tp": "West Bengal: history",
+"q": "What was the capital of Shashanka?",
+"a": "Karnasuvarna (Murshidabad)",
+"n": ""
+},
+{
+"tp": "West Bengal: history",
+"q": "Which two places in Malda were medieval capitals of Bengal?",
+"a": "Gaur and Pandua",
+"n": ""
+},
+{
+"tp": "West Bengal: history",
+"q": "Who built the Adina Mosque at Pandua?",
+"a": "Sikandar Shah (1373)",
+"n": ""
+},
+{
+"tp": "West Bengal: history",
+"q": "Who moved Bengal's capital from Dhaka to Murshidabad?",
+"a": "Murshid Quli Khan",
+"n": ""
+},
+{
+"tp": "West Bengal: history",
+"q": "Who built the Hazarduari Palace in Murshidabad?",
+"a": "Duncan McLeod, for Nawab Humayun Jah (completed 1837)",
+"n": "It has 1,000 doors (many false)."
+},
+{
+"tp": "West Bengal: history",
+"q": "In which district is Plassey (Palashi)?",
+"a": "Nadia",
+"n": ""
+},
+{
+"tp": "West Bengal: history",
+"q": "Who is traditionally called the founder of Calcutta (1690)?",
+"a": "Job Charnock",
+"n": ""
+},
+{
+"tp": "West Bengal: history",
+"q": "Which three villages formed early Calcutta?",
+"a": "Sutanuti, Gobindapur and Kalikata",
+"n": ""
+},
+{
+"tp": "West Bengal: history",
+"q": "Which European power had its settlement at Chandannagar?",
+"a": "France",
+"n": ""
+},
+{
+"tp": "West Bengal: history",
+"q": "Which European power had its settlement at Serampore?",
+"a": "Denmark",
+"n": ""
+},
+{
+"tp": "West Bengal: history",
+"q": "Which European power had its settlement at Chinsurah?",
+"a": "The Netherlands (Dutch)",
+"n": ""
+},
+{
+"tp": "West Bengal: history",
+"q": "Which European power built Bandel Church (1599)?",
+"a": "Portugal",
+"n": ""
+},
+{
+"tp": "West Bengal: history",
+"q": "What was India's first newspaper, printed in Calcutta in 1780?",
+"a": "Hicky's Bengal Gazette",
+"n": ""
+},
+{
+"tp": "West Bengal: history",
+"q": "Who founded the Asiatic Society in Calcutta in 1784?",
+"a": "Sir William Jones",
+"n": ""
+},
+{
+"tp": "West Bengal: history",
+"q": "When was the Indian Museum, Kolkata — India's oldest museum — founded?",
+"a": "1814",
+"n": ""
+},
+{
+"tp": "West Bengal: history",
+"q": "When was the University of Calcutta founded?",
+"a": "1857",
+"n": ""
+},
+{
+"tp": "West Bengal: history",
+"q": "Which college founded in 1817 later became Presidency University?",
+"a": "Hindu College",
+"n": ""
+},
+{
+"tp": "West Bengal: history",
+"q": "When was the Calcutta High Court, India's oldest High Court, set up?",
+"a": "1862",
+"n": ""
+},
+{
+"tp": "West Bengal: history",
+"q": "Calcutta was the capital of British India until which year?",
+"a": "1911",
+"n": ""
+},
+{
+"tp": "West Bengal: history",
+"q": "When did Cooch Behar merge with West Bengal?",
+"a": "1 January 1950",
+"n": ""
+},
+{
+"tp": "West Bengal: history",
+"q": "Which district was added to West Bengal from Bihar in 1956?",
+"a": "Purulia",
+"n": ""
+},
+{
+"tp": "West Bengal: history",
+"q": "When did French Chandannagar formally merge with West Bengal?",
+"a": "2 October 1955 (transferred to India in 1950–52)",
+"n": ""
+},
+{
+"tp": "West Bengal: history",
+"q": "Who was the first Chief Minister of West Bengal?",
+"a": "Prafulla Chandra Ghosh",
+"n": ""
+},
+{
+"tp": "West Bengal: history",
+"q": "Which Chief Minister of West Bengal is honoured by National Doctors' Day?",
+"a": "Dr Bidhan Chandra Roy",
+"n": ""
+},
+{
+"tp": "West Bengal: history",
+"q": "Who was West Bengal's longest-serving Chief Minister?",
+"a": "Jyoti Basu (1977–2000)",
+"n": ""
+},
+{
+"tp": "West Bengal: history",
+"q": "Who was West Bengal's first woman Chief Minister?",
+"a": "Mamata Banerjee (2011)",
+"n": ""
+},
+{
+"tp": "West Bengal: history",
+"q": "Who founded the Bharatiya Jana Sangh in 1951?",
+"a": "Syama Prasad Mookerjee",
+"n": ""
+},
+{
+"tp": "West Bengal: history",
+"q": "Which Bengali became the 13th President of India?",
+"a": "Pranab Mukherjee",
+"n": ""
+},
+{
+"tp": "West Bengal: history",
+"q": "Who was called 'Gandhi Buri' and was shot in Tamluk in 1942?",
+"a": "Matangini Hazra",
+"n": ""
+},
+{
+"tp": "West Bengal: history",
+"q": "Who led the attack on the Pahartali European Club in 1932?",
+"a": "Pritilata Waddedar",
+"n": ""
+},
+{
+"tp": "West Bengal: history",
+"q": "Which young revolutionary from Medinipur was hanged in 1908?",
+"a": "Khudiram Bose",
+"n": ""
+},
+{
+"tp": "West Bengal: history",
+"q": "Who is called 'Deshbandhu'?",
+"a": "Chittaranjan Das",
+"n": ""
+},
+{
+"tp": "West Bengal: history",
+"q": "Who founded Santiniketan ashram in 1863?",
+"a": "Debendranath Tagore",
+"n": ""
+},
+{
+"tp": "West Bengal: history",
+"q": "When did Rabindranath Tagore found Visva-Bharati?",
+"a": "1921",
+"n": "It became a central university in 1951."
+},
+{
+"tp": "West Bengal: history",
+"q": "When did Santiniketan become a UNESCO World Heritage Site?",
+"a": "2023",
+"n": ""
+},
+{
+"tp": "West Bengal: history",
+"q": "When did UNESCO list Kolkata's Durga Puja as Intangible Cultural Heritage?",
+"a": "2021",
+"n": ""
+},
+{
+"tp": "West Bengal: culture & people",
+"q": "For which book did Rabindranath Tagore win the Nobel Prize in 1913?",
+"a": "Gitanjali (Song Offerings)",
+"n": ""
+},
+{
+"tp": "West Bengal: culture & people",
+"q": "Which two national anthems did Tagore write?",
+"a": "India's 'Jana Gana Mana' and Bangladesh's 'Amar Shonar Bangla'",
+"n": ""
+},
+{
+"tp": "West Bengal: culture & people",
+"q": "Who wrote 'Vande Mataram', and in which novel does it appear?",
+"a": "Bankim Chandra Chattopadhyay; 'Anandamath' (1882)",
+"n": ""
+},
+{
+"tp": "West Bengal: culture & people",
+"q": "Who is called the 'Bidrohi Kobi' (Rebel Poet)?",
+"a": "Kazi Nazrul Islam",
+"n": "He is Bangladesh's national poet."
+},
+{
+"tp": "West Bengal: culture & people",
+"q": "Who wrote 'Meghnad Badh Kavya' and introduced blank verse in Bengali?",
+"a": "Michael Madhusudan Dutt",
+"n": ""
+},
+{
+"tp": "West Bengal: culture & people",
+"q": "Who wrote 'Banalata Sen'?",
+"a": "Jibanananda Das",
+"n": ""
+},
+{
+"tp": "West Bengal: culture & people",
+"q": "Who wrote 'Devdas' and 'Srikanta'?",
+"a": "Sarat Chandra Chattopadhyay",
+"n": ""
+},
+{
+"tp": "West Bengal: culture & people",
+"q": "Who wrote 'Pather Panchali' (novel)?",
+"a": "Bibhutibhushan Bandyopadhyay",
+"n": ""
+},
+{
+"tp": "West Bengal: culture & people",
+"q": "Who wrote the Bengali primer 'Barnaparichay'?",
+"a": "Ishwar Chandra Vidyasagar",
+"n": ""
+},
+{
+"tp": "West Bengal: culture & people",
+"q": "Who gave Ram Mohan Roy the title 'Raja'?",
+"a": "Mughal emperor Akbar II",
+"n": ""
+},
+{
+"tp": "West Bengal: culture & people",
+"q": "Who created the detective Feluda?",
+"a": "Satyajit Ray",
+"n": ""
+},
+{
+"tp": "West Bengal: culture & people",
+"q": "Who created the detective Byomkesh Bakshi?",
+"a": "Sharadindu Bandyopadhyay",
+"n": ""
+},
+{
+"tp": "West Bengal: culture & people",
+"q": "Which Bengali author wrote 'Aranyer Adhikar' and 'Hajar Churashir Maa'?",
+"a": "Mahasweta Devi",
+"n": ""
+},
+{
+"tp": "West Bengal: culture & people",
+"q": "Which was Satyajit Ray's first film (1955)?",
+"a": "Pather Panchali",
+"n": ""
+},
+{
+"tp": "West Bengal: culture & people",
+"q": "In which year did Satyajit Ray receive an honorary Oscar and the Bharat Ratna?",
+"a": "1992",
+"n": ""
+},
+{
+"tp": "West Bengal: culture & people",
+"q": "Which Kolkata nun won the Nobel Peace Prize in 1979?",
+"a": "Mother Teresa",
+"n": "She founded the Missionaries of Charity in 1950."
+},
+{
+"tp": "West Bengal: culture & people",
+"q": "Which Bengali economist won the Nobel Prize in 1998?",
+"a": "Amartya Sen",
+"n": ""
+},
+{
+"tp": "West Bengal: culture & people",
+"q": "Which Kolkata-born economist won the Nobel Prize in 2019?",
+"a": "Abhijit Banerjee",
+"n": ""
+},
+{
+"tp": "West Bengal: culture & people",
+"q": "Who founded the Indian Statistical Institute in Kolkata (1931)?",
+"a": "P. C. Mahalanobis",
+"n": ""
+},
+{
+"tp": "West Bengal: culture & people",
+"q": "Who founded the Bose Institute (1917)?",
+"a": "Jagadish Chandra Bose",
+"n": ""
+},
+{
+"tp": "West Bengal: culture & people",
+"q": "Who founded the Indian Association for the Cultivation of Science (1876)?",
+"a": "Dr Mahendralal Sircar",
+"n": ""
+},
+{
+"tp": "West Bengal: culture & people",
+"q": "Who was 'Sister Nivedita'?",
+"a": "Margaret Noble, a disciple of Swami Vivekananda",
+"n": ""
+},
+{
+"tp": "West Bengal: culture & people",
+"q": "Where is the headquarters of the Ramakrishna Math and Mission?",
+"a": "Belur Math (Howrah)",
+"n": ""
+},
+{
+"tp": "West Bengal: culture & people",
+"q": "Who built the Dakshineswar Kali Temple (1855)?",
+"a": "Rani Rashmoni",
+"n": ""
+},
+{
+"tp": "West Bengal: culture & people",
+"q": "Where is ISKCON's world headquarters?",
+"a": "Mayapur (Nadia)",
+"n": ""
+},
+{
+"tp": "West Bengal: culture & people",
+"q": "Which famous Shakti Peeth temple is in Birbhum?",
+"a": "Tarapith",
+"n": ""
+},
+{
+"tp": "West Bengal: culture & people",
+"q": "Where is the Gangasagar Mela held on Makar Sankranti?",
+"a": "Sagar Island (South 24 Parganas)",
+"n": ""
+},
+{
+"tp": "West Bengal: culture & people",
+"q": "Where is the Poush Mela held?",
+"a": "Santiniketan (Birbhum)",
+"n": ""
+},
+{
+"tp": "West Bengal: culture & people",
+"q": "Which fair in Birbhum, linked to poet Jayadeva, is famous for Baul singers?",
+"a": "Joydev Kenduli Mela",
+"n": ""
+},
+{
+"tp": "West Bengal: culture & people",
+"q": "Where is one of India's oldest Rath Yatras in Bengal held?",
+"a": "Mahesh, Serampore (Hooghly)",
+"n": ""
+},
+{
+"tp": "West Bengal: culture & people",
+"q": "Which folk dance of Purulia uses masks?",
+"a": "Chhau (Purulia Chhau)",
+"n": "UNESCO listed Chhau in 2010."
+},
+{
+"tp": "West Bengal: culture & people",
+"q": "Which wandering mystic singers of Bengal are on UNESCO's list (2005/2008)?",
+"a": "Bauls",
+"n": ""
+},
+{
+"tp": "West Bengal: culture & people",
+"q": "Which folk song form is typical of North Bengal (Cooch Behar)?",
+"a": "Bhawaiya",
+"n": ""
+},
+{
+"tp": "West Bengal: culture & people",
+"q": "Which folk festival-song form belongs to Malda?",
+"a": "Gambhira",
+"n": ""
+},
+{
+"tp": "West Bengal: culture & people",
+"q": "Which temple town in Bankura is famous for terracotta temples?",
+"a": "Bishnupur",
+"n": "Rasmancha was built by Bir Hambir."
+},
+{
+"tp": "West Bengal: culture & people",
+"q": "Which silk saree of Bishnupur shows epic scenes on its border?",
+"a": "Baluchari",
+"n": ""
+},
+{
+"tp": "West Bengal: culture & people",
+"q": "Which Bankura craft makes horses of terracotta?",
+"a": "Bankura horse (Panchmura)",
+"n": ""
+},
+{
+"tp": "West Bengal: culture & people",
+"q": "Which lost-wax metal craft is practised in Bankura and Bardhaman?",
+"a": "Dokra",
+"n": ""
+},
+{
+"tp": "West Bengal: culture & people",
+"q": "Which Bengal sweet got a GI tag in 2017 as 'Banglar Rasogolla'?",
+"a": "Rasgulla (Rasogolla)",
+"n": ""
+},
+{
+"tp": "West Bengal: culture & people",
+"q": "Which two Bardhaman sweets have GI tags?",
+"a": "Mihidana and Sitabhog",
+"n": ""
+},
+{
+"tp": "West Bengal: culture & people",
+"q": "Which sweet from Joynagar (South 24 Parganas) has a GI tag?",
+"a": "Joynagar Moa",
+"n": ""
+},
+{
+"tp": "West Bengal: culture & people",
+"q": "Which aromatic rice of West Bengal has a GI tag?",
+"a": "Gobindabhog (also Tulaipanji)",
+"n": ""
+},
+{
+"tp": "West Bengal: culture & people",
+"q": "Which embroidered quilt craft of Bengal is called 'Nakshi kantha'?",
+"a": "Embroidered quilt (kantha stitch)",
+"n": ""
+},
+{
+"tp": "West Bengal: culture & people",
+"q": "Which state song of West Bengal (adopted 2023) did Tagore write?",
+"a": "Banglar Mati Banglar Jol",
+"n": ""
+},
+{
+"tp": "West Bengal: culture & people",
+"q": "Which Kolkata football club won the IFA Shield in 1911, beating a British team?",
+"a": "Mohun Bagan",
+"n": "29 July is observed as Mohun Bagan Day."
+},
+{
+"tp": "West Bengal: culture & people",
+"q": "When was Mohun Bagan founded?",
+"a": "1889",
+"n": ""
+},
+{
+"tp": "West Bengal: culture & people",
+"q": "When was East Bengal Club founded?",
+"a": "1920",
+"n": ""
+},
+{
+"tp": "West Bengal: culture & people",
+"q": "Which Kolkata club, founded 1891, won the Durand Cup in 1940?",
+"a": "Mohammedan Sporting",
+"n": ""
+},
+{
+"tp": "West Bengal: culture & people",
+"q": "Who is called the 'Prince of Kolkata' in cricket?",
+"a": "Sourav Ganguly",
+"n": ""
+},
+{
+"tp": "West Bengal: culture & people",
+"q": "Which fast bowler from Chakdaha became the highest wicket-taker in women's ODIs?",
+"a": "Jhulan Goswami",
+"n": ""
+},
+{
+"tp": "West Bengal: culture & people",
+"q": "Which swimmer from Hooghly crossed the English Channel several times?",
+"a": "Bula Choudhury",
+"n": ""
+},
+{
+"tp": "West Bengal: culture & people",
+"q": "Which Kolkata cricket ground was built in 1864?",
+"a": "Eden Gardens",
+"n": ""
+},
+{
+"tp": "Kolkata landmarks",
+"q": "Which Kolkata bridge opened in 1943 is also called Rabindra Setu?",
+"a": "Howrah Bridge (a cantilever bridge)",
+"n": ""
+},
+{
+"tp": "Kolkata landmarks",
+"q": "Which Kolkata bridge is India's first cable-stayed bridge (1992)?",
+"a": "Vidyasagar Setu (second Hooghly bridge)",
+"n": ""
+},
+{
+"tp": "Kolkata landmarks",
+"q": "Who designed the Victoria Memorial?",
+"a": "Sir William Emerson",
+"n": "It opened in 1921."
+},
+{
+"tp": "Kolkata landmarks",
+"q": "Where is the National Library of India?",
+"a": "Belvedere Estate, Kolkata",
+"n": ""
+},
+{
+"tp": "Kolkata landmarks",
+"q": "Where is the 'Great Banyan Tree'?",
+"a": "Acharya J. C. Bose Indian Botanic Garden, Shibpur (Howrah)",
+"n": ""
+},
+{
+"tp": "Kolkata landmarks",
+"q": "In which year did India's first metro run in Kolkata?",
+"a": "1984 (Esplanade–Bhowanipur)",
+"n": ""
+},
+{
+"tp": "Kolkata landmarks",
+"q": "Which Kolkata metro stretch runs under the Hooghly?",
+"a": "Howrah Maidan–Esplanade (East-West Metro)",
+"n": "India's first underwater metro (2024)."
+},
+{
+"tp": "Kolkata landmarks",
+"q": "Which historic Kolkata building, built in 1777, was the state secretariat for decades?",
+"a": "Writers' Building",
+"n": "The secretariat moved to Nabanna (Howrah) in 2013; renamed Seba Bhavan in 2026."
+},
+{
+"tp": "Kolkata landmarks",
+"q": "Which fort in Kolkata is the Eastern Command HQ of the Army?",
+"a": "Fort William",
+"n": ""
+},
+{
+"tp": "Kolkata landmarks",
+"q": "Which is Kolkata's oldest Kali temple, a Shakti Peeth?",
+"a": "Kalighat",
+"n": ""
+},
+{
+"tp": "Kolkata landmarks",
+"q": "Which institute in Joka is India's first IIM (1961)?",
+"a": "IIM Calcutta",
+"n": ""
+},
+{
+"tp": "Kolkata landmarks",
+"q": "Which is India's first IIT (1951)?",
+"a": "IIT Kharagpur",
+"n": ""
+},
+{
+"tp": "Kolkata landmarks",
+"q": "Where is Netaji Subhas Chandra Bose's family home, now a museum?",
+"a": "Netaji Bhawan, Elgin Road",
+"n": ""
+},
+{
+"tp": "Kolkata landmarks",
+"q": "Where is the Netaji Subhas Chandra Bose International Airport?",
+"a": "Dum Dum",
+"n": ""
+},
+{
+"tp": "Kolkata landmarks",
+"q": "Which Kolkata stadium is officially Vivekananda Yuba Bharati Krirangan?",
+"a": "Salt Lake Stadium",
+"n": ""
+}
+]
+}
