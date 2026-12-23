@@ -56,6 +56,7 @@ h1,h2{font-family:"IBM Plex Serif",Georgia,serif;line-height:1.12;margin:0;text-
 .player.hide{display:none}
 .player button,.player select{background:#23252e;color:#f3f3f6;border:1.5px solid #454857;border-radius:10px;min-height:44px}
 .player .pp{min-width:96px;font-weight:700;background:#f3f3f6;color:#15171e;border-color:#f3f3f6}
+.player .now-t:empty{display:none}
 .player .now-t{flex:1 1 100%;font-size:14px;color:#c9cbd5;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .player select{padding:0 8px;max-width:46vw}
 .player .x{margin-left:auto}
@@ -94,6 +95,7 @@ body.playing{padding-bottom:150px}
 </main>
 <div class="player hide" id="player" role="region" aria-label="Audio player">
   <div class="now-t" id="nowT">Ready</div>
+  <div class="now-t" id="pHint" style="color:#ffb4c8"></div>
   <button id="pPrev" aria-label="Previous question">⏮</button>
   <button id="pPlay" class="pp">Pause</button>
   <button id="pNext" aria-label="Next question">⏭</button>
@@ -153,9 +155,9 @@ $("mTest").onclick=()=>{mode="test";store.set("ca26-mode",mode);modeUI();render(
 $("hideKnown").onclick=()=>{TTS.reset();hideKnown=!hideKnown;store.set("ca26-hk",hideKnown);modeUI();shown=60;render()};
 
 /* ---- Read aloud (Web Speech API, Indian English voice) ---- */
-const TTS={on:false,playing:false,i:0,gen:0,voice:null,lock:null,
+const TTS={on:false,playing:false,heard:false,i:0,gen:0,voice:null,lock:null,utt:null,
   rate:+store.get("ca26-rate",1),
-  reset(){if(!this.on)return;this.gen++;speechSynthesis.cancel();this.i=0;if(this.playing){setTimeout(()=>this.play(),250)}}
+  reset(){if(!this.on)return;this.gen++;speechSynthesis.cancel();this.i=0;if(this.playing){setTimeout(()=>this.play(),300)}}
 };
 const synth=window.speechSynthesis;
 function clean(t){return String(t).replace(/₹\s?/g,"rupees ").replace(/(\d)\s?[–-]\s?(\d)/g,"$1 to $2").replace(/–|—/g,", ").replace(/×/g," times ").replace(/\bvs\b/g,"versus").replace(/\bSDG\b/g,"S D G").replace(/&/g," and ")}
@@ -175,12 +177,20 @@ function fillVoices(){
 if(synth){fillVoices();synth.onvoiceschanged=fillVoices}
 function say(text,gen){return new Promise(res=>{
   if(gen!==TTS.gen)return res(false);
-  const u=new SpeechSynthesisUtterance(clean(text));
+  const t=clean(text);
+  const u=new SpeechSynthesisUtterance(t);
   if(TTS.voice){u.voice=TTS.voice;u.lang=TTS.voice.lang}else u.lang="en-IN";
-  u.rate=TTS.rate;u.pitch=1;
-  let done=false;const fin=ok=>{if(!done){done=true;clearInterval(k);res(ok&&gen===TTS.gen)}};
-  u.onend=()=>fin(true);u.onerror=()=>fin(false);
-  const k=setInterval(()=>{if(!synth.speaking&&!synth.pending)fin(true)},1500); /* guards against browsers that drop onend */
+  u.rate=TTS.rate;u.pitch=1;u.volume=1;
+  let done=false,started=false;
+  const est=1500+t.length*95/TTS.rate; /* fallback only if the browser never reports the end */
+  const fin=ok=>{if(done)return;done=true;clearTimeout(k1);clearTimeout(k2);res(ok&&gen===TTS.gen)};
+  u.onstart=()=>{started=true;TTS.heard=true;$("pHint").textContent=""};
+  u.onend=()=>fin(true);
+  u.onerror=e=>{if(e.error==="interrupted"||e.error==="canceled")return fin(false);$("pHint").textContent="Voice error: "+e.error+". Try another voice in the list.";fin(false)};
+  const k1=setTimeout(()=>{if(!started&&!TTS.heard){$("pHint").textContent="No sound? Turn up media volume, check silent mode, or pick another voice.";}},3500);
+  const k2=setTimeout(()=>fin(true),est+8000);
+  TTS.utt=u; /* keep a reference so Chrome doesn't garbage-collect it mid-speech */
+  synth.resume();
   synth.speak(u);
 })}
 const wait=(ms,gen)=>new Promise(r=>setTimeout(()=>r(gen===TTS.gen),ms));
@@ -214,17 +224,20 @@ function ui(){
   wake(TTS.playing);
 }
 TTS.play=function(){if(!synth){alert("Your browser can't read aloud. Try Chrome or Safari.");return}
-  if(!CUR.length)return;this.on=true;this.playing=true;synth.cancel();ui();loop()};
+  if(!CUR.length)return;this.on=true;this.playing=true;ui();
+  if(!this.voice)fillVoices();
+  setTimeout(()=>{if(!synth.getVoices().length&&!TTS.heard)$("pHint").textContent="This browser has no voices. Open the page in Chrome or Safari (not inside WhatsApp or Instagram)."},2500);
+  if(synth.speaking||synth.pending){synth.cancel();setTimeout(()=>loop(),300)}else loop()};
 TTS.pause=function(){this.playing=false;this.gen++;synth.cancel();ui()};
-function jump(d){TTS.i=Math.max(0,Math.min(CUR.length-1,TTS.i+d));TTS.gen++;synth.cancel();if(TTS.playing)setTimeout(()=>loop(),150);else mark(TTS.i)}
+function jump(d){TTS.i=Math.max(0,Math.min(CUR.length-1,TTS.i+d));TTS.gen++;synth.cancel();if(TTS.playing)setTimeout(()=>loop(),300);else mark(TTS.i)}
 $("listen").onclick=()=>{if(!TTS.on){const first=[...$("list").querySelectorAll(".card")].findIndex(c=>c.getBoundingClientRect().bottom>80);TTS.i=Math.max(0,first);TTS.play()}else TTS.playing?TTS.pause():TTS.play()};
 $("pPlay").onclick=()=>TTS.playing?TTS.pause():TTS.play();
 $("pNext").onclick=()=>jump(1);$("pPrev").onclick=()=>jump(-1);
 $("pRate").value=String(TTS.rate);if(!$("pRate").value)$("pRate").value="1";
-$("pRate").onchange=e=>{TTS.rate=+e.target.value;store.set("ca26-rate",TTS.rate);if(TTS.playing){TTS.gen++;synth.cancel();setTimeout(()=>loop(),150)}};
-$("pVoice").onchange=e=>{TTS.voice=voiceList().find(v=>v.name===e.target.value)||null;store.set("ca26-voice",e.target.value);if(TTS.playing){TTS.gen++;synth.cancel();setTimeout(()=>loop(),150)}};
+$("pRate").onchange=e=>{TTS.rate=+e.target.value;store.set("ca26-rate",TTS.rate);if(TTS.playing){TTS.gen++;synth.cancel();setTimeout(()=>loop(),300)}};
+$("pVoice").onchange=e=>{TTS.voice=voiceList().find(v=>v.name===e.target.value)||null;store.set("ca26-voice",e.target.value);if(TTS.playing){TTS.gen++;synth.cancel();setTimeout(()=>loop(),300)}};
 $("pClose").onclick=()=>{TTS.pause();TTS.on=false;$("list").querySelectorAll(".card.now").forEach(c=>c.classList.remove("now"));ui()};
-$("list").addEventListener("click",e=>{if(!TTS.on)return;const c=e.target.closest(".card");if(!c||e.target.closest("button,label,input"))return;TTS.i=+c.dataset.i;TTS.gen++;synth.cancel();if(TTS.playing)setTimeout(()=>loop(),150);else mark(TTS.i)});
+$("list").addEventListener("click",e=>{if(!TTS.on)return;const c=e.target.closest(".card");if(!c||e.target.closest("button,label,input"))return;TTS.i=+c.dataset.i;TTS.gen++;synth.cancel();if(TTS.playing)setTimeout(()=>loop(),300);else mark(TTS.i)});
 document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible"&&TTS.playing)wake(true)});
 
 init().catch(()=>{$("list").innerHTML=`<li class="empty">Couldn't load the questions. Refresh the page.</li>`});
