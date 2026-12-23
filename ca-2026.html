@@ -50,6 +50,17 @@ h1,h2{font-family:"IBM Plex Serif",Georgia,serif;line-height:1.12;margin:0;text-
 .more{display:block;margin:16px auto 0}
 .src{color:var(--mute);font-size:14px;margin-top:28px}
 @media (max-width:560px){.top a.lg{display:none}}
+.card.now{border-color:var(--acc);box-shadow:0 0 0 3px var(--accbg)}
+#listen.on{border-color:var(--acc);background:var(--accbg);color:var(--acc)}
+.player{position:fixed;left:0;right:0;bottom:0;z-index:6;background:var(--band);color:#f3f3f6;padding:10px max(4vw,14px) calc(10px + env(safe-area-inset-bottom));display:flex;flex-wrap:wrap;gap:8px;align-items:center;box-shadow:0 -6px 20px rgba(0,0,0,.25)}
+.player.hide{display:none}
+.player button,.player select{background:#23252e;color:#f3f3f6;border:1.5px solid #454857;border-radius:10px;min-height:44px}
+.player .pp{min-width:96px;font-weight:700;background:#f3f3f6;color:#15171e;border-color:#f3f3f6}
+.player .now-t{flex:1 1 100%;font-size:14px;color:#c9cbd5;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.player select{padding:0 8px;max-width:46vw}
+.player .x{margin-left:auto}
+body.playing{padding-bottom:150px}
+
 </style>
 </head>
 <body>
@@ -62,7 +73,7 @@ h1,h2{font-family:"IBM Plex Serif",Georgia,serif;line-height:1.12;margin:0;text-
 <main class="wrap">
   <section class="intro">
     <h1>2026 current affairs, by subject</h1>
-    <p id="lead">January to December 2026, as questions with answers. Read through a subject, or switch to “Test me” to hide answers. Tick what you know, then hide those to revise the rest.</p>
+    <p id="lead">January to December 2026, as questions with answers. Read through a subject, or switch to “Test me” to hide answers. Tick what you know, then hide those to revise the rest. Press “Listen” to hear them read out one by one.</p>
   </section>
   <div class="subs" id="subs" role="group" aria-label="Subjects"></div>
   <div class="tools">
@@ -74,12 +85,22 @@ h1,h2{font-family:"IBM Plex Serif",Georgia,serif;line-height:1.12;margin:0;text-
     <button id="mRead" class="on">Read</button>
     <button id="mTest">Test me</button>
     <button id="hideKnown" aria-pressed="false">Hide ones I know</button>
+    <button id="listen" aria-pressed="false">▶ Listen</button>
     <span class="meta" id="meta"></span>
   </div>
   <ol class="list" id="list"></ol>
   <button class="more hide" id="more">Show more</button>
   <p class="src">Facts checked against news and official sources as of 21 December 2026. If an answer looks out of date, check it before the exam.</p>
 </main>
+<div class="player hide" id="player" role="region" aria-label="Audio player">
+  <div class="now-t" id="nowT">Ready</div>
+  <button id="pPrev" aria-label="Previous question">⏮</button>
+  <button id="pPlay" class="pp">Pause</button>
+  <button id="pNext" aria-label="Next question">⏭</button>
+  <select id="pRate" aria-label="Speed"><option value="0.8">0.8×</option><option value="0.9">0.9×</option><option value="1" selected>1×</option><option value="1.15">1.15×</option><option value="1.3">1.3×</option></select>
+  <select id="pVoice" aria-label="Voice"></select>
+  <button id="pClose" class="x" aria-label="Stop and close player">✕</button>
+</div>
 <script>
 const $=id=>document.getElementById(id);
 const MN=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
@@ -93,13 +114,13 @@ async function init(){
   const files=await Promise.all(SUBJ.map(s=>fetch(`ca2026/${s.id}.json`).then(r=>r.json())));
   files.forEach((d,i)=>d.items.forEach(it=>ALL.push({...it,s:SUBJ[i].id,t:SUBJ[i].title})));
   $("month").innerHTML=`<option value="">All months</option>`+MN.map((n,i)=>`<option value="${String(i+1).padStart(2,"0")}">${n} 2026</option>`).join("");
-  $("lead").textContent=`${ALL.length} questions with answers, January to December 2026. Read through a subject, or switch to “Test me” to hide answers. Tick what you know, then hide those to revise the rest.`;
+  $("lead").textContent=`${ALL.length} questions with answers, January to December 2026. Read through a subject, or switch to “Test me” to hide answers. Tick what you know, then hide those to revise the rest. Press “Listen” to hear them read out one by one in an Indian English voice.`;
   subsUI();modeUI();render();
 }
 function subsUI(){
   const c={};ALL.forEach(i=>c[i.s]=(c[i.s]||0)+1);
   $("subs").innerHTML=[{id:"all",short:"All"},...SUBJ].map(s=>`<button class="sub${s.id===sub?" on":""}" data-s="${s.id}" aria-pressed="${s.id===sub}">${esc(s.short)}<small>${s.id==="all"?ALL.length:c[s.id]||0}</small></button>`).join("");
-  $("subs").querySelectorAll(".sub").forEach(b=>b.onclick=()=>{sub=b.dataset.s;store.set("ca26-sub",sub);shown=60;subsUI();render()});
+  $("subs").querySelectorAll(".sub").forEach(b=>b.onclick=()=>{TTS.reset();sub=b.dataset.s;store.set("ca26-sub",sub);shown=60;subsUI();render()});
 }
 function modeUI(){
   $("mRead").classList.toggle("on",mode==="read");$("mTest").classList.toggle("on",mode==="test");
@@ -113,10 +134,11 @@ function filtered(){
   else r.sort((a,b)=>a.m.localeCompare(b.m));
   return r;
 }
+let CUR=[];
 function render(){
-  const r=filtered(),k=ALL.filter(i=>known.has(key(i))).length;
+  const r=filtered();CUR=r;const k=ALL.filter(i=>known.has(key(i))).length;
   $("meta").textContent=`${r.length} shown · ${k} of ${ALL.length} known`;
-  $("list").innerHTML=r.length?r.slice(0,shown).map(it=>{const id=esc(key(it));const kn=known.has(key(it));return `<li class="card${kn?" known":""}${mode==="test"?" hidden-ans":""}">
+  $("list").innerHTML=r.length?r.slice(0,shown).map((it,ix)=>{const id=esc(key(it));const kn=known.has(key(it));return `<li class="card${kn?" known":""}${mode==="test"?" hidden-ans":""}${TTS.on&&ix===TTS.i?" now":""}" data-i="${ix}">
     <div class="tag">${esc(sub==="all"?it.t:"")}<span class="m">${MN[+it.m-1]} 2026</span></div>
     <p class="q">${esc(it.q)}</p><p class="a">${esc(it.a)}</p>${it.n?`<p class="n">${esc(it.n)}</p>`:""}
     <div class="row">${mode==="test"?`<button class="reveal">Show answer</button>`:""}<label class="know"><input type="checkbox" data-k="${id}"${kn?" checked":""}> I know this</label></div></li>`}).join(""):`<li class="empty">Nothing matches. Clear the search or pick another month.</li>`;
@@ -125,10 +147,86 @@ function render(){
   $("more").classList.toggle("hide",r.length<=shown);$("more").style.display=r.length>shown?"":"none";
 }
 $("more").onclick=()=>{shown+=60;render()};
-$("q").oninput=()=>{shown=60;render()};$("month").onchange=()=>{shown=60;render()};$("sort").onchange=()=>{seed=Math.random();render()};
+$("q").oninput=()=>{TTS.reset();shown=60;render()};$("month").onchange=()=>{TTS.reset();shown=60;render()};$("sort").onchange=()=>{TTS.reset();seed=Math.random();render()};
 $("mRead").onclick=()=>{mode="read";store.set("ca26-mode",mode);modeUI();render()};
 $("mTest").onclick=()=>{mode="test";store.set("ca26-mode",mode);modeUI();render()};
-$("hideKnown").onclick=()=>{hideKnown=!hideKnown;store.set("ca26-hk",hideKnown);modeUI();shown=60;render()};
+$("hideKnown").onclick=()=>{TTS.reset();hideKnown=!hideKnown;store.set("ca26-hk",hideKnown);modeUI();shown=60;render()};
+
+/* ---- Read aloud (Web Speech API, Indian English voice) ---- */
+const TTS={on:false,playing:false,i:0,gen:0,voice:null,lock:null,
+  rate:+store.get("ca26-rate",1),
+  reset(){if(!this.on)return;this.gen++;speechSynthesis.cancel();this.i=0;if(this.playing){setTimeout(()=>this.play(),250)}}
+};
+const synth=window.speechSynthesis;
+function clean(t){return String(t).replace(/₹\s?/g,"rupees ").replace(/(\d)\s?[–-]\s?(\d)/g,"$1 to $2").replace(/–|—/g,", ").replace(/×/g," times ").replace(/\bvs\b/g,"versus").replace(/\bSDG\b/g,"S D G").replace(/&/g," and ")}
+function voiceList(){
+  const all=synth?synth.getVoices():[];
+  const score=v=>{const n=v.name.toLowerCase(),l=(v.lang||"").toLowerCase().replace("_","-");let s=0;
+    if(l==="en-in")s+=100;else if(l==="hi-in")s+=40;else if(l.startsWith("en"))s+=10;else return -1;
+    if(/natural|neural|online/.test(n))s+=20;if(/google/.test(n))s+=12;if(/neerja|veena|heera|prabhat|ravi|rishi|isha|aditi|kajal|swara|madhur/.test(n))s+=8;return s};
+  return all.map(v=>[score(v),v]).filter(x=>x[0]>=0).sort((a,b)=>b[0]-a[0]).map(x=>x[1]);
+}
+function fillVoices(){
+  const vs=voiceList();const saved=store.get("ca26-voice","");
+  $("pVoice").innerHTML=vs.length?vs.map(v=>`<option value="${esc(v.name)}">${esc(v.name.replace(/Microsoft |Google |\(Natural\)|Online/g,"").trim())} · ${esc(v.lang)}</option>`).join(""):`<option value="">Default voice</option>`;
+  TTS.voice=vs.find(v=>v.name===saved)||vs[0]||null;
+  if(TTS.voice)$("pVoice").value=TTS.voice.name;
+}
+if(synth){fillVoices();synth.onvoiceschanged=fillVoices}
+function say(text,gen){return new Promise(res=>{
+  if(gen!==TTS.gen)return res(false);
+  const u=new SpeechSynthesisUtterance(clean(text));
+  if(TTS.voice){u.voice=TTS.voice;u.lang=TTS.voice.lang}else u.lang="en-IN";
+  u.rate=TTS.rate;u.pitch=1;
+  let done=false;const fin=ok=>{if(!done){done=true;clearInterval(k);res(ok&&gen===TTS.gen)}};
+  u.onend=()=>fin(true);u.onerror=()=>fin(false);
+  const k=setInterval(()=>{if(!synth.speaking&&!synth.pending)fin(true)},1500); /* guards against browsers that drop onend */
+  synth.speak(u);
+})}
+const wait=(ms,gen)=>new Promise(r=>setTimeout(()=>r(gen===TTS.gen),ms));
+function cardEl(i){return $("list").querySelector(`.card[data-i="${i}"]`)}
+function mark(i){
+  $("list").querySelectorAll(".card.now").forEach(c=>c.classList.remove("now"));
+  if(i>=shown){shown=Math.ceil((i+1)/60)*60;render()}
+  const c=cardEl(i);if(c){c.classList.add("now");c.scrollIntoView({behavior:"smooth",block:"center"})}
+  const it=CUR[i];$("nowT").textContent=it?`${i+1} of ${CUR.length} · ${it.q}`:"Finished";
+}
+async function loop(){
+  const gen=++TTS.gen;
+  while(TTS.playing&&gen===TTS.gen){
+    if(TTS.i>=CUR.length){TTS.playing=false;ui();$("nowT").textContent=`Finished all ${CUR.length}. Press Play to start again.`;TTS.i=0;break}
+    const it=CUR[TTS.i];mark(TTS.i);
+    if(!await say(`Question ${TTS.i+1}. ${it.q}`,gen))break;
+    if(!await wait(mode==="test"?3500:1100,gen))break;
+    const c=cardEl(TTS.i);if(c&&c.classList.contains("hidden-ans")){c.classList.remove("hidden-ans");const b=c.querySelector(".reveal");if(b)b.remove()}
+    if(!await say(`Answer: ${it.a}.`,gen))break;
+    if(it.n){if(!await wait(450,gen))break;if(!await say(it.n,gen))break}
+    if(!await wait(1300,gen))break;
+    TTS.i++;
+  }
+}
+async function wake(on){try{if(on&&"wakeLock"in navigator&&!TTS.lock){TTS.lock=await navigator.wakeLock.request("screen");TTS.lock.addEventListener("release",()=>TTS.lock=null)}else if(!on&&TTS.lock){await TTS.lock.release();TTS.lock=null}}catch(e){}}
+function ui(){
+  $("pPlay").textContent=TTS.playing?"Pause":"Play";
+  $("listen").classList.toggle("on",TTS.on);$("listen").setAttribute("aria-pressed",TTS.on);
+  $("listen").textContent=TTS.on?(TTS.playing?"❚❚ Listening":"▶ Resume"):"▶ Listen";
+  $("player").classList.toggle("hide",!TTS.on);document.body.classList.toggle("playing",TTS.on);
+  wake(TTS.playing);
+}
+TTS.play=function(){if(!synth){alert("Your browser can't read aloud. Try Chrome or Safari.");return}
+  if(!CUR.length)return;this.on=true;this.playing=true;synth.cancel();ui();loop()};
+TTS.pause=function(){this.playing=false;this.gen++;synth.cancel();ui()};
+function jump(d){TTS.i=Math.max(0,Math.min(CUR.length-1,TTS.i+d));TTS.gen++;synth.cancel();if(TTS.playing)setTimeout(()=>loop(),150);else mark(TTS.i)}
+$("listen").onclick=()=>{if(!TTS.on){const first=[...$("list").querySelectorAll(".card")].findIndex(c=>c.getBoundingClientRect().bottom>80);TTS.i=Math.max(0,first);TTS.play()}else TTS.playing?TTS.pause():TTS.play()};
+$("pPlay").onclick=()=>TTS.playing?TTS.pause():TTS.play();
+$("pNext").onclick=()=>jump(1);$("pPrev").onclick=()=>jump(-1);
+$("pRate").value=String(TTS.rate);if(!$("pRate").value)$("pRate").value="1";
+$("pRate").onchange=e=>{TTS.rate=+e.target.value;store.set("ca26-rate",TTS.rate);if(TTS.playing){TTS.gen++;synth.cancel();setTimeout(()=>loop(),150)}};
+$("pVoice").onchange=e=>{TTS.voice=voiceList().find(v=>v.name===e.target.value)||null;store.set("ca26-voice",e.target.value);if(TTS.playing){TTS.gen++;synth.cancel();setTimeout(()=>loop(),150)}};
+$("pClose").onclick=()=>{TTS.pause();TTS.on=false;$("list").querySelectorAll(".card.now").forEach(c=>c.classList.remove("now"));ui()};
+$("list").addEventListener("click",e=>{if(!TTS.on)return;const c=e.target.closest(".card");if(!c||e.target.closest("button,label,input"))return;TTS.i=+c.dataset.i;TTS.gen++;synth.cancel();if(TTS.playing)setTimeout(()=>loop(),150);else mark(TTS.i)});
+document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible"&&TTS.playing)wake(true)});
+
 init().catch(()=>{$("list").innerHTML=`<li class="empty">Couldn't load the questions. Refresh the page.</li>`});
 </script>
 </body>
