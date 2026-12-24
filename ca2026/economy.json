@@ -153,10 +153,10 @@
 "n": ""
 },
 {
-"m": "08",
-"q": "What was retail inflation in July 2026?",
-"a": "4.45%, a 19-month high",
-"n": ""
+"m": "12",
+"q": "What was retail (CPI) inflation in November 2026?",
+"a": "6.2%, a 25-month high",
+"n": "WPI inflation was 11.9%."
 },
 {
 "m": "09",
@@ -354,6 +354,48 @@
 "m": "03",
 "q": "What record low did the rupee hit in March 2026?",
 "a": "₹93.72 per dollar",
+"n": ""
+},
+{
+"m": "12",
+"q": "What was India's trade deficit in November 2026?",
+"a": "US$33.5 billion",
+"n": ""
+},
+{
+"m": "12",
+"q": "What were India's forex reserves in the week ended 11 December 2026?",
+"a": "About US$702 billion",
+"n": ""
+},
+{
+"m": "12",
+"q": "What was India's unemployment rate in November 2026 (PLFS monthly)?",
+"a": "4.7% (down from 4.9%)",
+"n": ""
+},
+{
+"m": "12",
+"q": "Where was the RBI Central Board's 626th meeting held in December 2026?",
+"a": "Shillong",
+"n": ""
+},
+{
+"m": "12",
+"q": "Up to what stake did RBI allow Kotak Mahindra Bank to hold in IndusInd Bank and Ujjivan SFB?",
+"a": "9.99% each",
+"n": ""
+},
+{
+"m": "12",
+"q": "Which Delhi Metro phase got a ¥111,949 million Japanese ODA loan in December 2026?",
+"a": "Phase V(A)",
+"n": ""
+},
+{
+"m": "08",
+"q": "What was retail inflation in July 2026?",
+"a": "4.45%, a 19-month high",
 "n": ""
 }
 ]

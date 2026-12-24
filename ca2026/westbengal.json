@@ -639,10 +639,10 @@
 "n": "A state's name can be changed only by an Act of Parliament (Article 3)."
 },
 {
-"m": "11",
-"q": "Which city will host the 19th Pravasi Bharatiya Divas Convention on 7–9 January 2027?",
+"m": "12",
+"q": "Which city will host the first World Girmitiya Games on 3–5 January 2027?",
 "a": "Kolkata",
-"n": ""
+"n": "Mascot 'Tarang' is based on the fishing cat, West Bengal's state animal."
 },
 {
 "m": "11",
@@ -760,9 +760,9 @@
 },
 {
 "m": "12",
-"q": "In which coal mine did an explosion on 13 December 2026 kill more than 40 workers?",
+"q": "In which coal mine near Asansol did an explosion on 13 December 2026 kill more than 40 miners?",
 "a": "Chinakuri No. 3 Colliery, Kulti, near Asansol (Paschim Bardhaman)",
-"n": "Run by Eastern Coalfields Ltd; a 1958 blast at Chinakuri killed about 175."
+"n": "Run by Eastern Coalfields Ltd. ECL confirmed 42 dead; Reuters put the toll at 50 by 20 December. Likely India's deadliest coal-mine accident in over 30 years."
 },
 {
 "m": "12",
@@ -856,14 +856,32 @@
 },
 {
 "m": "12",
-"q": "Which bill did the West Bengal Assembly pass on 10 December 2026 by 77 votes to 20?",
-"a": "The West Bengal Panchayat (Third Amendment) Bill, 2026",
+"q": "Which West Bengal weightlifter won Khelo India gold in the 49 kg category in December 2026?",
+"a": "Rima Majhi of Deulpur",
 "n": ""
 },
 {
 "m": "12",
-"q": "Which West Bengal weightlifter won Khelo India gold in the 49 kg category in December 2026?",
-"a": "Rima Majhi of Deulpur",
+"q": "With which group did West Bengal's power utility WBSEDCL sign a 2,500 MW renewable power deal on 19 December 2026?",
+"a": "The Adani Group (Powerpulse Trading Solutions, an Adani Energy Solutions unit)",
+"n": "About ₹50,000 crore investment; West Bengal targets 43.43% green energy by 2030."
+},
+{
+"m": "12",
+"q": "Which Army units joined the Chinakuri mine rescue in December 2026?",
+"a": "70 Engineer Regiment and 17 Kumaon (later Army divers and NDRF)",
+"n": ""
+},
+{
+"m": "11",
+"q": "Which city will host the 19th Pravasi Bharatiya Divas Convention on 7–9 January 2027?",
+"a": "Kolkata",
+"n": ""
+},
+{
+"m": "12",
+"q": "Which bill did the West Bengal Assembly pass on 10 December 2026 by 77 votes to 20?",
+"a": "The West Bengal Panchayat (Third Amendment) Bill, 2026",
 "n": ""
 }
 ]

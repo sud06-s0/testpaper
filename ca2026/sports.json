@@ -447,10 +447,10 @@
 "n": "He won silver in the 10,000 m and bronze in the 5,000 m."
 },
 {
-"m": "08",
-"q": "Which Olympic medallist won silver in the women's 75 kg boxing at Glasgow 2026?",
+"m": "10",
+"q": "Which Indian boxer won the women's 75 kg gold at the 2026 Asian Games?",
 "a": "Lovlina Borgohain",
-"n": "She is from Assam."
+"n": "She had won silver at the Commonwealth Games in August."
 },
 {
 "m": "08",
@@ -655,12 +655,6 @@
 "q": "The 2026 Asian Games ended on which date?",
 "a": "4 October 2026",
 "n": "They had begun on 19 September."
-},
-{
-"m": "10",
-"q": "Which Indian boxer won the women's 75 kg gold at the 2026 Asian Games?",
-"a": "Lovlina Borgohain",
-"n": "She had won silver at the Commonwealth Games in August."
 },
 {
 "m": "10",
@@ -931,6 +925,54 @@
 "q": "How many Women's Asian Champions Trophy hockey titles has India won, after the 2026 win?",
 "a": "Four",
 "n": ""
+},
+{
+"m": "12",
+"q": "Which team won the U-19 Women's T20 Asia Cup 2026 final in Dubai?",
+"a": "India (beat Sri Lanka by 65 runs; captain Bhavika Ahire)",
+"n": ""
+},
+{
+"m": "12",
+"q": "Which country led the Asian Youth Archery Championships 2026 in Sharjah?",
+"a": "India (14 medals, 8 gold)",
+"n": ""
+},
+{
+"m": "12",
+"q": "What first did India's men achieve at the World Squash Team Championships 2026?",
+"a": "Their first-ever medal (bronze), in Cheongju, South Korea",
+"n": ""
+},
+{
+"m": "12",
+"q": "How many sports were confirmed for the 2030 Commonwealth Games in Ahmedabad after five were added in December 2026?",
+"a": "13",
+"n": ""
+},
+{
+"m": "12",
+"q": "Who won the BBC Sports Personality of the Year 2026?",
+"a": "Harry Kane",
+"n": ""
+},
+{
+"m": "12",
+"q": "Who scored 179 against Sri Lanka in the second ODI in December 2026?",
+"a": "Rohit Sharma",
+"n": ""
+},
+{
+"m": "12",
+"q": "Which Indian ultra-runner set an Asian 24-hour record of 290.819 km in Taipei in December 2026?",
+"a": "Amar Singh Devanda",
+"n": ""
+},
+{
+"m": "08",
+"q": "Which Olympic medallist won silver in the women's 75 kg boxing at Glasgow 2026?",
+"a": "Lovlina Borgohain",
+"n": "She is from Assam."
 }
 ]
 }

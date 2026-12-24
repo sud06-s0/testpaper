@@ -1,78 +1,78 @@
 {
- "title": "Current affairs 2026",
- "asof": "2026-12-21",
- "subjects": [
-  {
-   "id": "westbengal",
-   "title": "West Bengal",
-   "count": 144,
-   "short": "West Bengal"
-  },
-  {
-   "id": "national",
-   "title": "National affairs and appointments",
-   "count": 175,
-   "short": "National"
-  },
-  {
-   "id": "economy",
-   "title": "Economy, budget and banking",
-   "count": 59,
-   "short": "Economy"
-  },
-  {
-   "id": "schemes",
-   "title": "Government schemes and policies",
-   "count": 69,
-   "short": "Schemes"
-  },
-  {
-   "id": "international",
-   "title": "International affairs and summits",
-   "count": 77,
-   "short": "International"
-  },
-  {
-   "id": "sports",
-   "title": "Sports",
-   "count": 155,
-   "short": "Sports"
-  },
-  {
-   "id": "awards",
-   "title": "Awards and honours",
-   "count": 67,
-   "short": "Awards"
-  },
-  {
-   "id": "science",
-   "title": "Science, space and defence",
-   "count": 105,
-   "short": "Science & defence"
-  },
-  {
-   "id": "environment",
-   "title": "Environment and ecology",
-   "count": 36,
-   "short": "Environment"
-  },
-  {
-   "id": "reports",
-   "title": "Reports, indices and rankings",
-   "count": 38,
-   "short": "Reports & indices"
-  },
-  {
-   "id": "days",
-   "title": "Important days and themes",
-   "count": 51,
-   "short": "Days & themes"
-  },
-  {
-   "id": "obituaries",
-   "title": "Obituaries",
-   "count": 32,
-   "short": "Obituaries"
-  }
- ]
+"title": "Current affairs 2026",
+"asof": "2026-12-23",
+"subjects": [
+{
+"id": "westbengal",
+"title": "West Bengal",
+"count": 147,
+"short": "West Bengal"
+},
+{
+"id": "national",
+"title": "National affairs and appointments",
+"count": 191,
+"short": "National"
+},
+{
+"id": "economy",
+"title": "Economy, budget and banking",
+"count": 66,
+"short": "Economy"
+},
+{
+"id": "schemes",
+"title": "Government schemes and policies",
+"count": 69,
+"short": "Schemes"
+},
+{
+"id": "international",
+"title": "International affairs and summits",
+"count": 86,
+"short": "International"
+},
+{
+"id": "sports",
+"title": "Sports",
+"count": 162,
+"short": "Sports"
+},
+{
+"id": "awards",
+"title": "Awards and honours",
+"count": 70,
+"short": "Awards"
+},
+{
+"id": "science",
+"title": "Science, space and defence",
+"count": 112,
+"short": "Science & defence"
+},
+{
+"id": "environment",
+"title": "Environment and ecology",
+"count": 36,
+"short": "Environment"
+},
+{
+"id": "reports",
+"title": "Reports, indices and rankings",
+"count": 38,
+"short": "Reports & indices"
+},
+{
+"id": "days",
+"title": "Important days and themes",
+"count": 59,
+"short": "Days & themes"
+},
+{
+"id": "obituaries",
+"title": "Obituaries",
+"count": 34,
+"short": "Obituaries"
+}
+]
 }

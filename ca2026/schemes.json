@@ -376,12 +376,6 @@
 },
 {
 "m": "03",
-"q": "What is the outlay of the Export Promotion Mission?",
-"a": "₹25,060 crore",
-"n": ""
-},
-{
-"m": "03",
 "q": "How many industrial parks will the BHAVYA scheme build?",
 "a": "100 (outlay ₹33,660 crore)",
 "n": ""
@@ -414,6 +408,12 @@
 "m": "01",
 "q": "Which flagship start-up programme completed 10 years on 16 January 2026?",
 "a": "Startup India",
+"n": ""
+},
+{
+"m": "03",
+"q": "What is the outlay of the Export Promotion Mission?",
+"a": "₹25,060 crore",
 "n": ""
 }
 ]

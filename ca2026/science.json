@@ -574,18 +574,6 @@
 },
 {
 "m": "02",
-"q": "What is the range of Agni-3?",
-"a": "About 3,000 km",
-"n": ""
-},
-{
-"m": "02",
-"q": "Where was the IAF's Vayu Shakti-2026 exercise held?",
-"a": "Pokhran",
-"n": ""
-},
-{
-"m": "02",
 "q": "Which site did ISRO pick as Chandrayaan-4's landing spot?",
 "a": "Mons Mouton-4, near the Moon's south pole",
 "n": ""
@@ -630,6 +618,60 @@
 "m": "01",
 "q": "What is Suryastra?",
 "a": "India's first Made-in-India universal multi-calibre rocket launcher (300 km range)",
+"n": ""
+},
+{
+"m": "12",
+"q": "Where did the IAF formally induct the HTT-40 'Ankur' basic trainer on 22 December 2026?",
+"a": "Air Force Station Tambaram (Flying Instructors' School), Chennai",
+"n": "Made by HAL; 70 ordered in 2023 for about ₹6,800 crore."
+},
+{
+"m": "12",
+"q": "Which ships did the Navy commission at Visakhapatnam on 18 December 2026?",
+"a": "INS Amini (anti-submarine shallow-water craft) and DSC A22 (diving support craft)",
+"n": ""
+},
+{
+"m": "12",
+"q": "What is 'Samudra Prachet', inducted in December 2026?",
+"a": "The Coast Guard's second indigenous Pollution Control Vessel, built by Goa Shipyard",
+"n": ""
+},
+{
+"m": "12",
+"q": "India and the US signed an agreement on what kind of naval cooperation on 17 December 2026?",
+"a": "Submarine rescue",
+"n": ""
+},
+{
+"m": "12",
+"q": "Where was the National Military Drone Technology Hub opened in December 2026?",
+"a": "IIT Kanpur (₹500 crore initial funding)",
+"n": ""
+},
+{
+"m": "12",
+"q": "Technology for which two DRDO systems was transferred to BEL in December 2026?",
+"a": "Pralay missile and QRSAM",
+"n": ""
+},
+{
+"m": "12",
+"q": "To what depth did the submersible Matsya-6000 complete trials in December 2026?",
+"a": "503 metres (Samudrayaan mission)",
+"n": ""
+},
+{
+"m": "02",
+"q": "What is the range of Agni-3?",
+"a": "About 3,000 km",
+"n": ""
+},
+{
+"m": "02",
+"q": "Where was the IAF's Vayu Shakti-2026 exercise held?",
+"a": "Pokhran",
 "n": ""
 }
 ]
