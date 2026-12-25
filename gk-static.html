@@ -39,6 +39,7 @@ h1,h2{font-family:"IBM Plex Serif",Georgia,serif;line-height:1.12;margin:0;text-
 .tag{display:flex;gap:8px;align-items:center;font-size:12.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--acc);margin-bottom:4px}
 .tag .m{color:var(--mute);font-weight:600}
 .q{margin:0 0 8px;font-weight:600;font-size:17.5px}
+.sn{display:inline-block;min-width:2.2em;margin-right:4px;padding:1px 7px;border-radius:7px;background:var(--band);color:#fff;font-size:14.5px;font-weight:700;text-align:center;vertical-align:1px}
 .a{margin:0;font-weight:700;color:var(--ans)}
 .n{margin:4px 0 0;color:var(--mute);font-size:15.5px}
 .row{display:flex;gap:8px;align-items:center;margin-top:10px;flex-wrap:wrap}
@@ -146,7 +147,7 @@ function render(){
   $("meta").textContent=`${r.length} shown · ${k} of ${ALL.length} known`;
   $("list").innerHTML=r.length?r.slice(0,shown).map((it,ix)=>{const id=esc(key(it));const kn=known.has(key(it));return `<li class="card${kn?" known":""}${mode==="test"?" hidden-ans":""}${TTS.on&&ix===TTS.i?" now":""}" data-i="${ix}">
     <div class="tag">${esc(sub==="all"?it.t:"")}<span class="m">${esc(it.tp)}</span></div>
-    <p class="q">${esc(it.q)}</p><p class="a">${esc(it.a)}</p>${it.n?`<p class="n">${esc(it.n)}</p>`:""}
+    <p class="q"><span class="sn">${ix+1}.</span> ${esc(it.q)}</p><p class="a">${esc(it.a)}</p>${it.n?`<p class="n">${esc(it.n)}</p>`:""}
     <div class="row">${mode==="test"?`<button class="reveal">Show answer</button>`:""}<label class="know"><input type="checkbox" data-k="${id}"${kn?" checked":""}> I know this</label></div></li>`}).join(""):`<li class="empty">Nothing matches. Clear the search or pick another topic.</li>`;
   $("list").querySelectorAll(".reveal").forEach(b=>b.onclick=()=>{b.closest(".card").classList.remove("hidden-ans");b.remove()});
   $("list").querySelectorAll(".know input").forEach(c=>c.onchange=()=>{c.checked?known.add(c.dataset.k):known.delete(c.dataset.k);store.set("sgk-known",[...known]);c.closest(".card").classList.toggle("known",c.checked);$("meta").textContent=`${r.length} shown · ${ALL.filter(i=>known.has(key(i))).length} of ${ALL.length} known`});
