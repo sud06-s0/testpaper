@@ -33,6 +33,7 @@ h1,h2{font-family:"IBM Plex Serif",Georgia,serif;line-height:1.12;margin:0;text-
 .modes{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:16px}
 .modes .on{border-color:var(--acc);background:var(--accbg);color:var(--acc);font-weight:600}
 .meta{color:var(--mute);font-size:15px;margin-left:auto}
+.rr{margin:-6px 0 16px}.rr a{color:var(--acc);font-weight:700;text-underline-offset:3px}
 .list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
 .card{background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:14px 16px}
 .card.known{opacity:.6}
@@ -76,6 +77,7 @@ body.playing{padding-bottom:150px}
     <h1>Static GK, by subject</h1>
     <p id="lead">January to December 2026, as questions with answers. Read through a subject, or switch to “Test me” to hide answers. Tick what you know, then hide those to revise the rest. Press “Listen” to hear them read out one by one.</p>
   </section>
+  <p class="rr"><a href="rapid.html">Short on time? Revise all CA and static GK in one hour →</a></p>
   <div class="subs" id="subs" role="group" aria-label="Subjects"></div>
   <div class="tools">
     <input id="q" type="search" placeholder="Search, e.g. Article 21, Ganga, Plassey" aria-label="Search questions">

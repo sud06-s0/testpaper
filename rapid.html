@@ -1,0 +1,162 @@
+<!-- rapid.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>1-hour GK revision — WBPSC Clerkship</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f7f6f2,#111216);--ink:light-dark(#121318,#f0f0f4);--mute:light-dark(#4f525c,#b4b7c3);--line:light-dark(#dcdad1,#2c2e36);--card:light-dark(#ffffff,#18191f);--band:#15171e;--acc:light-dark(#0b6b5c,#5fd3b5);--accbg:light-dark(#e3f4ef,#13302a);--ans:light-dark(#8a1d4b,#ff8fb4)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "IBM Plex Sans",system-ui,sans-serif}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;border-radius:10px;min-height:44px;background:var(--card);border:1.5px solid var(--line);padding:0 14px;font-weight:600}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+h1,h2,h3{font-family:"IBM Plex Serif",Georgia,serif;line-height:1.15;margin:0;text-wrap:balance}
+.top{position:sticky;top:0;z-index:5;background:var(--band);color:#f3f3f6;padding:10px max(4vw,14px);display:flex;align-items:center;gap:10px}
+.top b{font-size:16px}.top .sp{flex:1}
+.top a{color:#f3f3f6;border:1.5px solid #454857;border-radius:10px;padding:9px 12px;text-decoration:none;font-weight:600;white-space:nowrap;font-size:15px}
+@media (max-width:640px){.top .lg{display:none}}
+.bar{position:sticky;top:62px;z-index:4;height:6px;background:var(--line)}
+.bar i{display:block;height:100%;width:0;background:var(--acc);transition:width .2s}
+.wrap{max-width:1180px;margin:0 auto;padding:clamp(18px,3vw,34px) max(4vw,14px) 70px}
+.intro h1{font-size:clamp(28px,4.4vw,42px);margin-bottom:8px}
+.intro p{color:var(--mute);margin:0 0 14px;max-width:70ch}
+.plan{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:8px;margin:0 0 16px;padding:0;list-style:none}
+.plan a{display:flex;justify-content:space-between;gap:8px;align-items:center;padding:10px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--card);text-decoration:none;color:var(--ink);font-weight:600;font-size:15.5px}
+.plan a small{color:var(--mute);font-weight:500;white-space:nowrap}
+.plan a.done{border-color:var(--acc);background:var(--accbg)}
+.plan a.done small::before{content:"✓ ";color:var(--acc);font-weight:700}
+.tools{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:22px}
+.tools input[type=search]{flex:1 1 240px;min-height:44px;border-radius:10px;border:1.5px solid var(--line);background:var(--card);padding:0 12px}
+.tools label{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--card);font-weight:600;font-size:15.5px;cursor:pointer}
+.tools input[type=checkbox]{width:20px;height:20px;accent-color:var(--acc)}
+.part{font-size:14px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--acc);margin:34px 0 4px}
+.sec{background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:16px 18px 10px;margin-bottom:16px;scroll-margin-top:80px}
+.sec>header{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px;margin-bottom:8px}
+.sec h2{font-size:clamp(22px,3vw,27px)}
+.sec header small{color:var(--mute);font-size:15px}
+.sec header button{margin-left:auto;min-height:40px;font-size:15px}
+.sec.done{border-color:var(--acc)}
+.sec.done header button{background:var(--accbg);border-color:var(--acc);color:var(--acc)}
+.sec h3{font-family:"IBM Plex Sans",system-ui,sans-serif;font-size:14.5px;font-weight:700;color:var(--mute);text-transform:uppercase;letter-spacing:.06em;margin:14px 0 4px;column-span:all}
+.ln{columns:2 430px;column-gap:34px}
+.ln p{margin:0;padding:6px 0;border-bottom:1px solid var(--line);break-inside:avoid;font-size:16.5px}
+.ln .m{display:inline-block;min-width:2.6em;color:var(--mute);font-size:13.5px;font-weight:700;text-transform:uppercase}
+.ln b{color:var(--ans);font-weight:700}
+.ln .n{display:block;color:var(--mute);font-size:14.5px;margin-top:2px}
+body:not(.notes) .ln .n{display:none}
+mark{background:light-dark(#fff1a8,#5a4a00);color:inherit;border-radius:3px}
+.empty{color:var(--mute)}
+.hide{display:none!important}
+@media print{
+  .top,.bar,.tools,.plan,.sec header button,.intro p{display:none!important}
+  body{background:#fff;color:#000;font-size:10.5px}
+  .wrap{max-width:none;padding:0}
+  .intro h1{font-size:18px}
+  .sec{border:none;padding:0;margin:0 0 6px}
+  .sec h2{font-size:14px}
+  .ln{columns:2;column-gap:16px}
+  .ln p{font-size:10.5px;padding:1.5px 0}
+  .ln b{color:#000}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <b>1-hour revision</b><div class="sp"></div>
+  <a href="ca-2026.html">2026 CA</a>
+  <a href="gk-static.html">Static GK</a>
+  <a class="lg" href="index.html">Mock tests</a>
+</header>
+<div class="bar" aria-hidden="true"><i id="prog"></i></div>
+<main class="wrap">
+  <section class="intro">
+    <h1>All GK in one hour</h1>
+    <p id="lead">Loading…</p>
+  </section>
+  <ul class="plan" id="plan"></ul>
+  <div class="tools">
+    <input type="search" id="q" placeholder="Search any word, e.g. Padma, Bankura, 1911" aria-label="Search">
+    <label><input type="checkbox" id="notes"> Show extra notes</label>
+    <button id="print" type="button">Print / save PDF</button>
+  </div>
+  <div id="out"></div>
+  <p class="empty hide" id="none">Nothing matches that search.</p>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const MN=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+const SEC_PER_LINE=1.5;
+const store={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+// Turn a full question into a short cue: drop the question word, keep the facts.
+function cue(q){
+  let s=String(q).trim().replace(/\s+/g," ").replace(/\?$/,"");
+  const rules=[
+    [/^How many /i,"No. of "],[/^How much /i,"Amount: "],[/^How long /i,"Length: "],[/^How old /i,"Age: "],
+    [/^(Who|What|Which|When|Where|Why|How)( one)? (is|was|are|were|did|does|do|has|have|had|will|would|can|could) (the |a |an )?/i,""],
+    [/^(Who|What|Which|When|Where|Whom|Whose) (the |a |an )?/i,""],
+    [/^Name the /i,""]
+  ];
+  for(const [r,t] of rules){if(r.test(s)){s=s.replace(r,t);break}}
+  s=s.replace(/^(the|a|an) /i,"");
+  return s.charAt(0).toUpperCase()+s.slice(1);
+}
+
+let SECS=[],done=new Set(store.get("rr-done",[]));
+function mins(n){const m=Math.round(n*SEC_PER_LINE/60);return m<1?"under 1 min":`${m} min`}
+
+async function load(){
+  const [ci,si]=await Promise.all([fetch("ca2026/index.json").then(r=>r.json()),fetch("static/index.json").then(r=>r.json())]);
+  const caF=await Promise.all(ci.subjects.map(s=>fetch(`ca2026/${s.id}.json`).then(r=>r.json())));
+  const stF=await Promise.all(si.subjects.map(s=>fetch(`static/${s.id}.json`).then(r=>r.json())));
+  ci.subjects.forEach((s,i)=>{
+    const items=caF[i].items.map((it,k)=>({...it,k})).sort((a,b)=>(+a.m-+b.m)||(a.k-b.k));
+    SECS.push({id:"ca-"+s.id,part:"Current affairs 2026",title:s.short||s.title,items,ca:true});
+  });
+  si.subjects.forEach((s,i)=>{
+    const order=[],by={};
+    stF[i].items.forEach(it=>{const t=it.tp||"Other";if(!by[t]){by[t]=[];order.push(t)}by[t].push(it)});
+    SECS.push({id:"st-"+s.id,part:"Static GK",title:s.short||s.title,items:order.flatMap(t=>by[t]),ca:false});
+  });
+  const total=SECS.reduce((a,s)=>a+s.items.length,0);
+  $("lead").textContent=`Every question from the 2026 current affairs and static GK pages (${total.toLocaleString("en-IN")} facts, current affairs up to ${new Date(ci.asof).toLocaleDateString("en-IN",{day:"numeric",month:"long"})}), cut to one line each: the clue, then the answer in colour. About 1.5 seconds a line gets you through in about an hour. Tick each block as you finish it.`;
+  render();
+}
+
+function render(){
+  const term=$("q").value.trim().toLowerCase();
+  const hl=s=>{const e=esc(s);if(!term)return e;const t=esc(term).replace(/[.*+?^${}()|[\]\\]/g,"\\$&");return e.replace(new RegExp(t,"gi"),m=>`<mark>${m}</mark>`)};
+  let html="",part="",any=false,plan="";
+  for(const s of SECS){
+    const its=term?s.items.filter(it=>(it.q+" "+it.a+" "+(it.n||"")).toLowerCase().includes(term)):s.items;
+    const dn=done.has(s.id);
+    plan+=`<li><a href="#${s.id}" class="${dn?"done":""}">${esc(s.title)}<small>${s.items.length} · ${mins(s.items.length)}</small></a></li>`;
+    if(!its.length)continue;any=true;
+    if(s.part!==part){part=s.part;html+=`<p class="part">${esc(part)}</p>`}
+    let body="",grp="";
+    for(const it of its){
+      if(!s.ca&&it.tp!==grp){grp=it.tp;body+=`<h3>${esc(grp||"Other")}</h3>`}
+      const m=s.ca?`<span class="m">${MN[+it.m-1]||""}</span>`:"";
+      body+=`<p>${m}${hl(cue(it.q))} → <b>${hl(it.a)}</b>${it.n?`<span class="n">${hl(it.n)}</span>`:""}</p>`;
+    }
+    html+=`<section class="sec${dn?" done":""}" id="${s.id}"><header><h2>${esc(s.title)}</h2><small>${its.length} facts · ${mins(its.length)}</small><button type="button" data-d="${s.id}">${dn?"✓ Done":"Mark done"}</button></header><div class="ln">${body}</div></section>`;
+  }
+  $("out").innerHTML=html;$("plan").innerHTML=plan;$("none").classList.toggle("hide",any);
+  $("out").querySelectorAll("[data-d]").forEach(b=>b.onclick=()=>{const id=b.dataset.d;done.has(id)?done.delete(id):done.add(id);store.set("rr-done",[...done]);render();});
+  prog();
+}
+function prog(){const h=document.documentElement;const p=h.scrollHeight-h.clientHeight;$("prog").style.width=(p>0?h.scrollTop/p*100:0)+"%"}
+addEventListener("scroll",prog,{passive:true});
+let tmr;$("q").oninput=()=>{clearTimeout(tmr);tmr=setTimeout(render,180)};
+$("notes").checked=store.get("rr-notes",false);document.body.classList.toggle("notes",$("notes").checked);
+$("notes").onchange=e=>{document.body.classList.toggle("notes",e.target.checked);store.set("rr-notes",e.target.checked)};
+$("print").onclick=()=>print();
+load().catch(()=>{$("lead").textContent="Could not load the questions. Check your connection and reload."});
+</script>
+</body>
+</html>
