@@ -1,0 +1,292 @@
+<!-- formulas.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Arithmetic formulas — WBPSC Clerkship</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:wght@500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f7f6f2,#111216);--ink:light-dark(#121318,#f0f0f4);--mute:light-dark(#4f525c,#b4b7c3);--line:light-dark(#dcdad1,#2c2e36);--card:light-dark(#ffffff,#18191f);--band:#15171e;--acc:light-dark(#0b6b5c,#5fd3b5);--accbg:light-dark(#e3f4ef,#13302a);--ans:light-dark(#8a1d4b,#ff8fb4)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "IBM Plex Sans",system-ui,sans-serif}
+button{font:inherit;color:inherit;cursor:pointer;border-radius:10px;min-height:44px;background:var(--card);border:1.5px solid var(--line);padding:0 14px;font-weight:600}
+button:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+h1,h2{font-family:"IBM Plex Serif",Georgia,serif;line-height:1.15;margin:0;text-wrap:balance}
+.top{position:sticky;top:0;z-index:5;background:var(--band);color:#f3f3f6;padding:10px max(4vw,14px);display:flex;align-items:center;gap:10px}
+.top b{font-size:16px}.top .sp{flex:1}
+.top a{color:#f3f3f6;border:1.5px solid #454857;border-radius:10px;padding:9px 12px;text-decoration:none;font-weight:600;white-space:nowrap;font-size:15px}
+@media (max-width:640px){.top .lg{display:none}}
+.wrap{max-width:1180px;margin:0 auto;padding:clamp(18px,3vw,34px) max(4vw,14px) 70px}
+.intro h1{font-size:clamp(28px,4.4vw,42px);margin-bottom:8px}
+.intro p{color:var(--mute);margin:0 0 14px;max-width:70ch}
+.jump{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px;padding:0;list-style:none}
+.jump a{display:inline-block;padding:8px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);text-decoration:none;font-weight:600;font-size:15px}
+.grid{columns:2 470px;column-gap:16px}
+.sec{break-inside:avoid;background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:16px 18px 12px;margin:0 0 16px;scroll-margin-top:76px}
+.sec h2{font-size:clamp(21px,2.6vw,25px);margin-bottom:8px;display:flex;gap:10px;align-items:baseline}
+.sec h2 span{font-family:"IBM Plex Sans",sans-serif;font-size:14px;font-weight:700;color:#fff;background:var(--band);border-radius:7px;padding:1px 8px}
+.sec ul{margin:0;padding:0;list-style:none}
+.sec li{padding:7px 0;border-bottom:1px solid var(--line)}
+.sec li:last-child{border-bottom:0}
+.f{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:16px;color:var(--ans);font-weight:500}
+.t{display:block;color:var(--mute);font-size:15px}
+.tip{background:var(--accbg);border-radius:9px;padding:8px 10px;margin-top:8px;font-size:15.5px}
+.tip b{color:var(--acc)}
+table{border-collapse:collapse;width:100%;font-size:15.5px;margin-top:4px}
+td,th{border:1px solid var(--line);padding:4px 7px;text-align:left}
+th{background:var(--accbg)}
+.tools{margin:0 0 18px}
+.tw{overflow-x:auto;margin-top:6px}
+.f{overflow-wrap:break-word}
+.sec{min-width:0}
+@media print{
+  .top,.jump,.tools,.intro p{display:none!important}
+  body{background:#fff;color:#000;font-size:10.5px}
+  .wrap{max-width:none;padding:0}.intro h1{font-size:17px}
+  .grid{columns:2;column-gap:10px}
+  .sec{border:1px solid #999;padding:6px 8px;margin-bottom:6px;border-radius:6px}
+  .sec h2{font-size:13px;margin-bottom:2px}.sec h2 span{color:#000;background:none;padding:0}
+  .sec li{padding:2px 0}.f{font-size:10.5px;color:#000}.t{font-size:9.5px}.tip{font-size:9.5px;padding:3px 5px}
+  table{font-size:9.5px}td,th{padding:1px 4px}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <b>Maths formulas</b><div class="sp"></div>
+  <a class="lg" href="rapid.html">1-hr GK</a>
+  <a href="index.html">Mock tests</a>
+</header>
+<main class="wrap">
+  <section class="intro">
+    <h1>Every Arithmetic formula for Part I</h1>
+    <p>All the formulas for the topics in the Clerkship Part I Arithmetic syllabus (Madhyamik standard), one topic per box. The formula is in colour, with a short line on when to use it underneath. Green boxes are the shortcuts that save the most time.</p>
+  </section>
+  <div class="tools"><button type="button" onclick="print()">Print / save PDF</button></div>
+  <ul class="jump" id="jump"></ul>
+  <div class="grid" id="grid">
+
+<section class="sec" id="num"><h2><span>1</span>Number system</h2><ul>
+<li><span class="f">Sum 1+2+…+n = n(n+1)/2</span></li>
+<li><span class="f">Sum of squares 1²+…+n² = n(n+1)(2n+1)/6</span></li>
+<li><span class="f">Sum of cubes 1³+…+n³ = [n(n+1)/2]²</span></li>
+<li><span class="f">First n odd numbers = n²</span> <span class="f">· first n even = n(n+1)</span></li>
+<li><span class="f">Dividend = Divisor × Quotient + Remainder</span></li>
+<li><span class="f">Terms in a range = (Last − First)/Gap + 1</span><span class="t">How many numbers between, multiples of k from a to b, etc.</span></li>
+<li><span class="f">N = aᵖ·bᵠ·cʳ → number of factors = (p+1)(q+1)(r+1)</span></li>
+<li><span class="f">(a+b)² = a²+2ab+b² · (a−b)² = a²−2ab+b² · a²−b² = (a+b)(a−b)</span></li>
+<li><span class="f">(a+b)³ = a³+b³+3ab(a+b) · a³+b³ = (a+b)(a²−ab+b²) · a³−b³ = (a−b)(a²+ab+b²)</span></li>
+<li><span class="f">Recurring: 0.aaa… = a/9 · 0.ababab… = ab/99 · 0.abbb… = (ab − a)/90</span></li>
+</ul>
+<div class="tip"><b>Divisibility:</b> 2 last digit even · 3 digit sum ÷3 · 4 last two ÷4 · 5 ends 0/5 · 6 by 2 and 3 · 8 last three ÷8 · 9 digit sum ÷9 · 11 (odd-place sum − even-place sum) = 0 or ÷11.</div>
+</section>
+
+<section class="sec" id="hcf"><h2><span>2</span>HCF and LCM</h2><ul>
+<li><span class="f">HCF × LCM = product of the two numbers</span><span class="t">Only for two numbers.</span></li>
+<li><span class="f">HCF of fractions = HCF of numerators / LCM of denominators</span></li>
+<li><span class="f">LCM of fractions = LCM of numerators / HCF of denominators</span></li>
+<li><span class="f">Largest number dividing a, b, c leaving same remainder = HCF(a−b, b−c, c−a)</span></li>
+<li><span class="f">Largest number dividing a, b leaving remainders r₁, r₂ = HCF(a−r₁, b−r₂)</span></li>
+<li><span class="f">Smallest number that leaves remainder r when divided by x, y, z = LCM(x,y,z) + r</span></li>
+<li><span class="f">Smallest number with x−a = y−b = k for all = LCM − k</span><span class="t">e.g. leaves 3 by 5, 4 by 6 → LCM(5,6) − 2.</span></li>
+<li><span class="f">Bells/lights together again after LCM of the intervals</span></li>
+</ul></section>
+
+<section class="sec" id="frac"><h2><span>3</span>Fractions, decimals, simplification</h2><ul>
+<li><span class="f">BODMAS: Brackets → Of → Division → Multiplication → Addition → Subtraction</span></li>
+<li><span class="f">a/b &gt; c/d if ad &gt; bc</span><span class="t">Cross-multiply to compare fractions.</span></li>
+<li><span class="f">Mixed: a b/c = (ac + b)/c</span></li>
+<li><span class="f">Decimal places in product = sum of decimal places</span></li>
+</ul></section>
+
+<section class="sec" id="sq"><h2><span>4</span>Squares, roots, indices</h2><ul>
+<li><span class="f">aᵐ·aⁿ = aᵐ⁺ⁿ · aᵐ/aⁿ = aᵐ⁻ⁿ · (aᵐ)ⁿ = aᵐⁿ</span></li>
+<li><span class="f">a⁰ = 1 · a⁻ⁿ = 1/aⁿ · a^(1/n) = ⁿ√a · (ab)ⁿ = aⁿbⁿ</span></li>
+<li><span class="f">√(ab) = √a·√b · √(a/b) = √a/√b</span></li>
+<li><span class="f">1/(√a+√b) = (√a−√b)/(a−b)</span><span class="t">Rationalise the denominator.</span></li>
+<li><span class="f">Square ends in 5: (n5)² = n(n+1) then 25</span><span class="t">65² → 6×7 = 42 → 4225.</span></li>
+<li><span class="f">Perfect squares end only in 0,1,4,5,6,9</span></li>
+</ul>
+<div class="tw"><table><tr><th>n</th><td>11</td><td>12</td><td>13</td><td>14</td><td>15</td><td>16</td><td>17</td><td>18</td><td>19</td><td>21</td><td>23</td><td>25</td></tr>
+<tr><th>n²</th><td>121</td><td>144</td><td>169</td><td>196</td><td>225</td><td>256</td><td>289</td><td>324</td><td>361</td><td>441</td><td>529</td><td>625</td></tr></table></div>
+<div class="tw"><table><tr><th>n</th><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td><td>11</td><td>12</td></tr>
+<tr><th>n³</th><td>8</td><td>27</td><td>64</td><td>125</td><td>216</td><td>343</td><td>512</td><td>729</td><td>1000</td><td>1331</td><td>1728</td></tr></table></div>
+</section>
+
+<section class="sec" id="avg"><h2><span>5</span>Average</h2><ul>
+<li><span class="f">Average = Sum / Number</span> <span class="f">· Sum = Average × Number</span></li>
+<li><span class="f">Average of n consecutive numbers = (first + last)/2</span></li>
+<li><span class="f">Average of first n natural numbers = (n+1)/2</span></li>
+<li><span class="f">Combined average = (n₁a₁ + n₂a₂)/(n₁ + n₂)</span></li>
+<li><span class="f">New person's value = old average ± (number × change)</span><span class="t">Joins and average rises by x: new = old avg + (new count)·x. Replaces one: new = removed + n·x.</span></li>
+<li><span class="f">Average speed (equal distances) = 2xy/(x+y)</span></li>
+</ul></section>
+
+<section class="sec" id="ratio"><h2><span>6</span>Ratio and proportion</h2><ul>
+<li><span class="f">a:b = c:d ⇔ ad = bc</span><span class="t">Product of extremes = product of means.</span></li>
+<li><span class="f">Mean proportional of a, b = √(ab)</span></li>
+<li><span class="f">Third proportional of a, b = b²/a</span> <span class="f">· Fourth of a, b, c = bc/a</span></li>
+<li><span class="f">a:b and b:c → a:b:c: scale both so the b terms match</span><span class="t">2:3 and 4:5 → 8:12:15.</span></li>
+<li><span class="f">Share of A in ratio a:b of total T = T·a/(a+b)</span></li>
+<li><span class="f">Number added to a, b, c, d to make them proportional x = (bc − ad)/(a + d − b − c)</span></li>
+<li><span class="f">Duplicate a²:b² · Sub-duplicate √a:√b · Triplicate a³:b³ · Inverse b:a</span></li>
+<li><span class="f">Coins: 1 ₹ = 2 × 50 p = 4 × 25 p</span><span class="t">Convert ratio of coin numbers to value ratio first.</span></li>
+</ul></section>
+
+<section class="sec" id="pct"><h2><span>7</span>Percentage</h2><ul>
+<li><span class="f">x% of y = xy/100 = y% of x</span></li>
+<li><span class="f">A is what % of B = (A/B) × 100</span></li>
+<li><span class="f">% change = (Change / Original) × 100</span></li>
+<li><span class="f">Successive changes a% and b%: net = a + b + ab/100</span><span class="t">Use − sign for a fall. +10, −10 → −1%.</span></li>
+<li><span class="f">A is r% more than B → B is r/(100+r) × 100 % less than A</span></li>
+<li><span class="f">A is r% less than B → B is r/(100−r) × 100 % more than A</span></li>
+<li><span class="f">Price up r%: cut use by r/(100+r) × 100 % to keep spend same</span></li>
+<li><span class="f">Population after n years = P(1 + r/100)ⁿ · n years ago = P/(1 + r/100)ⁿ</span></li>
+<li><span class="f">Depreciation: value = P(1 − r/100)ⁿ</span></li>
+<li><span class="f">Passing marks: if x% fails by a and y% gets b more, max = 100(a+b)/(y−x)</span></li>
+</ul>
+<div class="tw"><table><tr><th>Fraction</th><td>1/2</td><td>1/3</td><td>1/4</td><td>1/5</td><td>1/6</td><td>1/7</td><td>1/8</td><td>1/9</td><td>1/11</td><td>1/12</td></tr>
+<tr><th>%</th><td>50</td><td>33⅓</td><td>25</td><td>20</td><td>16⅔</td><td>14²⁄₇</td><td>12½</td><td>11⅑</td><td>9¹⁄₁₁</td><td>8⅓</td></tr></table></div>
+</section>
+
+<section class="sec" id="pl"><h2><span>8</span>Profit, loss and discount</h2><ul>
+<li><span class="f">Profit = SP − CP · Loss = CP − SP</span></li>
+<li><span class="f">Profit % = Profit/CP × 100 · Loss % = Loss/CP × 100</span><span class="t">Always on CP unless told otherwise.</span></li>
+<li><span class="f">SP = CP × (100 + P%)/100 · SP = CP × (100 − L%)/100</span></li>
+<li><span class="f">CP = SP × 100/(100 + P%) · CP = SP × 100/(100 − L%)</span></li>
+<li><span class="f">Same SP, one at x% profit, one at x% loss → always loss of x²/100 %</span></li>
+<li><span class="f">False weight: gain % = (True − False)/False × 100</span></li>
+<li><span class="f">CP of x items = SP of y items → profit % = (x − y)/y × 100</span></li>
+<li><span class="f">Discount = MP − SP · Discount % = Discount/MP × 100</span><span class="t">Discount is always on Marked Price.</span></li>
+<li><span class="f">SP = MP × (100 − d%)/100</span></li>
+<li><span class="f">Successive discounts a%, b%: single = a + b − ab/100</span></li>
+<li><span class="f">MP/CP = (100 + P%)/(100 − d%)</span></li>
+</ul></section>
+
+<section class="sec" id="si"><h2><span>9</span>Simple interest</h2><ul>
+<li><span class="f">SI = P × R × T / 100</span></li>
+<li><span class="f">Amount A = P + SI = P(1 + RT/100)</span></li>
+<li><span class="f">P = 100·SI/(RT) · R = 100·SI/(PT) · T = 100·SI/(PR)</span></li>
+<li><span class="f">Sum becomes n times in T years → R = 100(n − 1)/T</span></li>
+<li><span class="f">Doubles in T years → becomes n times in (n − 1)·T years</span></li>
+<li><span class="f">Instalment (equal annual x) for debt: A = x·n + (x·R/100)·[n(n−1)/2]</span></li>
+</ul></section>
+
+<section class="sec" id="ci"><h2><span>10</span>Compound interest</h2><ul>
+<li><span class="f">A = P(1 + R/100)ᵀ · CI = A − P</span></li>
+<li><span class="f">Half-yearly: rate R/2, time 2T · Quarterly: R/4, time 4T</span></li>
+<li><span class="f">Rates differ each year: A = P(1+R₁/100)(1+R₂/100)(1+R₃/100)</span></li>
+<li><span class="f">CI − SI for 2 years = P(R/100)²</span></li>
+<li><span class="f">CI − SI for 3 years = P(R/100)²(3 + R/100)</span></li>
+<li><span class="f">Effective 2-year CI rate = 2R + R²/100 %</span></li>
+<li><span class="f">Doubles in n years → 4 times in 2n, 8 times in 3n</span></li>
+<li><span class="f">Fraction time: 2½ years = P(1+R/100)²(1 + R/200)</span></li>
+</ul>
+<div class="tip"><b>Quick CI on ₹100:</b> 5% → 2 yrs 10.25, 3 yrs 15.7625 · 10% → 21, 33.1 · 20% → 44, 72.8.</div>
+</section>
+
+<section class="sec" id="part"><h2><span>11</span>Partnership</h2><ul>
+<li><span class="f">Profit ratio = Capital₁ × Time₁ : Capital₂ × Time₂</span></li>
+<li><span class="f">Same time → profit ratio = capital ratio</span></li>
+<li><span class="f">Working partner: take salary out first, then split the rest by ratio</span></li>
+</ul></section>
+
+<section class="sec" id="work"><h2><span>12</span>Time and work, pipes</h2><ul>
+<li><span class="f">A does a job in n days → 1 day's work = 1/n</span></li>
+<li><span class="f">A and B together = ab/(a + b) days</span></li>
+<li><span class="f">A, B, C together = abc/(ab + bc + ca) days</span></li>
+<li><span class="f">M₁D₁H₁/W₁ = M₂D₂H₂/W₂</span><span class="t">Men × days × hours per work; the main "chain rule".</span></li>
+<li><span class="f">A is k times as efficient as B → A takes 1/k of B's time</span></li>
+<li><span class="f">Wages are shared in the ratio of work done (efficiency × days)</span></li>
+<li><span class="f">Pipes: filling +1/a, leak/outlet −1/b · net time = ab/(b − a)</span></li>
+</ul>
+<div class="tip"><b>LCM method:</b> take total work = LCM of the days. A 12 days, B 18 → work 36, A = 3/day, B = 2/day → together 36/5 = 7.2 days.</div>
+</section>
+
+<section class="sec" id="tsd"><h2><span>13</span>Time, speed and distance</h2><ul>
+<li><span class="f">Distance = Speed × Time</span></li>
+<li><span class="f">km/h → m/s: × 5/18 · m/s → km/h: × 18/5</span></li>
+<li><span class="f">Average speed = Total distance / Total time</span></li>
+<li><span class="f">Equal distances at x and y → 2xy/(x + y)</span></li>
+<li><span class="f">Same direction relative speed = a − b · opposite = a + b</span></li>
+<li><span class="f">Speed ratio a:b → time ratio b:a (same distance)</span></li>
+<li><span class="f">Late/early: D = (S₁S₂/(S₂ − S₁)) × time difference</span></li>
+<li><span class="f">After meeting, take t₁ and t₂ to finish: S₁/S₂ = √(t₂/t₁)</span></li>
+</ul></section>
+
+<section class="sec" id="train"><h2><span>14</span>Trains</h2><ul>
+<li><span class="f">Pass a pole/man: time = train length / speed</span></li>
+<li><span class="f">Pass a platform/bridge: time = (train + platform) / speed</span></li>
+<li><span class="f">Two trains, opposite: (L₁ + L₂)/(S₁ + S₂)</span></li>
+<li><span class="f">Two trains, same direction: (L₁ + L₂)/(S₁ − S₂)</span></li>
+</ul><div class="tip"><b>Always</b> change km/h to m/s (× 5/18) when lengths are in metres.</div></section>
+
+<section class="sec" id="boat"><h2><span>15</span>Boats and streams</h2><ul>
+<li><span class="f">Downstream = u + v · Upstream = u − v</span><span class="t">u = boat in still water, v = stream.</span></li>
+<li><span class="f">u = (Down + Up)/2 · v = (Down − Up)/2</span></li>
+<li><span class="f">Round trip of distance d each way: time = d/(u+v) + d/(u−v)</span></li>
+</ul></section>
+
+<section class="sec" id="mix"><h2><span>16</span>Mixture and alligation</h2><ul>
+<li><span class="f">Cheaper : Dearer = (Dearer − Mean) : (Mean − Cheaper)</span></li>
+<li><span class="f">Replace x litres of a vessel of V litres n times: pure left = V(1 − x/V)ⁿ</span></li>
+<li><span class="f">Mixing two ratios: convert to same total quantity, then add parts</span></li>
+</ul></section>
+
+<section class="sec" id="age"><h2><span>17</span>Ages and numbers</h2><ul>
+<li><span class="f">Age difference never changes</span></li>
+<li><span class="f">Present age x → n years ago x − n, n years later x + n</span></li>
+<li><span class="f">Two-digit number = 10a + b · reversed = 10b + a · difference = 9(a − b)</span></li>
+<li><span class="f">Sum S, difference D → larger (S + D)/2, smaller (S − D)/2</span></li>
+<li><span class="f">x + 1/x = k → x² + 1/x² = k² − 2</span></li>
+</ul></section>
+
+<section class="sec" id="area"><h2><span>18</span>Mensuration — area (2D)</h2><ul>
+<li><span class="f">Rectangle: A = l × b · P = 2(l + b) · diagonal = √(l² + b²)</span></li>
+<li><span class="f">Square: A = a² = d²/2 · P = 4a · diagonal = a√2</span></li>
+<li><span class="f">Triangle: A = ½ × base × height</span></li>
+<li><span class="f">Heron: s = (a+b+c)/2, A = √[s(s−a)(s−b)(s−c)]</span></li>
+<li><span class="f">Equilateral: A = (√3/4)a² · height = (√3/2)a</span></li>
+<li><span class="f">Right triangle: hyp² = base² + perpendicular²</span><span class="t">Triples: 3-4-5, 5-12-13, 8-15-17, 7-24-25.</span></li>
+<li><span class="f">Parallelogram: A = base × height</span></li>
+<li><span class="f">Rhombus: A = ½ d₁d₂ · side = ½√(d₁² + d₂²)</span></li>
+<li><span class="f">Trapezium: A = ½ (sum of parallel sides) × height</span></li>
+<li><span class="f">Circle: A = πr² · circumference = 2πr</span><span class="t">π = 22/7 or 3.14.</span></li>
+<li><span class="f">Semicircle: A = πr²/2 · perimeter = πr + 2r</span></li>
+<li><span class="f">Sector (angle θ): A = (θ/360)πr² · arc = (θ/360)2πr</span></li>
+<li><span class="f">Ring: A = π(R² − r²)</span></li>
+<li><span class="f">Path of width w outside l×b: (l + 2w)(b + 2w) − lb</span></li>
+<li><span class="f">Wheel: distance in one turn = 2πr · turns = distance/2πr</span></li>
+<li><span class="f">Sides up x%: area up (2x + x²/100)%</span></li>
+</ul></section>
+
+<section class="sec" id="vol"><h2><span>19</span>Mensuration — volume (3D)</h2><ul>
+<li><span class="f">Cuboid: V = lbh · TSA = 2(lb + bh + hl) · diagonal = √(l²+b²+h²)</span></li>
+<li><span class="f">Four walls of a room = 2h(l + b)</span></li>
+<li><span class="f">Cube: V = a³ · TSA = 6a² · diagonal = a√3</span></li>
+<li><span class="f">Cylinder: V = πr²h · CSA = 2πrh · TSA = 2πr(r + h)</span></li>
+<li><span class="f">Cone: V = ⅓πr²h · slant l = √(r² + h²) · CSA = πrl · TSA = πr(r + l)</span></li>
+<li><span class="f">Sphere: V = 4/3 πr³ · SA = 4πr²</span></li>
+<li><span class="f">Hemisphere: V = 2/3 πr³ · CSA = 2πr² · TSA = 3πr²</span></li>
+<li><span class="f">Hollow cylinder: V = πh(R² − r²)</span></li>
+<li><span class="f">Melt and recast: volume stays the same</span></li>
+<li><span class="f">1 m³ = 1000 litres · 1 litre = 1000 cm³</span></li>
+</ul></section>
+
+<section class="sec" id="unit"><h2><span>20</span>Units and calendar</h2><ul>
+<li><span class="f">1 km = 1000 m · 1 m = 100 cm · 1 hectare = 10,000 m²</span></li>
+<li><span class="f">1 kg = 1000 g · 1 quintal = 100 kg · 1 tonne = 1000 kg</span></li>
+<li><span class="f">Clock: hands overlap every 65 5⁄11 min · angle = |30H − 5.5M|</span></li>
+<li><span class="f">Leap year: ÷4 (century ÷400) · ordinary year = 1 odd day, leap = 2</span></li>
+</ul></section>
+
+  </div>
+</main>
+<script>
+const j=document.getElementById("jump");
+document.querySelectorAll(".sec").forEach(s=>{const t=s.querySelector("h2").childNodes[1].textContent.replace(/^Mensuration — /,"");j.insertAdjacentHTML("beforeend",`<li><a href="#${s.id}">${t}</a></li>`)});
+</script>
+</body>
+</html>
