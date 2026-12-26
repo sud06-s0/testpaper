@@ -38,6 +38,9 @@ table{border-collapse:collapse;width:100%;font-size:15.5px;margin-top:4px}
 td,th{border:1px solid var(--line);padding:4px 7px;text-align:left}
 th{background:var(--accbg)}
 .tools{margin:0 0 18px}
+.ex{border:1.5px dashed var(--line);border-radius:9px;padding:8px 10px;margin-top:8px;font-size:15.5px}
+.ex>b{display:block;font-size:13.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--mute)}
+.ex p{margin:3px 0}.ex p b{color:var(--ans)}
 .tw{overflow-x:auto;margin-top:6px}
 .f{overflow-wrap:break-word}
 .sec{min-width:0}
@@ -49,6 +52,7 @@ th{background:var(--accbg)}
   .sec{border:1px solid #999;padding:6px 8px;margin-bottom:6px;border-radius:6px}
   .sec h2{font-size:13px;margin-bottom:2px}.sec h2 span{color:#000;background:none;padding:0}
   .sec li{padding:2px 0}.f{font-size:10.5px;color:#000}.t{font-size:9.5px}.tip{font-size:9.5px;padding:3px 5px}
+  .ex{font-size:9.5px;padding:3px 5px;margin-top:3px}.ex p b{color:#000}
   table{font-size:9.5px}td,th{padding:1px 4px}
 }
 </style>
@@ -62,7 +66,7 @@ th{background:var(--accbg)}
 <main class="wrap">
   <section class="intro">
     <h1>Every Arithmetic formula for Part I</h1>
-    <p>All the formulas for the topics in the Clerkship Part I Arithmetic syllabus (Madhyamik standard), one topic per box. The formula is in colour, with a short line on when to use it underneath. Green boxes are the shortcuts that save the most time.</p>
+    <p>All the formulas for the topics in the Clerkship Part I Arithmetic syllabus (Madhyamik standard), one topic per box. The formula is in colour, with a short line on when to use it underneath. Green boxes are the shortcuts that save the most time, and every topic ends with worked examples.</p>
   </section>
   <div class="tools"><button type="button" onclick="print()">Print / save PDF</button></div>
   <ul class="jump" id="jump"></ul>
@@ -81,6 +85,7 @@ th{background:var(--accbg)}
 <li><span class="f">Recurring: 0.aaa… = a/9 · 0.ababab… = ab/99 · 0.abbb… = (ab − a)/90</span></li>
 </ul>
 <div class="tip"><b>Divisibility:</b> 2 last digit even · 3 digit sum ÷3 · 4 last two ÷4 · 5 ends 0/5 · 6 by 2 and 3 · 8 last three ÷8 · 9 digit sum ÷9 · 11 (odd-place sum − even-place sum) = 0 or ÷11.</div>
+<div class="ex"><b>Examples</b><p>Sum of 1 to 20 = 20×21/2 = <b>210</b>.</p><p>72 = 2³ × 3² → factors = (3+1)(2+1) = <b>12</b>.</p></div>
 </section>
 
 <section class="sec" id="hcf"><h2><span>2</span>HCF and LCM</h2><ul>
@@ -92,14 +97,18 @@ th{background:var(--accbg)}
 <li><span class="f">Smallest number that leaves remainder r when divided by x, y, z = LCM(x,y,z) + r</span></li>
 <li><span class="f">Smallest number with x−a = y−b = k for all = LCM − k</span><span class="t">e.g. leaves 3 by 5, 4 by 6 → LCM(5,6) − 2.</span></li>
 <li><span class="f">Bells/lights together again after LCM of the intervals</span></li>
-</ul></section>
+</ul>
+<div class="ex"><b>Examples</b><p>Smallest number leaving remainder 3 when divided by 4, 6, 8 = LCM 24 + 3 = <b>27</b>.</p><p>HCF 6, LCM 72, one number 18 → other = 6×72/18 = <b>24</b>.</p></div>
+</section>
 
 <section class="sec" id="frac"><h2><span>3</span>Fractions, decimals, simplification</h2><ul>
 <li><span class="f">BODMAS: Brackets → Of → Division → Multiplication → Addition → Subtraction</span></li>
 <li><span class="f">a/b &gt; c/d if ad &gt; bc</span><span class="t">Cross-multiply to compare fractions.</span></li>
 <li><span class="f">Mixed: a b/c = (ac + b)/c</span></li>
 <li><span class="f">Decimal places in product = sum of decimal places</span></li>
-</ul></section>
+</ul>
+<div class="ex"><b>Examples</b><p>8 + 12 ÷ 4 × 2 = 8 + 3 × 2 = <b>14</b> (divide first, then multiply, then add).</p><p>5/7 or 7/10? 5×10 = 50, 7×7 = 49 → <b>5/7</b> is bigger.</p></div>
+</section>
 
 <section class="sec" id="sq"><h2><span>4</span>Squares, roots, indices</h2><ul>
 <li><span class="f">aᵐ·aⁿ = aᵐ⁺ⁿ · aᵐ/aⁿ = aᵐ⁻ⁿ · (aᵐ)ⁿ = aᵐⁿ</span></li>
@@ -113,6 +122,7 @@ th{background:var(--accbg)}
 <tr><th>n²</th><td>121</td><td>144</td><td>169</td><td>196</td><td>225</td><td>256</td><td>289</td><td>324</td><td>361</td><td>441</td><td>529</td><td>625</td></tr></table></div>
 <div class="tw"><table><tr><th>n</th><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td><td>11</td><td>12</td></tr>
 <tr><th>n³</th><td>8</td><td>27</td><td>64</td><td>125</td><td>216</td><td>343</td><td>512</td><td>729</td><td>1000</td><td>1331</td><td>1728</td></tr></table></div>
+<div class="ex"><b>Examples</b><p>(2³)² × 2⁻⁴ = 2⁶⁻⁴ = 2² = <b>4</b>.</p><p>85² → 8×9 = 72, then 25 → <b>7225</b>.</p></div>
 </section>
 
 <section class="sec" id="avg"><h2><span>5</span>Average</h2><ul>
@@ -122,7 +132,9 @@ th{background:var(--accbg)}
 <li><span class="f">Combined average = (n₁a₁ + n₂a₂)/(n₁ + n₂)</span></li>
 <li><span class="f">New person's value = old average ± (number × change)</span><span class="t">Joins and average rises by x: new = old avg + (new count)·x. Replaces one: new = removed + n·x.</span></li>
 <li><span class="f">Average speed (equal distances) = 2xy/(x+y)</span></li>
-</ul></section>
+</ul>
+<div class="ex"><b>Examples</b><p>10 students average 40. Teacher joins, average becomes 42 → teacher = 40 + 11×2 = <b>62</b>.</p><p>Average of 11 to 19 = (11 + 19)/2 = <b>15</b>.</p></div>
+</section>
 
 <section class="sec" id="ratio"><h2><span>6</span>Ratio and proportion</h2><ul>
 <li><span class="f">a:b = c:d ⇔ ad = bc</span><span class="t">Product of extremes = product of means.</span></li>
@@ -133,7 +145,9 @@ th{background:var(--accbg)}
 <li><span class="f">Number added to a, b, c, d to make them proportional x = (bc − ad)/(a + d − b − c)</span></li>
 <li><span class="f">Duplicate a²:b² · Sub-duplicate √a:√b · Triplicate a³:b³ · Inverse b:a</span></li>
 <li><span class="f">Coins: 1 ₹ = 2 × 50 p = 4 × 25 p</span><span class="t">Convert ratio of coin numbers to value ratio first.</span></li>
-</ul></section>
+</ul>
+<div class="ex"><b>Examples</b><p>₹1,200 in ratio 3:5 → 1200×3/8 = <b>₹450</b> and <b>₹750</b>.</p><p>Mean proportional of 4 and 9 = √36 = <b>6</b>.</p></div>
+</section>
 
 <section class="sec" id="pct"><h2><span>7</span>Percentage</h2><ul>
 <li><span class="f">x% of y = xy/100 = y% of x</span></li>
@@ -149,6 +163,7 @@ th{background:var(--accbg)}
 </ul>
 <div class="tw"><table><tr><th>Fraction</th><td>1/2</td><td>1/3</td><td>1/4</td><td>1/5</td><td>1/6</td><td>1/7</td><td>1/8</td><td>1/9</td><td>1/11</td><td>1/12</td></tr>
 <tr><th>%</th><td>50</td><td>33⅓</td><td>25</td><td>20</td><td>16⅔</td><td>14²⁄₇</td><td>12½</td><td>11⅑</td><td>9¹⁄₁₁</td><td>8⅓</td></tr></table></div>
+<div class="ex"><b>Examples</b><p>Price +20% then −10% → 20 − 10 − 200/100 = <b>8% rise</b>.</p><p>Sugar price up 25% → cut use by 25/125 × 100 = <b>20%</b>.</p></div>
 </section>
 
 <section class="sec" id="pl"><h2><span>8</span>Profit, loss and discount</h2><ul>
@@ -163,7 +178,9 @@ th{background:var(--accbg)}
 <li><span class="f">SP = MP × (100 − d%)/100</span></li>
 <li><span class="f">Successive discounts a%, b%: single = a + b − ab/100</span></li>
 <li><span class="f">MP/CP = (100 + P%)/(100 − d%)</span></li>
-</ul></section>
+</ul>
+<div class="ex"><b>Examples</b><p>CP ₹400, profit 15% → SP = 400 × 115/100 = <b>₹460</b>.</p><p>Discounts 20% and 10% → 20 + 10 − 2 = <b>28%</b> single discount.</p></div>
+</section>
 
 <section class="sec" id="si"><h2><span>9</span>Simple interest</h2><ul>
 <li><span class="f">SI = P × R × T / 100</span></li>
@@ -172,7 +189,9 @@ th{background:var(--accbg)}
 <li><span class="f">Sum becomes n times in T years → R = 100(n − 1)/T</span></li>
 <li><span class="f">Doubles in T years → becomes n times in (n − 1)·T years</span></li>
 <li><span class="f">Instalment (equal annual x) for debt: A = x·n + (x·R/100)·[n(n−1)/2]</span></li>
-</ul></section>
+</ul>
+<div class="ex"><b>Examples</b><p>₹5,000 at 8% for 3 years → SI = 5000×8×3/100 = <b>₹1,200</b>, amount ₹6,200.</p><p>Doubles in 8 years → R = 100×(2−1)/8 = <b>12.5%</b>.</p></div>
+</section>
 
 <section class="sec" id="ci"><h2><span>10</span>Compound interest</h2><ul>
 <li><span class="f">A = P(1 + R/100)ᵀ · CI = A − P</span></li>
@@ -185,13 +204,16 @@ th{background:var(--accbg)}
 <li><span class="f">Fraction time: 2½ years = P(1+R/100)²(1 + R/200)</span></li>
 </ul>
 <div class="tip"><b>Quick CI on ₹100:</b> 5% → 2 yrs 10.25, 3 yrs 15.7625 · 10% → 21, 33.1 · 20% → 44, 72.8.</div>
+<div class="ex"><b>Examples</b><p>₹10,000 at 10% for 2 years → A = 10000 × 1.1² = ₹12,100 → CI = <b>₹2,100</b>.</p><p>CI − SI on ₹10,000 at 10% for 2 years = 10000 × (1/10)² = <b>₹100</b>.</p></div>
 </section>
 
 <section class="sec" id="part"><h2><span>11</span>Partnership</h2><ul>
 <li><span class="f">Profit ratio = Capital₁ × Time₁ : Capital₂ × Time₂</span></li>
 <li><span class="f">Same time → profit ratio = capital ratio</span></li>
 <li><span class="f">Working partner: take salary out first, then split the rest by ratio</span></li>
-</ul></section>
+</ul>
+<div class="ex"><b>Examples</b><p>A puts ₹6,000 for 12 months, B ₹8,000 for 6 months → 72,000 : 48,000 = 3:2. Profit ₹5,000 → A <b>₹3,000</b>, B <b>₹2,000</b>.</p></div>
+</section>
 
 <section class="sec" id="work"><h2><span>12</span>Time and work, pipes</h2><ul>
 <li><span class="f">A does a job in n days → 1 day's work = 1/n</span></li>
@@ -203,6 +225,7 @@ th{background:var(--accbg)}
 <li><span class="f">Pipes: filling +1/a, leak/outlet −1/b · net time = ab/(b − a)</span></li>
 </ul>
 <div class="tip"><b>LCM method:</b> take total work = LCM of the days. A 12 days, B 18 → work 36, A = 3/day, B = 2/day → together 36/5 = 7.2 days.</div>
+<div class="ex"><b>Examples</b><p>A alone 10 days, B alone 15 days → together 10×15/25 = <b>6 days</b>.</p><p>Tap fills in 6 h, leak empties in 9 h → 6×9/(9−6) = <b>18 h</b>.</p></div>
 </section>
 
 <section class="sec" id="tsd"><h2><span>13</span>Time, speed and distance</h2><ul>
@@ -214,26 +237,34 @@ th{background:var(--accbg)}
 <li><span class="f">Speed ratio a:b → time ratio b:a (same distance)</span></li>
 <li><span class="f">Late/early: D = (S₁S₂/(S₂ − S₁)) × time difference</span></li>
 <li><span class="f">After meeting, take t₁ and t₂ to finish: S₁/S₂ = √(t₂/t₁)</span></li>
-</ul></section>
+</ul>
+<div class="ex"><b>Examples</b><p>72 km/h = 72 × 5/18 = <b>20 m/s</b>.</p><p>Goes at 40 km/h, returns at 60 km/h → average = 2×40×60/100 = <b>48 km/h</b>.</p></div>
+</section>
 
 <section class="sec" id="train"><h2><span>14</span>Trains</h2><ul>
 <li><span class="f">Pass a pole/man: time = train length / speed</span></li>
 <li><span class="f">Pass a platform/bridge: time = (train + platform) / speed</span></li>
 <li><span class="f">Two trains, opposite: (L₁ + L₂)/(S₁ + S₂)</span></li>
 <li><span class="f">Two trains, same direction: (L₁ + L₂)/(S₁ − S₂)</span></li>
-</ul><div class="tip"><b>Always</b> change km/h to m/s (× 5/18) when lengths are in metres.</div></section>
+</ul><div class="tip"><b>Always</b> change km/h to m/s (× 5/18) when lengths are in metres.</div>
+<div class="ex"><b>Examples</b><p>200 m train at 72 km/h (20 m/s) crosses a 300 m platform in (200+300)/20 = <b>25 s</b>.</p><p>Same train passes a pole in 200/20 = <b>10 s</b>.</p></div>
+</section>
 
 <section class="sec" id="boat"><h2><span>15</span>Boats and streams</h2><ul>
 <li><span class="f">Downstream = u + v · Upstream = u − v</span><span class="t">u = boat in still water, v = stream.</span></li>
 <li><span class="f">u = (Down + Up)/2 · v = (Down − Up)/2</span></li>
 <li><span class="f">Round trip of distance d each way: time = d/(u+v) + d/(u−v)</span></li>
-</ul></section>
+</ul>
+<div class="ex"><b>Examples</b><p>Downstream 15 km/h, upstream 9 km/h → boat = (15+9)/2 = <b>12 km/h</b>, stream = (15−9)/2 = <b>3 km/h</b>.</p></div>
+</section>
 
 <section class="sec" id="mix"><h2><span>16</span>Mixture and alligation</h2><ul>
 <li><span class="f">Cheaper : Dearer = (Dearer − Mean) : (Mean − Cheaper)</span></li>
 <li><span class="f">Replace x litres of a vessel of V litres n times: pure left = V(1 − x/V)ⁿ</span></li>
 <li><span class="f">Mixing two ratios: convert to same total quantity, then add parts</span></li>
-</ul></section>
+</ul>
+<div class="ex"><b>Examples</b><p>Rice at ₹30 and ₹45 mixed to sell at ₹40 → (45−40) : (40−30) = <b>1 : 2</b>.</p><p>40 L milk, 4 L taken out and replaced by water twice → milk = 40 × (36/40)² = <b>32.4 L</b>.</p></div>
+</section>
 
 <section class="sec" id="age"><h2><span>17</span>Ages and numbers</h2><ul>
 <li><span class="f">Age difference never changes</span></li>
@@ -241,7 +272,9 @@ th{background:var(--accbg)}
 <li><span class="f">Two-digit number = 10a + b · reversed = 10b + a · difference = 9(a − b)</span></li>
 <li><span class="f">Sum S, difference D → larger (S + D)/2, smaller (S − D)/2</span></li>
 <li><span class="f">x + 1/x = k → x² + 1/x² = k² − 2</span></li>
-</ul></section>
+</ul>
+<div class="ex"><b>Examples</b><p>Ages 3:4; after 5 years 4:5 → (3x+5)/(4x+5) = 4/5 → x = 5 → ages <b>15 and 20</b>.</p><p>Two-digit number minus its reverse = 36 → 9(a−b) = 36 → digits differ by <b>4</b>.</p></div>
+</section>
 
 <section class="sec" id="area"><h2><span>18</span>Mensuration — area (2D)</h2><ul>
 <li><span class="f">Rectangle: A = l × b · P = 2(l + b) · diagonal = √(l² + b²)</span></li>
@@ -260,7 +293,9 @@ th{background:var(--accbg)}
 <li><span class="f">Path of width w outside l×b: (l + 2w)(b + 2w) − lb</span></li>
 <li><span class="f">Wheel: distance in one turn = 2πr · turns = distance/2πr</span></li>
 <li><span class="f">Sides up x%: area up (2x + x²/100)%</span></li>
-</ul></section>
+</ul>
+<div class="ex"><b>Examples</b><p>Circle r = 7 cm → area = 22/7 × 49 = <b>154 cm²</b>, circumference = 2 × 22/7 × 7 = <b>44 cm</b>.</p><p>Triangle 13, 14, 15 → s = 21, area = √(21×8×7×6) = √7056 = <b>84</b>.</p><p>Square side up 10% → area up 20 + 100/100 = <b>21%</b>.</p></div>
+</section>
 
 <section class="sec" id="vol"><h2><span>19</span>Mensuration — volume (3D)</h2><ul>
 <li><span class="f">Cuboid: V = lbh · TSA = 2(lb + bh + hl) · diagonal = √(l²+b²+h²)</span></li>
@@ -273,14 +308,18 @@ th{background:var(--accbg)}
 <li><span class="f">Hollow cylinder: V = πh(R² − r²)</span></li>
 <li><span class="f">Melt and recast: volume stays the same</span></li>
 <li><span class="f">1 m³ = 1000 litres · 1 litre = 1000 cm³</span></li>
-</ul></section>
+</ul>
+<div class="ex"><b>Examples</b><p>Cylinder r = 7 cm, h = 10 cm → V = 22/7 × 49 × 10 = <b>1,540 cm³</b>.</p><p>Cube side 5 cm → V = <b>125 cm³</b>, TSA = 6 × 25 = <b>150 cm²</b>.</p></div>
+</section>
 
 <section class="sec" id="unit"><h2><span>20</span>Units and calendar</h2><ul>
 <li><span class="f">1 km = 1000 m · 1 m = 100 cm · 1 hectare = 10,000 m²</span></li>
 <li><span class="f">1 kg = 1000 g · 1 quintal = 100 kg · 1 tonne = 1000 kg</span></li>
 <li><span class="f">Clock: hands overlap every 65 5⁄11 min · angle = |30H − 5.5M|</span></li>
 <li><span class="f">Leap year: ÷4 (century ÷400) · ordinary year = 1 odd day, leap = 2</span></li>
-</ul></section>
+</ul>
+<div class="ex"><b>Examples</b><p>Angle at 3:40 → |30×3 − 5.5×40| = |90 − 220| = <b>130°</b>.</p><p>2.5 hectares = <b>25,000 m²</b>.</p></div>
+</section>
 
   </div>
 </main>
