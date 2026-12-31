@@ -673,6 +673,30 @@
 "q": "Where was the IAF's Vayu Shakti-2026 exercise held?",
 "a": "Pokhran",
 "n": ""
+},
+{
+"m": "12",
+"q": "What passed its environmental tests in Bengaluru on 27 December 2026?",
+"a": "The Orbital Module of Gaganyaan-1",
+"n": "The uncrewed G1 flight is planned for early 2027."
+},
+{
+"m": "12",
+"q": "Which rocket did DRDO flight-test at Chandipur at the end of December 2026?",
+"a": "The Pinaka Long-Range Guided Rocket",
+"n": "Chandipur is in Odisha."
+},
+{
+"m": "12",
+"q": "Which DRDO laboratory ran deep-dive trials of the HEAUV underwater vehicle in December 2026?",
+"a": "NSTL (Naval Science and Technological Laboratory)",
+"n": "The trials were in the Arabian Sea."
+},
+{
+"m": "12",
+"q": "How many qubits does the quantum processor unveiled in Andhra Pradesh in December 2026 have?",
+"a": "10",
+"n": "Linked to the Amaravati Quantum Valley."
 }
 ]
 }

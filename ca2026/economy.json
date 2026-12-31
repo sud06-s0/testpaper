@@ -397,6 +397,54 @@
 "q": "What was retail inflation in July 2026?",
 "a": "4.45%, a 19-month high",
 "n": ""
+},
+{
+"m": "12",
+"q": "What were India's total exports of goods and services in 2025–26?",
+"a": "A record $862.8 billion",
+"n": "Goods $441.5 billion, services $421.3 billion."
+},
+{
+"m": "12",
+"q": "What was the gross NPA ratio of Indian banks in September 2026?",
+"a": "1.5%, the lowest in decades",
+"n": "From the RBI's Trend and Progress of Banking report; net NPA was 0.3%."
+},
+{
+"m": "12",
+"q": "What is the RBI's MuleHunter.ai used for?",
+"a": "Finding fraud ('mule') bank accounts",
+"n": "31 banks were using it by December 2026."
+},
+{
+"m": "12",
+"q": "Under the RBI's 2026 directions, how much must a bank pay per day if a failed domestic digital payment is not reversed in time?",
+"a": "₹100 a day, without a complaint",
+"n": ""
+},
+{
+"m": "12",
+"q": "By how much did industrial output (IIP) grow in November 2026?",
+"a": "2.8%",
+"n": "Mining output fell 4.7%."
+},
+{
+"m": "12",
+"q": "What foreign investment limit in public sector banks does the bill of 24 December 2026 propose?",
+"a": "49% (from 20%)",
+"n": "The Banking Corporate Governance Reforms Bill, 2026 went to the Standing Committee on Finance."
+},
+{
+"m": "12",
+"q": "How many UPI transactions took place in November 2026?",
+"a": "24.72 billion",
+"n": "Up 21% from a year earlier."
+},
+{
+"m": "12",
+"q": "On jute goods from which two neighbours did India impose a five-year countervailing duty in December 2026?",
+"a": "Bangladesh and Nepal",
+"n": "A countervailing duty offsets subsidies given by the exporting country."
 }
 ]
 }

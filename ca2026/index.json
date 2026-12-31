@@ -1,59 +1,59 @@
 {
 "title": "Current affairs 2026",
-"asof": "2026-12-23",
+"asof": "2026-12-31",
 "subjects": [
 {
 "id": "westbengal",
 "title": "West Bengal",
-"count": 147,
+"count": 150,
 "short": "West Bengal"
 },
 {
 "id": "national",
 "title": "National affairs and appointments",
-"count": 191,
+"count": 204,
 "short": "National"
 },
 {
 "id": "economy",
 "title": "Economy, budget and banking",
-"count": 66,
+"count": 74,
 "short": "Economy"
 },
 {
 "id": "schemes",
 "title": "Government schemes and policies",
-"count": 69,
+"count": 74,
 "short": "Schemes"
 },
 {
 "id": "international",
 "title": "International affairs and summits",
-"count": 86,
+"count": 91,
 "short": "International"
 },
 {
 "id": "sports",
 "title": "Sports",
-"count": 162,
+"count": 176,
 "short": "Sports"
 },
 {
 "id": "awards",
 "title": "Awards and honours",
-"count": 70,
+"count": 75,
 "short": "Awards"
 },
 {
 "id": "science",
 "title": "Science, space and defence",
-"count": 112,
+"count": 116,
 "short": "Science & defence"
 },
 {
 "id": "environment",
 "title": "Environment and ecology",
-"count": 36,
+"count": 39,
 "short": "Environment"
 },
 {
@@ -65,7 +65,7 @@
 {
 "id": "days",
 "title": "Important days and themes",
-"count": 59,
+"count": 63,
 "short": "Days & themes"
 },
 {
