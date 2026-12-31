@@ -71,3 +71,7 @@ Some items in each month are month-linked static GK (important days, anniversari
 
 ## Static GK
 `gk-static.html` — 1,087 static GK questions with answers (West Bengal, history, geography, polity, economy, science, general), filterable by subject and topic, with a Test me mode. Data in `static/`.
+
+
+## 2026 in depth
+`year-2026.html` — 2026 current affairs for all exams, up to 31 December 2026: big topics explained with background, quick reference tables and a summary of each month. All content is in `year2026/year.json`.
